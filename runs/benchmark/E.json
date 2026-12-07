@@ -1,0 +1,48 @@
+{
+  "id": "E",
+  "experiment": "YOLO11x on raw",
+  "detector": "YOLO11x",
+  "enhancement": "None (hsv_v=0.6 aug)",
+  "split": "test",
+  "accuracy": {
+    "precision": 0.7069602303000916,
+    "recall": 0.6449257984646649,
+    "map50": 0.7046061887157719,
+    "map50_95": 0.4558482150824231,
+    "per_class_map50": {
+      "Bicycle": 0.8137,
+      "Boat": 0.7171,
+      "Bottle": 0.7201,
+      "Bus": 0.8914,
+      "Car": 0.831,
+      "Cat": 0.543,
+      "Chair": 0.631,
+      "Cup": 0.6708,
+      "Dog": 0.6267,
+      "Motorbike": 0.707,
+      "People": 0.7757,
+      "Table": 0.5278
+    },
+    "metric": "ultralytics val",
+    "n_images": 1991
+  },
+  "latency": {
+    "latency_ms_mean": 31.71150599997418,
+    "latency_ms_std": 6.271239377428364,
+    "enhancement_ms_mean": 0.00758649995077576,
+    "fps": 31.534295469941235,
+    "peak_vram_mb": 391.283203125,
+    "n_frames": 200,
+    "warmup": 20,
+    "enhancement_resolution": "-",
+    "conf": 0.25,
+    "batch": 1,
+    "note": "frames pre-loaded in memory; includes enhancement, pre/post-processing and NMS/WBF"
+  },
+  "env": {
+    "date": "2026-11-11T10:49:12",
+    "torch": "2.14.0+cu126",
+    "ultralytics": "8.4.150",
+    "device": "NVIDIA GeForce RTX 3060"
+  }
+}

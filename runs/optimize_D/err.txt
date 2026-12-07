@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\ml\lowlight object detection\src\evaluation\optimize_rtdetr.py", line 250, in <module>
+    train30()
+    ~~~~~~~^^
+  File "E:\ml\lowlight object detection\src\evaluation\optimize_rtdetr.py", line 222, in train30
+    raise RuntimeError(f"train30 failed (exit {rc}) - see {OUT / 'train30.log'}")
+RuntimeError: train30 failed (exit 1) - see E:\ml\lowlight object detection\runs\optimize_D\train30.log

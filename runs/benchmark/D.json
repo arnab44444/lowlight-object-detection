@@ -1,0 +1,48 @@
+{
+  "id": "D",
+  "experiment": "RT-DETR-L on raw",
+  "detector": "RT-DETR-L",
+  "enhancement": "None",
+  "split": "test",
+  "accuracy": {
+    "precision": 0.8202587313480803,
+    "recall": 0.7274901477112344,
+    "map50": 0.8016818665004267,
+    "map50_95": 0.5306389142866225,
+    "per_class_map50": {
+      "Bicycle": 0.8365,
+      "Boat": 0.7787,
+      "Bottle": 0.7927,
+      "Bus": 0.9338,
+      "Car": 0.8528,
+      "Cat": 0.8045,
+      "Chair": 0.7501,
+      "Cup": 0.7535,
+      "Dog": 0.8594,
+      "Motorbike": 0.8339,
+      "People": 0.831,
+      "Table": 0.5932
+    },
+    "metric": "ultralytics val",
+    "n_images": 1991
+  },
+  "latency": {
+    "latency_ms_mean": 34.91166950004299,
+    "latency_ms_std": 9.465097085263995,
+    "enhancement_ms_mean": 0.007119999954738887,
+    "fps": 28.64371753974036,
+    "peak_vram_mb": 237.416015625,
+    "n_frames": 200,
+    "warmup": 20,
+    "enhancement_resolution": "-",
+    "conf": 0.25,
+    "batch": 1,
+    "note": "frames pre-loaded in memory; includes enhancement, pre/post-processing and NMS/WBF"
+  },
+  "env": {
+    "date": "2026-11-11T10:46:11",
+    "torch": "2.14.0+cu126",
+    "ultralytics": "8.4.150",
+    "device": "NVIDIA GeForce RTX 3060"
+  }
+}

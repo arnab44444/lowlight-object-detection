@@ -1,0 +1,17 @@
+path: E:\ml\lowlight object detection
+train: E:\ml\lowlight object detection\runs\pilots\test_dedup.txt
+val: E:\ml\lowlight object detection\runs\pilots\test_dedup.txt
+test: E:\ml\lowlight object detection\runs\pilots\test_dedup.txt
+names:
+  0: Bicycle
+  1: Boat
+  2: Bottle
+  3: Bus
+  4: Car
+  5: Cat
+  6: Chair
+  7: Cup
+  8: Dog
+  9: Motorbike
+  10: People
+  11: Table

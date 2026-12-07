@@ -1,0 +1,48 @@
+{
+  "id": "C",
+  "experiment": "Zero-DCE + YOLOv8n",
+  "detector": "YOLOv8n",
+  "enhancement": "Zero-DCE (pre-trained; frozen)",
+  "split": "test",
+  "accuracy": {
+    "precision": 0.7127601154087885,
+    "recall": 0.632634613372163,
+    "map50": 0.6963128567300182,
+    "map50_95": 0.44073941036282427,
+    "per_class_map50": {
+      "Bicycle": 0.7899,
+      "Boat": 0.6813,
+      "Bottle": 0.6754,
+      "Bus": 0.8544,
+      "Car": 0.7766,
+      "Cat": 0.6436,
+      "Chair": 0.6444,
+      "Cup": 0.6247,
+      "Dog": 0.715,
+      "Motorbike": 0.6795,
+      "People": 0.7525,
+      "Table": 0.5183
+    },
+    "metric": "ultralytics val",
+    "n_images": 1991
+  },
+  "latency": {
+    "latency_ms_mean": 28.528396500032613,
+    "latency_ms_std": 2.6465401746910997,
+    "enhancement_ms_mean": 17.71915799994531,
+    "fps": 35.05279380139213,
+    "peak_vram_mb": 454.7333984375,
+    "n_frames": 200,
+    "warmup": 20,
+    "enhancement_resolution": "640 (long side)",
+    "conf": 0.25,
+    "batch": 1,
+    "note": "frames pre-loaded in memory; includes enhancement, pre/post-processing and NMS/WBF"
+  },
+  "env": {
+    "date": "2026-11-11T10:43:46",
+    "torch": "2.14.0+cu126",
+    "ultralytics": "8.4.150",
+    "device": "NVIDIA GeForce RTX 3060"
+  }
+}

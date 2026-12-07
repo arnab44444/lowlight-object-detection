@@ -1,0 +1,60 @@
+{
+ "description": "Whole test split (1991 images, 6244 objects); conf >= 0.25; TP = right class and IoU >= 0.5 (greedy one-to-one); size buckets by box area fraction (<1 %, 1-5 %, >=5 %)",
+ "n_images": 1991,
+ "n_objects": 6244,
+ "objects_by_size": {
+  "small": 1275,
+  "medium": 2104,
+  "large": 2865
+ },
+ "models": {
+  "A": {
+   "tp": 4301,
+   "fp": 2377,
+   "fn": 1943,
+   "recall": 0.688821268417681,
+   "precision": 0.6440551063192572,
+   "recall_by_size": {
+    "small": 0.4392156862745098,
+    "medium": 0.688212927756654,
+    "large": 0.800349040139616
+   }
+  },
+  "E": {
+   "tp": 4348,
+   "fp": 2323,
+   "fn": 1896,
+   "recall": 0.6963484945547725,
+   "precision": 0.6517763453755059,
+   "recall_by_size": {
+    "small": 0.49176470588235294,
+    "medium": 0.7076996197718631,
+    "large": 0.7790575916230367
+   }
+  },
+  "D": {
+   "tp": 5325,
+   "fp": 5195,
+   "fn": 919,
+   "recall": 0.8528187059577194,
+   "precision": 0.5061787072243346,
+   "recall_by_size": {
+    "small": 0.7050980392156863,
+    "medium": 0.8498098859315589,
+    "large": 0.9207678883071553
+   }
+  },
+  "F": {
+   "tp": 5379,
+   "fp": 5185,
+   "fn": 865,
+   "recall": 0.8614670083279948,
+   "precision": 0.509182127981825,
+   "recall_by_size": {
+    "small": 0.7168627450980393,
+    "medium": 0.8593155893536122,
+    "large": 0.9273996509598604
+   }
+  }
+ }
+}

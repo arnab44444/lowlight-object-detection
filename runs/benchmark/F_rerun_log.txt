@@ -1,0 +1,81 @@
+[Latency] 200 test frames loaded
+
+######################################################################
+# Exp F: WBF ensemble (D + E)
+######################################################################
+======================================================================
+WBF ensemble: rtdetr_raw_experiment + yolo11x_lowlight_aug-2
+======================================================================
+  [val] rtdetr_raw_experiment alone: mAP50=80.62 mAP50-95=52.46
+  [val] conf_type=avg skip=0.001 weights=(1.0, 1.0) iou_thr=0.55: mAP50=72.29 mAP50-95=44.41
+  [val] conf_type=avg skip=0.001 weights=(1.0, 1.0) iou_thr=0.7: mAP50=75.67 mAP50-95=47.82
+  [val] conf_type=avg skip=0.001 weights=(1.0, 1.0) iou_thr=0.8: mAP50=76.71 mAP50-95=49.21
+  [val] conf_type=avg skip=0.001 weights=(2.0, 1.0) iou_thr=0.55: mAP50=70.94 mAP50-95=43.68
+  [val] conf_type=avg skip=0.001 weights=(2.0, 1.0) iou_thr=0.7: mAP50=75.34 mAP50-95=47.44
+  [val] conf_type=avg skip=0.001 weights=(2.0, 1.0) iou_thr=0.8: mAP50=77.54 mAP50-95=49.34
+  [val] conf_type=avg skip=0.001 weights=(3.0, 1.0) iou_thr=0.55: mAP50=69.70 mAP50-95=42.71
+  [val] conf_type=avg skip=0.001 weights=(3.0, 1.0) iou_thr=0.7: mAP50=74.52 mAP50-95=46.65
+  [val] conf_type=avg skip=0.001 weights=(3.0, 1.0) iou_thr=0.8: mAP50=77.03 mAP50-95=48.64
+  [val] conf_type=avg skip=0.001 weights=(1.0, 2.0) iou_thr=0.55: mAP50=71.27 mAP50-95=43.36
+  [val] conf_type=avg skip=0.001 weights=(1.0, 2.0) iou_thr=0.7: mAP50=73.26 mAP50-95=46.24
+  [val] conf_type=avg skip=0.001 weights=(1.0, 2.0) iou_thr=0.8: mAP50=74.00 mAP50-95=47.43
+  [val] conf_type=avg skip=0.05 weights=(1.0, 1.0) iou_thr=0.55: mAP50=79.94 mAP50-95=51.20
+  [val] conf_type=avg skip=0.05 weights=(1.0, 1.0) iou_thr=0.7: mAP50=80.15 mAP50-95=52.43
+  [val] conf_type=avg skip=0.05 weights=(1.0, 1.0) iou_thr=0.8: mAP50=79.30 mAP50-95=52.40
+  [val] conf_type=avg skip=0.05 weights=(2.0, 1.0) iou_thr=0.55: mAP50=79.90 mAP50-95=51.32
+  [val] conf_type=avg skip=0.05 weights=(2.0, 1.0) iou_thr=0.7: mAP50=80.66 mAP50-95=52.72
+  [val] conf_type=avg skip=0.05 weights=(2.0, 1.0) iou_thr=0.8: mAP50=80.58 mAP50-95=53.04
+  [val] conf_type=avg skip=0.05 weights=(3.0, 1.0) iou_thr=0.55: mAP50=79.43 mAP50-95=50.94
+  [val] conf_type=avg skip=0.05 weights=(3.0, 1.0) iou_thr=0.7: mAP50=80.47 mAP50-95=52.48
+  [val] conf_type=avg skip=0.05 weights=(3.0, 1.0) iou_thr=0.8: mAP50=80.68 mAP50-95=52.99
+  [val] conf_type=avg skip=0.05 weights=(1.0, 2.0) iou_thr=0.55: mAP50=78.09 mAP50-95=49.66
+  [val] conf_type=avg skip=0.05 weights=(1.0, 2.0) iou_thr=0.7: mAP50=77.86 mAP50-95=50.79
+  [val] conf_type=avg skip=0.05 weights=(1.0, 2.0) iou_thr=0.8: mAP50=76.81 mAP50-95=50.64
+  [val] conf_type=max skip=0.001 weights=(1.0, 1.0) iou_thr=0.55: mAP50=81.21 mAP50-95=52.49
+  [val] conf_type=max skip=0.001 weights=(1.0, 1.0) iou_thr=0.7: mAP50=80.71 mAP50-95=53.15
+  [val] conf_type=max skip=0.001 weights=(1.0, 1.0) iou_thr=0.8: mAP50=79.67 mAP50-95=53.00
+  [val] conf_type=max skip=0.001 weights=(2.0, 1.0) iou_thr=0.55: mAP50=81.69 mAP50-95=52.78
+  [val] conf_type=max skip=0.001 weights=(2.0, 1.0) iou_thr=0.7: mAP50=81.36 mAP50-95=53.48
+  [val] conf_type=max skip=0.001 weights=(2.0, 1.0) iou_thr=0.8: mAP50=81.00 mAP50-95=53.47
+  [val] conf_type=max skip=0.001 weights=(3.0, 1.0) iou_thr=0.55: mAP50=81.61 mAP50-95=52.70
+  [val] conf_type=max skip=0.001 weights=(3.0, 1.0) iou_thr=0.7: mAP50=81.33 mAP50-95=53.35
+  [val] conf_type=max skip=0.001 weights=(3.0, 1.0) iou_thr=0.8: mAP50=81.05 mAP50-95=53.36
+  [val] conf_type=max skip=0.001 weights=(1.0, 2.0) iou_thr=0.55: mAP50=76.43 mAP50-95=48.38
+  [val] conf_type=max skip=0.001 weights=(1.0, 2.0) iou_thr=0.7: mAP50=75.16 mAP50-95=48.73
+  [val] conf_type=max skip=0.001 weights=(1.0, 2.0) iou_thr=0.8: mAP50=74.22 mAP50-95=48.44
+  [val] conf_type=max skip=0.05 weights=(1.0, 1.0) iou_thr=0.55: mAP50=81.19 mAP50-95=52.25
+  [val] conf_type=max skip=0.05 weights=(1.0, 1.0) iou_thr=0.7: mAP50=80.53 mAP50-95=52.98
+  [val] conf_type=max skip=0.05 weights=(1.0, 1.0) iou_thr=0.8: mAP50=79.51 mAP50-95=52.86
+  [val] conf_type=max skip=0.05 weights=(2.0, 1.0) iou_thr=0.55: mAP50=81.56 mAP50-95=52.64
+  [val] conf_type=max skip=0.05 weights=(2.0, 1.0) iou_thr=0.7: mAP50=81.21 mAP50-95=53.34
+  [val] conf_type=max skip=0.05 weights=(2.0, 1.0) iou_thr=0.8: mAP50=80.85 mAP50-95=53.38
+  [val] conf_type=max skip=0.05 weights=(3.0, 1.0) iou_thr=0.55: mAP50=81.52 mAP50-95=52.53
+  [val] conf_type=max skip=0.05 weights=(3.0, 1.0) iou_thr=0.7: mAP50=81.18 mAP50-95=53.21
+  [val] conf_type=max skip=0.05 weights=(3.0, 1.0) iou_thr=0.8: mAP50=80.91 mAP50-95=53.28
+  [val] conf_type=max skip=0.05 weights=(1.0, 2.0) iou_thr=0.55: mAP50=76.19 mAP50-95=48.19
+  [val] conf_type=max skip=0.05 weights=(1.0, 2.0) iou_thr=0.7: mAP50=74.95 mAP50-95=48.54
+  [val] conf_type=max skip=0.05 weights=(1.0, 2.0) iou_thr=0.8: mAP50=74.03 mAP50-95=48.29
+[Ensemble] Using weights=[2.0, 1.0] iou_thr=0.7 conf_type=max skip_box_thr=0.001 (val (best mAP50-95))
+
+======================================================================
+TEST split, 1991 images, COCO-style mAP (torchmetrics)
+----------------------------------------------------------------------
+rtdetr_raw_experiment                    mAP50= 79.89  mAP50-95= 53.07
+yolo11x_lowlight_aug-2                   mAP50= 68.88  mAP50-95= 44.45
+WBF ensemble                             mAP50= 80.88  mAP50-95= 54.40
+WBF gain over rtdetr_raw_experiment: +1.00 mAP50 points, +1.33 mAP50-95 points
+======================================================================
+[Ensemble] Saved E:\ml\lowlight object detection\runs\benchmark\F_ensemble_detail.json
+[Exp F] test mAP50=80.88  mAP50-95=54.40
+[Exp F] latency 68.84 ± 5.92 ms (14.5 FPS)
+[Summary] Saved E:\ml\lowlight object detection\runs\benchmark_summary.csv
+id            detector                    enhancement  precision   recall    map50  map50_95  latency_ms       fps  peak_vram_mb
+ A             YOLOv8n                           None   0.738622 0.618988 0.701416  0.446769   12.312338 81.219343     32.414062
+ B             YOLOv8n                          CLAHE   0.744594 0.624688 0.698665  0.444515   14.384117 69.521128     32.414062
+ C             YOLOv8n Zero-DCE (pre-trained; frozen)   0.712760 0.632635 0.696313  0.440739   28.528397 35.052794    454.733398
+ D           RT-DETR-L                           None   0.820259 0.727490 0.801682  0.530639   34.911670 28.643718    237.416016
+ E             YOLO11x           None (hsv_v=0.6 aug)   0.706960 0.644926 0.704606  0.455848   31.711506 31.534295    391.283203
+ F RT-DETR-L + YOLO11x                           None        NaN      NaN 0.808846  0.543989   68.840333 14.526368    825.274902
+ G             YOLOv8n     Zero-DCE (trained jointly)   0.689319 0.600592 0.646427  0.398208   28.745272 34.788330    487.608398
+[Summary] Saved E:\ml\lowlight object detection\pareto_frontier.png
+[Summary] Saved E:\ml\lowlight object detection\runs\pareto_frontier_comparison.png

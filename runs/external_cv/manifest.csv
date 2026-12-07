@@ -1,0 +1,992 @@
+dataset,cls,path,md5,source,in_exdark,duplicate_of,also_in
+real,Chair,data\external\real\Chair\IMG_0117.jpg,c596d4e4cd25e9d6a322df4ff29be864,Dataset/Chair/IMG_0117.JPG,0,,
+real,Cat,data\external\real\Cat\att.NMNVppb54OJmekSRknTK0ApjX1YLkCiIFvWd5EyXZro.jpg,839f9a112370f5d828179b0240e07fb5,Dataset/Cat/att.NMNVppb54OJmekSRknTK0ApjX1YLkCiIFvWd5EyXZro.jpg,0,,
+real,Cat,data\external\real\Cat\att.AQ6ifEkmv2HAe0CVtlpwJgaNXpvpBf4yLoQRsUxhdAA.jpg,f87d3518b6dd88f03c175966772f030f,Dataset/Cat/att.AQ6ifEkmv2HAe0CVtlpwJgaNXpvpBf4yLoQRsUxhdAA.jpg,0,,
+real,Chair,data\external\real\Chair\IMG_0079.jpg,3a1ccb4b4b86399cfae243b9c85c64f2,Dataset/Chair/IMG_0079.JPG,0,,
+real,Cup,data\external\real\Cup\IMG_6606.jpg,cdcc34e754ff9f03adf7c41d5524dcec,Dataset/Cup/IMG_6606.HEIC,0,,
+real,People,data\external\real\People\IMG_6511.jpg,bbad4a2069745e9b20f0bc4982b7ff1e,Dataset/People/IMG_6511.HEIC,0,,
+real,Chair,data\external\real\Chair\IMG_0086.jpg,cdf5c4506885ff6cf67f19b0863e7423,Dataset/Chair/IMG_0086.JPG,0,,
+real,Table,data\external\real\Table\download (11).jpg,1e24f60551bbddfdf5c5d3b32744a4f5,Dataset/Table /download (11).jpg,0,,
+real,Cup,data\external\real\Cup\IMG_6607.jpg,5baf7dbb0ae6da5198f29feb14fce347,Dataset/Cup/IMG_6607.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6601.jpg,1703b7bdd157e11c28cc4eaf8582b47d,Dataset/Cup/IMG_6601.HEIC,0,,
+real,Chair,data\external\real\Chair\IMG_0081.jpg,4d595f166bf3871454cd83a33db560fc,Dataset/Chair/IMG_0081.JPG,0,,
+real,Cat,data\external\real\Cat\IMG_6477.jpg,a6d398ca6882941b2b4b3cd419776010,Dataset/Cat/IMG_6477.JPG,0,,
+real,Cup,data\external\real\Cup\IMG_0109.jpg,7f2131ce6b43cad4df2bad2e740e882f,Dataset/Cup/IMG_0109.JPG,0,,
+real,Chair,data\external\real\Chair\IMG_0120.jpg,25013bea913910cb45bedb4c5ec002a8,Dataset/Chair/IMG_0120.JPG,0,,
+real,Car,data\external\real\Car\IMG_6525.jpg,7eada64206072255e961ee0658c704bb,Dataset/Car/IMG_6525.HEIC,0,,
+real,Car,data\external\real\Car\IMG_6507.jpg,66bdc897a3927fc22cd6da3416a1c85b,Dataset/Car/IMG_6507.HEIC,0,,
+real,Table,data\external\real\Table\IMG_6482.jpg,e557e7d8209dff99377a74d90990fc59,Dataset/Table /IMG_6482.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6672.jpg,f7822ef72e2787b13820d323a0cfd98e,Dataset/Bus/IMG_6672.JPG,0,,
+real,Cat,data\external\real\Cat\IMG_20261122_011059_715.jpg,d17951b59e65cd8e5be7591e0a7ee147,Dataset/Cat/IMG_20261122_011059_715.jpg,0,,
+real,Bus,data\external\real\Bus\IMG_6677.jpg,17852d40e20053588c12efc2d1f9acb8,Dataset/Bus/IMG_6677.JPG,0,,
+real,Table,data\external\real\Table\IMG_6481.jpg,61411ac6e2b7f16c3eea88b34633611b,Dataset/Table /IMG_6481.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6489.jpg,6c13ca3002619a620e2cdf81b4379945,Dataset/Bus/IMG_6489.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6523.jpg,4326a6215526a2c375d5c98fef7d8f6b,Dataset/Bus/IMG_6523.HEIC,0,,
+real,Car,data\external\real\Car\IMG_6506.jpg,58331a165bdde561b36a0b818ddd8f74,Dataset/Car/IMG_6506.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6595.jpg,dcb841f2d26ec590aba1c2d5636e35e7,Dataset/Cup/IMG_6595.HEIC,0,,
+real,Chair,data\external\real\Chair\IMG_0084.jpg,cbc2606096fc0cb00044c0a7ab52d343,Dataset/Chair/IMG_0084.JPG,0,,
+real,Chair,data\external\real\Chair\20261123_230824.jpg,903e152982de5244fbee66d2817c8458,Dataset/Chair/20261123_230824.jpg,0,,
+real,Table,data\external\real\Table\IMG_0111.jpg,87182f8a270b04407e54e6d369235b5a,Dataset/Table /IMG_0111.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6521.jpg,21f9e0764e1271bde2897795290cebf8,Dataset/Bus/IMG_6521.HEIC,0,,
+real,People,data\external\real\People\IMG_6468.jpg,d88081a8b11d4053ec4309fba92ee27c,Dataset/People/IMG_6468.PNG,0,,
+real,Chair,data\external\real\Chair\IMG_0085.jpg,cc44eeeeaa8cf244c4fb9f8b2a09013c,Dataset/Chair/IMG_0085.JPG,0,,
+real,People,data\external\real\People\IMG_6467.jpg,a5fde4b4409d97d78197c4af717cce74,Dataset/People/IMG_6467.PNG,0,,
+real,Cup,data\external\real\Cup\IMG_0107.jpg,84427f8def5abce79d0884347c0137ce,Dataset/Cup/IMG_0107.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6488.jpg,6bfdab14a857409deee212fa337ed445,Dataset/Bus/IMG_6488.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6486.jpg,8c75130e0b130753c18bd45b4fbc6737,Dataset/Bus/IMG_6486.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6514.jpg,7cb721d9c498ea0439d09eabbd23d85f,Dataset/Bus/IMG_6514.HEIC,0,,
+real,Table,data\external\real\Table\IMG_0119.jpg,df4d47e81d75d6cfff226501375cdcfd,Dataset/Table /IMG_0119.JPG,0,,
+real,Cat,data\external\real\Cat\IMG_6309997d-a456-490d-b0f0-a939fbfa4737.jpg,ea7a552f6049cd99a910e729491cb4aa,Dataset/Cat/IMG_6309997d-a456-490d-b0f0-a939fbfa4737.jpg,0,,
+real,Cat,data\external\real\Cat\att.etPqmr0eOi-ImbDyYyV6-b_Ih7-lPatU2sFZPmboMrE.jpg,f0567cea8c4f6beec5f7317bb8d25fdf,Dataset/Cat/att.etPqmr0eOi-ImbDyYyV6-b_Ih7-lPatU2sFZPmboMrE.jpg,0,,
+real,Cat,data\external\real\Cat\att.UzmQ-Sr3xi3nAAlMr7-pv_A67sl9VBDQeUHJvqulqWU.jpg,9a31e7df70e34eed7cbb4d3d10fd5c73,Dataset/Cat/att.UzmQ-Sr3xi3nAAlMr7-pv_A67sl9VBDQeUHJvqulqWU.jpg,0,,
+real,Cat,data\external\real\Cat\att.PYwlXm7yMRFqummVVv0IPjtESHdb0JfpznSWq3XQcU0.jpg,ac10cf36f6bf3fca3ea3f64122a1b4d3,Dataset/Cat/att.PYwlXm7yMRFqummVVv0IPjtESHdb0JfpznSWq3XQcU0.jpg,0,,
+real,Cat,data\external\real\Cat\att.KIvDK-LuIzb6lgmV51Sb63DI2Q3myGffSVj6DthQreo.jpg,8e29bdd7168b12193c0b549bd074be95,Dataset/Cat/att.KIvDK-LuIzb6lgmV51Sb63DI2Q3myGffSVj6DthQreo.jpg,0,,
+real,Cat,data\external\real\Cat\IMG_efbf5972-ca49-4543-bd65-38d32c248aa3.jpg,fb82ce07acb098621c779a4e8024f603,Dataset/Cat/IMG_efbf5972-ca49-4543-bd65-38d32c248aa3.jpg,0,,
+real,Chair,data\external\real\Chair\IMG_6651.jpg,79ff834b45d384cf53c112bdfe56ff13,Dataset/Chair/IMG_6651.HEIC,0,,
+real,Cat,data\external\real\Cat\IMG_930cbba1-fb21-41ef-a760-976b9c8f73e8.jpg,866ccfa0d39424a206174d544d7a2fcc,Dataset/Cat/IMG_930cbba1-fb21-41ef-a760-976b9c8f73e8.jpg,0,,
+real,People,data\external\real\People\20261123_204258.jpg,f9b4a118b1a37c1cf4023028b052e0ec,Dataset/People/20261123_204258.jpg,0,,
+real,Cup,data\external\real\Cup\IMG_6596.jpg,f2eb9c79e725cebfe041c4e66295e2c7,Dataset/Cup/IMG_6596.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6612.jpg,ab0d30467f27b26a183715fecee7f307,Dataset/Cup/IMG_6612.HEIC,0,,
+real,Cat,data\external\real\Cat\att.12w5d-coqT_EIJnQWu3BrfDXUViGjCk4KZ7zO-wH63E.jpg,582c3dd3650f1b75817b5cf38097c7a8,Dataset/Cat/att.12w5d-coqT_EIJnQWu3BrfDXUViGjCk4KZ7zO-wH63E.jpg,0,,
+real,Cat,data\external\real\Cat\att.bQbAGq5om8QBMFPxDOYzupBbSWC0ze_qP-15iTfLS9Q.jpg,9f779729b67f93cb8fe0bc4b66e0026e,Dataset/Cat/att.bQbAGq5om8QBMFPxDOYzupBbSWC0ze_qP-15iTfLS9Q.jpg,0,,
+real,Car,data\external\real\Car\IMG_0095.jpg,3fa14a558c9742b7aa52c47040f77180,Dataset/Car/IMG_0095.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6675.jpg,879857ee2f8b55e91dffeb34cc7612a9,Dataset/Bus/IMG_6675.JPG,0,,
+real,Chair,data\external\real\Chair\IMG_6661.jpg,6828675a844e16b5c340dd1746c0df61,Dataset/Chair/IMG_6661.PNG,0,,
+real,Chair,data\external\real\Chair\20261123_230913.jpg,b8518efaf0506b197ce185f828670d26,Dataset/Chair/20261123_230913.jpg,0,,
+real,Car,data\external\real\Car\IMG_6497.jpg,ada7e2c46222e566df25544a746dea88,Dataset/Car/IMG_6497.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6671.jpg,2de9affb69054ef8e4be86b647b51bac,Dataset/Bus/IMG_6671.JPG,0,,
+real,People,data\external\real\People\IMG_20261122_011100_120.jpg,c8ce1223bdab9f5f0327d4323b7aae74,Dataset/People/IMG_20261122_011100_120.jpg,0,,
+real,Bus,data\external\real\Bus\IMG_6674.jpg,d50dc09061e01f1a82f33779eef8de2e,Dataset/Bus/IMG_6674.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6673.jpg,757e410551fa0bbd4200ea7969acde3e,Dataset/Bus/IMG_6673.JPG,0,,
+real,Cat,data\external\real\Cat\att.WAh4_XXE5rudSxqSm5EmltreOdPCBIFtufYoKxbptCU.jpg,95f886117326685d056ea49e486e7430,Dataset/Cat/att.WAh4_XXE5rudSxqSm5EmltreOdPCBIFtufYoKxbptCU.jpg,0,,
+real,Cat,data\external\real\Cat\Screenshot_20261123_233623_Google.jpg,79918384b46eb305fa46d24993a819bd,Dataset/Cat/Screenshot_20261123_233623_Google.jpg,0,,
+real,Cup,data\external\real\Cup\IMG_6609.jpg,ecaa65d9c214de4153d40b8cbaac39f6,Dataset/Cup/IMG_6609.HEIC,0,,
+real,Table,data\external\real\Table\download (3).jpg,8209b069055b5aa04d3149f4a1a7ecbe,Dataset/Table /download (3).jpg,0,,
+real,Bus,data\external\real\Bus\IMG_6680.jpg,9e788a0b0385a58809405d509a83c500,Dataset/Bus/IMG_6680.JPG,0,,
+real,Chair,data\external\real\Chair\IMG_6649.jpg,fc8fe5e7f25b2575d3f0299dd5d688ff,Dataset/Chair/IMG_6649.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6678.jpg,9f5feb1ba0db5937e98c983f458e71e6,Dataset/Bus/IMG_6678.JPG,0,,
+real,People,data\external\real\People\IMG_6641.jpg,8190bfeaa09670b9842d681acecae5d1,Dataset/People/IMG_6641.PNG,0,,
+real,Cup,data\external\real\Cup\IMG_6608.jpg,d6472c4a44c8fdad23d53d9169ad5341,Dataset/Cup/IMG_6608.HEIC,0,,
+real,People,data\external\real\People\IMG_6645.jpg,27577a48089a8c24e9c6c62b5b1440dd,Dataset/People/IMG_6645.PNG,0,,
+real,Bus,data\external\real\Bus\IMG_6664.jpg,2c8643dbe906ac6fbdced9856011bc18,Dataset/Bus/IMG_6664.JPG,0,,
+real,Chair,data\external\real\Chair\IMG_0080.jpg,09f0ddb5ee7a50900706600a7c01cd7b,Dataset/Chair/IMG_0080.JPG,0,,
+real,Cat,data\external\real\Cat\att.yAsN8mD20_HMpAY4DuYcbzJw45MoNBeWzvkjgp20EuI.jpg,4c7abf78e801caa591e9230670b9577c,Dataset/Cat/att.yAsN8mD20_HMpAY4DuYcbzJw45MoNBeWzvkjgp20EuI.jpg,0,,
+real,Car,data\external\real\Car\IMG_6516.jpg,a63455f297d9c8973ec833bf75aa3fdb,Dataset/Car/IMG_6516.HEIC,0,,
+real,People,data\external\real\People\IMG_6640.jpg,941ff50395db1c4029cc14262e1b529f,Dataset/People/IMG_6640.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6666.jpg,004ae81fa40ae0192e19b0c7ddb141d8,Dataset/Bus/IMG_6666.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6663.jpg,e0509a11f1293d34b756fd69b87caa7e,Dataset/Bus/IMG_6663.JPG,0,,
+real,Table,data\external\real\Table\IMG_6651.jpg,79ff834b45d384cf53c112bdfe56ff13,Dataset/Table /IMG_6651.HEIC,0,real:real\Chair\IMG_6651.jpg,
+real,Chair,data\external\real\Chair\20261123_223616.jpg,dc9ba58d1339b013864e15459cc4edf4,Dataset/Chair/20261123_223616.jpg,0,,
+real,Chair,data\external\real\Chair\20261123_230807.jpg,626655918a6cb2156cc9cf6b281a42e6,Dataset/Chair/20261123_230807.jpg,0,,
+real,Cup,data\external\real\Cup\IMG_6603.jpg,9c1681cef9147248667312da80df42c0,Dataset/Cup/IMG_6603.HEIC,0,,
+real,People,data\external\real\People\IMG_6643.jpg,b43692e3507a58ca44d8f9745b91310e,Dataset/People/IMG_6643.PNG,0,,
+real,Cup,data\external\real\Cup\IMG_6594.jpg,ba0b149fb183833119ee7ecd1fc5c527,Dataset/Cup/IMG_6594.HEIC,0,,
+real,Chair,data\external\real\Chair\20261123_223623.jpg,ae888bf328da7d3f1754f45a66daa4fb,Dataset/Chair/20261123_223623.jpg,0,,
+real,Table,data\external\real\Table\What is Home_ - Devraj Chaliha.jpg,52a3213c375da5424d7585c5db36434d,Dataset/Table /What is Home_ - Devraj Chaliha.jpg,0,,
+real,Chair,data\external\real\Chair\IMG_6484.jpg,97cbf0d415dc4e1dc33b2d9e0d3297a8,Dataset/Chair/IMG_6484.HEIC,0,,
+real,Table,data\external\real\Table\IMG_6667.jpg,d9633a80a55f0ba05e10fa8764781389,Dataset/Table /IMG_6667.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6662.jpg,d683f01d84f8d900743b885a360832b3,Dataset/Bus/IMG_6662.JPG,0,,
+real,Car,data\external\real\Car\IMG_0091.jpg,2ffb380eb9177f967f827dfe64de4e3c,Dataset/Car/IMG_0091.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6522.jpg,a276a4a62cfecd0fa9db28be5e33bb0a,Dataset/Bus/IMG_6522.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6602.jpg,72bdf5cc710e4bf84e846eb34cb53852,Dataset/Cup/IMG_6602.HEIC,0,,
+real,People,data\external\real\People\20261123_223247.jpg,bb6259ac0b79bdcd71a6044b385a54ab,Dataset/People/20261123_223247.jpg,0,,
+real,Bus,data\external\real\Bus\IMG_6676.jpg,7a3cf21bf7e9301bab5123c95e6d3f5a,Dataset/Bus/IMG_6676.JPG,0,,
+real,Table,data\external\real\Table\IMG_6485.jpg,edec29e4166c8511d9f45694e775068f,Dataset/Table /IMG_6485.HEIC,0,,
+real,Cat,data\external\real\Cat\att.e3b8Y4Ak8cUCmJlKlyalPJHGMUTjGqFF0auU-M3bpUY.jpg,8df47a64928d9b1420efbe9c915bed11,Dataset/Cat/att.e3b8Y4Ak8cUCmJlKlyalPJHGMUTjGqFF0auU-M3bpUY.jpg,0,,
+real,Cup,data\external\real\Cup\IMG_0108.jpg,8e0d5548e2016569181414dc36794e13,Dataset/Cup/IMG_0108.JPG,0,,
+real,Car,data\external\real\Car\IMG_0101.jpg,75a2831e33897c665b9f0bdd4cccf2d0,Dataset/Car/IMG_0101.JPG,0,,
+real,Cup,data\external\real\Cup\IMG_6597.jpg,bb98dac5fcb1a6fa1a343a778449ca98,Dataset/Cup/IMG_6597.HEIC,0,,
+real,Car,data\external\real\Car\IMG_6517.jpg,6bb1f1b7582e75326c8d7dcb9185eb18,Dataset/Car/IMG_6517.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6600.jpg,291d7217c27a09252db17c7b4e8f09af,Dataset/Cup/IMG_6600.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6659.jpg,7c8a2ccb7640d52acf647c9b45a3d2ce,Dataset/Bus/IMG_6659.PNG,0,,
+real,Chair,data\external\real\Chair\20261123_223203.jpg,f4207628dfe9e1a60a9c95ae91f690f9,Dataset/Chair/20261123_223203.jpg,0,,
+real,People,data\external\real\People\20261123_223222.jpg,e3e940b45f74a2f42506ff2964301669,Dataset/People/20261123_223222.jpg,0,,
+real,People,data\external\real\People\IMG_6639.jpg,cb9fbd657b9bbc6e02a11ccd34d39c7d,Dataset/People/IMG_6639.JPG,0,,
+real,Table,data\external\real\Table\IMG_6669.jpg,f717075d03f90eba9358642f5f485cc3,Dataset/Table /IMG_6669.HEIC,0,,
+real,People,data\external\real\People\IMG_6499.jpg,52e370032aba853d682c8fbacb884705,Dataset/People/IMG_6499.HEIC,0,,
+real,Chair,data\external\real\Chair\IMG_0078.jpg,3558cdac1a717d6249f4b38a66f5dd71,Dataset/Chair/IMG_0078.JPG,0,,
+real,People,data\external\real\People\20261123_204455.jpg,1797147feef8703951fad4e23bd36640,Dataset/People/20261123_204455.jpg,0,,
+real,Table,data\external\real\Table\IMG_6650.jpg,cab58e5e4c1e2bea2d9f00a72cba87db,Dataset/Table /IMG_6650.HEIC,0,,
+real,Bus,data\external\real\Bus\IMG_6492.jpg,a62f53080523a59e4ba0c141d6b24047,Dataset/Bus/IMG_6492.HEIC,0,,
+real,Table,data\external\real\Table\IMG_6653.jpg,c7e271929fedc18508c48bbb8bb765a1,Dataset/Table /IMG_6653.HEIC,0,,
+real,Table,data\external\real\Table\IMG_6480.jpg,dd7748fca406d07c1246dc6dc532c8f3,Dataset/Table /IMG_6480.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6610.jpg,ff7b5b59e0fe1365c9bb53eb0d888e7a,Dataset/Cup/IMG_6610.HEIC,0,,
+real,Table,data\external\real\Table\IMG_6668.jpg,fc766701daaecf0c38b1cab82049ac54,Dataset/Table /IMG_6668.HEIC,0,,
+real,Cat,data\external\real\Cat\att.DbQ0pQXWoC0IAPmH3axjI_yawt_59S9Mdc4eKDtYvjU.jpg,0b9818a4eebddddd431a14ae31389dd0,Dataset/Cat/att.DbQ0pQXWoC0IAPmH3axjI_yawt_59S9Mdc4eKDtYvjU.jpg,0,,
+real,Car,data\external\real\Car\IMG_0093.jpg,dd3928e92a676c3140d1acc91804b472,Dataset/Car/IMG_0093.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6670.jpg,e7b470eca7f5c7e778c911a962d25d3e,Dataset/Bus/IMG_6670.JPG,0,,
+real,Table,"data\external\real\Table\I like this image because even though there_s some light coming in it still feels dark like I_d imagine James and Sarah_s apartment_ I think the clutter is also a good touch and gives me that lived-in but dark, not.jpg",2d3fcadcb88dbd59e5291236a0785537,"Dataset/Table /I like this image because even though there_s some light coming in it still feels dark like I_d imagine James and Sarah_s apartment_ I think the clutter is also a good touch and gives me that lived-in but dark, not .jpg",0,,
+real,People,data\external\real\People\20261123_204321.jpg,00635c3bef33d85d29c972d20ad3999a,Dataset/People/20261123_204321.jpg,0,,
+real,Car,data\external\real\Car\IMG_6527.jpg,7951214a6e4eb93c73222c9a4bc58d3c,Dataset/Car/IMG_6527.HEIC,0,,
+real,People,data\external\real\People\IMG_6642.jpg,5ba60e9f98d27fc243121e06b141031b,Dataset/People/IMG_6642.PNG,0,,
+real,Cup,data\external\real\Cup\IMG_6599.jpg,62af17eeca08c8b2763bcf61a65500d3,Dataset/Cup/IMG_6599.HEIC,0,,
+real,People,data\external\real\People\IMG_6469.jpg,28453889d3351271a0998556cc8bb23f,Dataset/People/IMG_6469.PNG,0,,
+real,Table,data\external\real\Table\IMG_6483.jpg,92d582700d23228cd1e769ca694b1321,Dataset/Table /IMG_6483.HEIC,0,,
+real,Car,data\external\real\Car\IMG_0096.jpg,a78efa93b2a7049928811fea11419944,Dataset/Car/IMG_0096.JPG,0,,
+real,Bus,data\external\real\Bus\IMG_6660.jpg,d56ef7d4cd965084bd788f303988e9ad,Dataset/Bus/IMG_6660.PNG,0,,
+real,Table,data\external\real\Table\IMG_6479.jpg,f2956da517a8ba75be927167d3a65cfa,Dataset/Table /IMG_6479.HEIC,0,,
+real,Table,data\external\real\Table\IMG_6529.jpg,6a1e9897dc08e304b9aa0f99bf685570,Dataset/Table /IMG_6529.HEIC,0,,
+real,Car,data\external\real\Car\IMG_0098.jpg,70467eb05d7ccd1d510098933f5e8b3e,Dataset/Car/IMG_0098.JPG,0,,
+real,People,data\external\real\People\20261123_222834.jpg,d75b32fdb17e3ff277aa46a2d95aa268,Dataset/People/20261123_222834.jpg,0,,
+real,Boat,data\external\real\Boat\Screenshot_20261121_223330_Google.jpg,75e3484f1ecc377dac49d75084795cc0,Dataset/Boat/Screenshot_20261121_223330_Google.jpg,0,,
+real,People,data\external\real\People\20261123_222525.jpg,e4095e6b8bd0e7b3e5af3e6880d882d4,Dataset/People/20261123_222525.jpg,0,,
+real,People,data\external\real\People\IMG_6501.jpg,8d7fd18ac62153ffe0a36a6f2dedbf3d,Dataset/People/IMG_6501.HEIC,0,,
+real,Car,data\external\real\Car\IMG_0092.jpg,b12e470166d887fa169c694b455937b8,Dataset/Car/IMG_0092.JPG,0,,
+real,Car,data\external\real\Car\IMG_6518.jpg,0cd80c121986fbe5cf719a9814153478,Dataset/Car/IMG_6518.HEIC,0,,
+real,People,data\external\real\People\IMG_6644.jpg,bc8fa10f815fb5fb6b84486b9da6451d,Dataset/People/IMG_6644.PNG,0,,
+real,People,data\external\real\People\20261123_222505.jpg,4dcf999de6d458052562589dce8b4e77,Dataset/People/20261123_222505.jpg,0,,
+real,People,data\external\real\People\20261123_223745.jpg,5a12307f5e9893c5bcef8d8bf24cc8a9,Dataset/People/20261123_223745.jpg,0,,
+real,Boat,data\external\real\Boat\2.jpg,ce0082f490615348207887cb7f7129a5,Dataset/Boat/2.jpg,0,,
+real,Car,data\external\real\Car\IMG_0099.jpg,c07d02cd1911b9ade25be018b642eaf4,Dataset/Car/IMG_0099.JPG,0,,
+real,Car,data\external\real\Car\IMG_0100.jpg,b8117c9ead60cf495636a83552170370,Dataset/Car/IMG_0100.JPG,0,,
+real,Boat,data\external\real\Boat\17.jpg,c92cbc22636002efc0483cfac0dfb163,Dataset/Boat/17.jpg,0,,
+real,People,data\external\real\People\20261123_204242.jpg,27e9fea7716f60f0e27f29d54fbcddd4,Dataset/People/20261123_204242.jpg,0,,
+real,Chair,data\external\real\Chair\20261123_230959.jpg,48465f27dc81e756702023d507fd90c4,Dataset/Chair/20261123_230959.jpg,0,,
+real,Car,data\external\real\Car\IMG_6519.jpg,87818b94f6968b191658069e8c7483f6,Dataset/Car/IMG_6519.HEIC,0,,
+real,Boat,data\external\real\Boat\14.jpg,a43cd5bab8a954ab69695643ac8de85b,Dataset/Boat/14.jpg,0,,
+real,Table,data\external\real\Table\IMG_6654.jpg,ff482b9ea6e3d0963a47f6ab851438cb,Dataset/Table /IMG_6654.HEIC,0,,
+real,Boat,data\external\real\Boat\12.jpg,298f4b5f5250237d97b9a5f748855bb9,Dataset/Boat/12.jpg,0,,
+real,Bus,data\external\real\Bus\IMG_6679.jpg,1318f1db4627b793c1960dd123234d40,Dataset/Bus/IMG_6679.JPG,0,,
+real,Boat,data\external\real\Boat\10.jpg,5fc156d471e05a52e75ea91236b944b6,Dataset/Boat/10.jpg,0,,
+real,People,data\external\real\People\20261123_222620.jpg,41426e567fb59c3d520be0a80c8564f6,Dataset/People/20261123_222620.jpg,0,,
+real,Cup,data\external\real\Cup\IMG_6593.jpg,e64744b9d20cf8e19ade1267eadc2c1b,Dataset/Cup/IMG_6593.HEIC,0,,
+real,People,data\external\real\People\IMG_6524.jpg,e8de425b6aa28f256bfdde47288719bc,Dataset/People/IMG_6524.HEIC,0,,
+real,Bottle,data\external\real\Bottle\IMG_0103.jpg,59049ff74b6be6c892bc2a9a64572920,Dataset/Bottle/IMG_0103.JPG,0,,
+real,Car,data\external\real\Car\IMG_6515.jpg,a978f1debc802b1bac605955f3903624,Dataset/Car/IMG_6515.HEIC,0,,
+real,Boat,data\external\real\Boat\16.jpg,f4f725cf0fc63db96ac8db025bf37e5e,Dataset/Boat/16.jpg,0,,
+real,Boat,data\external\real\Boat\1.jpg,bb3e4c74c8580685b41804803cc4734a,Dataset/Boat/1.jpg,0,,
+real,Boat,data\external\real\Boat\6.jpg,f2dd72165ae64bcda6bfdd185b37e2ee,Dataset/Boat/6.jpg,0,,
+real,Bottle,data\external\real\Bottle\IMG_0105.jpg,8fad802345a24db7d63eb24886a7d077,Dataset/Bottle/IMG_0105.JPG,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6524.jpg,e8de425b6aa28f256bfdde47288719bc,Dataset/Bicycle /IMG_6524.HEIC,0,real:real\People\IMG_6524.jpg,
+real,Cat,data\external\real\Cat\att.aqIHU41GbBFT0yhHkx_dSTzpi_aHoBYwKYW0ob8kK-w.jpg,56313411e91651780a21d6d064ec4959,Dataset/Cat/att.aqIHU41GbBFT0yhHkx_dSTzpi_aHoBYwKYW0ob8kK-w.jpg,0,,
+real,Boat,data\external\real\Boat\Screenshot_20261121_223137_Google.jpg,81fff76750e9d3096987b33869720958,Dataset/Boat/Screenshot_20261121_223137_Google.jpg,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6544.jpg,07802d6889773cea59fdba419e3e417a,Dataset/Bicycle /IMG_6544.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6512.jpg,7962f3ea264c4d812e5936919596e0c4,Dataset/Motorbike /IMG_6512.HEIC,0,,
+real,Chair,data\external\real\Chair\IMG_0077.jpg,bb1a0baea0a42da2749f1dcd33ed5637,Dataset/Chair/IMG_0077.JPG,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6556.jpg,ec7fd7093d13274b3c5564851b5f9759,Dataset/Motorbike /IMG_6556.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6510.jpg,e28c1b6b0ed88cbc6f564b704bb8c740,Dataset/Motorbike /IMG_6510.HEIC,0,,
+real,Table,data\external\real\Table\IMG_6661.jpg,6828675a844e16b5c340dd1746c0df61,Dataset/Table /IMG_6661.PNG,0,real:real\Chair\IMG_6661.jpg,
+real,Bottle,data\external\real\Bottle\20261123_230653.jpg,8921086996dafcc9230dad4079eb3e60,Dataset/Bottle/20261123_230653.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6513.jpg,20a15db55d3934f0cab70d42d7ee2ebd,Dataset/Motorbike /IMG_6513.HEIC,0,,
+real,Bottle,data\external\real\Bottle\IMG_0104.jpg,9f92ebf9352da50f1f41954a1993a558,Dataset/Bottle/IMG_0104.JPG,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6509.jpg,fcb8c0197a9823d98c1b17135ece7085,Dataset/Motorbike /IMG_6509.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6546.jpg,16c0af258a2022aa497baf0e682cfda3,Dataset/Bicycle /IMG_6546.HEIC,0,,
+real,Table,data\external\real\Table\IMG_0118.jpg,5bab4cafcad0c23b46785de26314f719,Dataset/Table /IMG_0118.JPG,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6501.jpg,8d7fd18ac62153ffe0a36a6f2dedbf3d,Dataset/Bicycle /IMG_6501.HEIC,0,real:real\People\IMG_6501.jpg,
+real,Boat,data\external\real\Boat\IMG_f2c1075c-1aea-4205-8f91-03a9ec282794.jpg,07ff03c9ec4d13be0a9f1755a4cebde0,Dataset/Boat/IMG_f2c1075c-1aea-4205-8f91-03a9ec282794.png,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_0088.jpg,7a89d7ff7743f7a643040454f1f0b767,Dataset/Motorbike /IMG_0088.JPG,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_0082.jpg,8fe3a7311d2953bdaa1932b42581f76f,Dataset/Motorbike /IMG_0082.JPG,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6548.jpg,a93a53808e2a49942ed4b16734a03249,Dataset/Bicycle /IMG_6548.HEIC,0,,
+real,Boat,data\external\real\Boat\18.jpg,40858e9abe74e1494a5d7eca4059fc5b,Dataset/Boat/18.jpg,0,,
+real,Dog,data\external\real\Dog\c5a1b332-f265-4943-875f-8b81262397a6.jpg,d1ffe128d39963166fbf760fd96b9186,Dataset/Dog/c5a1b332-f265-4943-875f-8b81262397a6.jpg,0,,
+real,People,data\external\real\People\20261123_222449.jpg,8b1413b2ae1f60e216b69ba3b7a8f93c,Dataset/People/20261123_222449.jpg,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6490.jpg,8c33310715b63bf4a9aa71d53c7f3024,Dataset/Bicycle /IMG_6490.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6547.jpg,83d9b827d260227427edf9075d4ff222,Dataset/Bicycle /IMG_6547.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_0089.jpg,424fd4fc5003310e17fefcf755ad0c23,Dataset/Motorbike /IMG_0089.JPG,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6541.jpg,a06528218f97d4cde5135e978173d11b,Dataset/Bicycle /IMG_6541.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6598.jpg,31a3b32188d4cee2e2b962afcc553b61,Dataset/Cup/IMG_6598.HEIC,0,,
+real,Boat,data\external\real\Boat\13.jpg,a600d2c63720102cec5ec6fcb74ebf18,Dataset/Boat/13.jpg,0,,
+real,Boat,data\external\real\Boat\11.jpg,900ef2d093349d5014fe812d2563c9fe,Dataset/Boat/11.jpg,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6508.jpg,72a4b57ac120e23e3cb97a866be824f1,Dataset/Bicycle /IMG_6508.HEIC,0,,
+real,Boat,data\external\real\Boat\19.jpg,57aa1be72b1b5c0d552d9b0f0d2d756d,Dataset/Boat/19.jpg,0,,
+real,Boat,data\external\real\Boat\4.jpg,6e7e036a10e7c4073006dfafa85524bf,Dataset/Boat/4.jpg,0,,
+real,Bottle,data\external\real\Bottle\IMG_0075.jpg,ac7888fb1c96202dd847811c09065535,Dataset/Bottle/IMG_0075.JPG,0,,
+real,Boat,data\external\real\Boat\IMG_08e0a479-26ec-462a-a52b-deff0e985d9d.jpg,053d0edd5ac989bf17a6bace491e5e4f,Dataset/Boat/IMG_08e0a479-26ec-462a-a52b-deff0e985d9d.webp,0,,
+real,Bottle,data\external\real\Bottle\20261123_220147.jpg,7fcdbe00ff953086ef7de879a5c591df,Dataset/Bottle/20261123_220147.jpg,0,,
+real,Dog,data\external\real\Dog\IMG_6475.jpg,1eb75d552d422d3fe19134d97eaf5db5,Dataset/Dog/IMG_6475.JPG,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6491.jpg,a2ce62f0608468a1408ce5185f3599eb,Dataset/Bicycle /IMG_6491.HEIC,0,,
+real,Cat,data\external\real\Cat\IMG_6476.jpg,88594790f9072cfbfd5ea32fa7070d60,Dataset/Cat/IMG_6476.JPG,0,,
+real,Boat,data\external\real\Boat\3.jpg,d2004c8cc00d4ba35c3964984412c91d,Dataset/Boat/3.jpg,0,,
+real,Dog,data\external\real\Dog\e371df79-d6be-454a-bb71-472396862f30.jpg,7845c3fd78181782c5aec000713ba656,Dataset/Dog/e371df79-d6be-454a-bb71-472396862f30.jpg,0,,
+real,Dog,data\external\real\Dog\ef6e6bab-f95a-487d-ab5f-ea8270c7d39e.jpg,d142529dfc9f76225e305f756b364404,Dataset/Dog/ef6e6bab-f95a-487d-ab5f-ea8270c7d39e.jpg,0,,
+real,Boat,data\external\real\Boat\Screenshot_20261121_223154_Google.jpg,5bc521f723002d98c92227399a5f1d9b,Dataset/Boat/Screenshot_20261121_223154_Google.jpg,0,,
+real,Table,data\external\real\Table\download (10).jpg,1151fd90cddf8f67cfaf9f44c2b074fd,Dataset/Table /download (10).jpg,0,,
+real,Bus,data\external\real\Bus\IMG_6665.jpg,0170c8ec6bd1cb958a5abd3ccaa11456,Dataset/Bus/IMG_6665.JPG,0,,
+real,Bottle,data\external\real\Bottle\IMG_6616.jpg,d6e63f07ce622f43735b36f6b4907a71,Dataset/Bottle/IMG_6616.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_0090.jpg,4efb890bf2a15cd9e348a6ac6c2865c6,Dataset/Motorbike /IMG_0090.JPG,0,,
+real,Bottle,data\external\real\Bottle\20261123_230543.jpg,5b0728c9138e624a1c1cab965929d11e,Dataset/Bottle/20261123_230543.jpg,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_d49d5a12-6012-4e32-9763-a8e56cb28b42.jpg,8c7e3305bcd2d54b9eb3978bb0abcfd0,Dataset/Bicycle /IMG_d49d5a12-6012-4e32-9763-a8e56cb28b42.jpg,0,,
+real,People,data\external\real\People\IMG_6647.jpg,2ce089e139d9e04e064210f765ae29d4,Dataset/People/IMG_6647.PNG,0,,
+real,Bottle,data\external\real\Bottle\IMG_0072.jpg,faf16720a794d4dff1a3e3f91c86ec8b,Dataset/Bottle/IMG_0072.JPG,0,,
+real,Dog,data\external\real\Dog\IMG_6474.jpg,54e7fd94d9b3f9447c1dc9af02ed379b,Dataset/Dog/IMG_6474.JPG,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6511.jpg,bbad4a2069745e9b20f0bc4982b7ff1e,Dataset/Motorbike /IMG_6511.HEIC,0,real:real\People\IMG_6511.jpg,
+real,Bicycle,data\external\real\Bicycle\IMG_b7ec2424-38cc-4d63-8986-ed40b458411d.jpg,ab51b0299cf02bd7a345ba8d3085d3d0,Dataset/Bicycle /IMG_b7ec2424-38cc-4d63-8986-ed40b458411d.jpg,0,,
+real,Boat,data\external\real\Boat\15.jpg,4923caebb159424b30652d5c597a6eea,Dataset/Boat/15.jpg,0,,
+real,Dog,data\external\real\Dog\20261123_222415.jpg,3dc986f1fa19c7b60eca949d63aa396a,Dataset/Dog/20261123_222415.jpg,0,,
+real,Bottle,data\external\real\Bottle\IMG_6624.jpg,7d3c474d568c528b90c6bb7a1006edba,Dataset/Bottle/IMG_6624.HEIC,0,,
+real,Bottle,data\external\real\Bottle\IMG_6625.jpg,9def21a7c2079f0dd0e20ed7dda63613,Dataset/Bottle/IMG_6625.HEIC,0,,
+real,Cup,data\external\real\Cup\IMG_6611.jpg,74e8cb10fd15b7f8d586ef16ad1cbf3c,Dataset/Cup/IMG_6611.HEIC,0,,
+real,Bottle,data\external\real\Bottle\IMG_6627.jpg,703f9f5b17935933156f44c908c97890,Dataset/Bottle/IMG_6627.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_ceaf6937-cded-4546-aacf-1044b7def267.jpg,a994276ac4266aa719cd6536e6f770d4,Dataset/Bicycle /IMG_ceaf6937-cded-4546-aacf-1044b7def267.jpg,0,,
+real,Car,data\external\real\Car\IMG_0097.jpg,8a3d5738df81c632e38a24be9c437693,Dataset/Car/IMG_0097.JPG,0,,
+real,Bottle,data\external\real\Bottle\IMG_6626.jpg,94e4e5dce61ec3a7386154e4f1b1086d,Dataset/Bottle/IMG_6626.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_0102.jpg,3afe2964ee0bd7f60d82e761d0b7463a,Dataset/Motorbike /IMG_0102.JPG,0,,
+real,Bottle,data\external\real\Bottle\IMG_6613.jpg,9bc46e0f6817114b628fd0adc9a32f57,Dataset/Bottle/IMG_6613.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6526.jpg,6b4e9472b1b6dfcd7326d05304809ded,Dataset/Bicycle /IMG_6526.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6536.jpg,47d785b837b915cee2d56b0ee339e731,Dataset/Motorbike /IMG_6536.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6533.jpg,aafd50fb5bd3c57ae625069414285c0b,Dataset/Bicycle /IMG_6533.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\20261123_224009.jpg,784e61c5af975cbf8a9f50750d502358,Dataset/Bicycle /20261123_224009.jpg,0,,
+real,Bottle,data\external\real\Bottle\IMG_0076.jpg,3b07539654f1228a25274a54bcea7526,Dataset/Bottle/IMG_0076.JPG,0,,
+real,Dog,data\external\real\Dog\20261123_222413.jpg,6eeb419f8a51d7c23e97c2013ba534a2,Dataset/Dog/20261123_222413.jpg,0,,
+real,Bottle,data\external\real\Bottle\20261123_230558.jpg,7759fc0de14d822507fe312bc8712fd0,Dataset/Bottle/20261123_230558.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6549.jpg,095a43b96a2c0c83d1b0db683172bf20,Dataset/Motorbike /IMG_6549.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6553.jpg,c3695c8b5492e9b8de613829a3935a60,Dataset/Motorbike /IMG_6553.HEIC,0,,
+real,Dog,data\external\real\Dog\IMG_6539.jpg,d3f64ff42bdfbb5351921e218ad85d08,Dataset/Dog/IMG_6539.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6494.jpg,1af9481b297041e54651181f6d88a54c,Dataset/Motorbike /IMG_6494.HEIC,0,,
+real,Dog,data\external\real\Dog\29899b00-3900-4db1-b0c6-f4455773fcba.jpg,4aa0fd61d4faf6badb24217cf8f760ad,Dataset/Dog/29899b00-3900-4db1-b0c6-f4455773fcba.jpg,0,,
+real,Dog,data\external\real\Dog\IMG_6540.jpg,d280b5a2fb65d0313dcf7107b3da598b,Dataset/Dog/IMG_6540.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6554.jpg,d8287f2686319f1328e93a709c0ed8b5,Dataset/Motorbike /IMG_6554.HEIC,0,,
+real,Dog,data\external\real\Dog\bd5b110d-9ec7-4091-910e-2ccd3ad28edd.jpg,42942ee2c4fdb6482cc60ad9be10260b,Dataset/Dog/bd5b110d-9ec7-4091-910e-2ccd3ad28edd.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6545.jpg,ff876155b8453b48f1604219f641a72b,Dataset/Motorbike /IMG_6545.HEIC,0,,
+real,Dog,data\external\real\Dog\IMG_6531.jpg,09670794dc17ef50ebf92d992d310de3,Dataset/Dog/IMG_6531.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6535.jpg,db2686111b56029e7cc94a2210231851,Dataset/Motorbike /IMG_6535.HEIC,0,,
+real,Dog,data\external\real\Dog\IMG_6532.jpg,38451097de7bf48a3678ee817d564aed,Dataset/Dog/IMG_6532.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6534.jpg,3681db2d9bd7d3c65a8f421faa06b2ac,Dataset/Motorbike /IMG_6534.HEIC,0,,
+real,Dog,data\external\real\Dog\a012b0c1-4848-41fa-a81e-ec3a36937047.jpg,b2ece420c4ec10a552fc9f0cd10a5dae,Dataset/Dog/a012b0c1-4848-41fa-a81e-ec3a36937047.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6551.jpg,4e7b90eceb344f3161e6ac167b730d9d,Dataset/Motorbike /IMG_6551.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_51f4c3b6-c944-4dd0-bd86-56e820c5d31d.jpg,610b69e1c58e326ba4b55a56def9cc35,Dataset/Bicycle /IMG_51f4c3b6-c944-4dd0-bd86-56e820c5d31d.jpg,0,,
+real,Bottle,data\external\real\Bottle\20261123_220142.jpg,d9d01316edb669744e37fc53e0961641,Dataset/Bottle/20261123_220142.jpg,0,,
+real,Dog,data\external\real\Dog\IMG_6538.jpg,4b17090c8e773872865414b2f5608d73,Dataset/Dog/IMG_6538.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6555.jpg,58aa24898100f77a3f254faf436d3057,Dataset/Motorbike /IMG_6555.HEIC,0,,
+real,Bottle,data\external\real\Bottle\IMG_6615.jpg,9c2de796a93a8bd24c93c226e063b061,Dataset/Bottle/IMG_6615.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6504.jpg,d7dca0c61b72e6eaff086d3f44e7eaf6,Dataset/Motorbike /IMG_6504.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6552.jpg,b54feeb0b17499d691106ebadbde6c2e,Dataset/Motorbike /IMG_6552.HEIC,0,,
+real,Bicycle,data\external\real\Bicycle\20261123_223955.jpg,65d547cc0b037c710316c7c10e514801,Dataset/Bicycle /20261123_223955.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_0087.jpg,2fa6ee06c5536290027553be0fcc7da5,Dataset/Motorbike /IMG_0087.JPG,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_01645d96-6799-48b0-99ce-f025e27f4c0c.jpg,93f5138c279beb67f3eee218e805f086,Dataset/Bicycle /IMG_01645d96-6799-48b0-99ce-f025e27f4c0c.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6543.jpg,54327ef4299dd8b206f2efbe271917a9,Dataset/Motorbike /IMG_6543.HEIC,0,,
+real,Dog,data\external\real\Dog\06d4385b-5254-4e1e-8b8c-181c22152f59.jpg,b1b42514a54135fa69cff41cb44a83f3,Dataset/Dog/06d4385b-5254-4e1e-8b8c-181c22152f59.jpg,0,,
+real,Dog,data\external\real\Dog\5f3aa6fe-4453-475e-89e2-a7c51cb66949.jpg,075797f797c5259467f97267dfe32517,Dataset/Dog/5f3aa6fe-4453-475e-89e2-a7c51cb66949.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6550.jpg,72aada7b6dec3181a8ff1cc23ad6a501,Dataset/Motorbike /IMG_6550.HEIC,0,,
+real,Dog,data\external\real\Dog\20261123_223629.jpg,39f2f71232cef14ba04fee57715fe03c,Dataset/Dog/20261123_223629.jpg,0,,
+real,Boat,data\external\real\Boat\IMG_c6c76656-f7f2-4689-be6b-dd16ee713100.jpg,8a70e4ad4a718b1dee38a9957ebf5861,Dataset/Boat/IMG_c6c76656-f7f2-4689-be6b-dd16ee713100.jpg,0,,
+real,Bottle,data\external\real\Bottle\20261123_230622.jpg,d20a0ed0d3860c40f0fe19d7f5f926b4,Dataset/Bottle/20261123_230622.jpg,0,,
+real,Dog,data\external\real\Dog\IMG_6530.jpg,17b159703c9387560938ddee8fdca84a,Dataset/Dog/IMG_6530.HEIC,0,,
+real,Bottle,data\external\real\Bottle\IMG_6614.jpg,21ae9cf22e7b898ce9bf971670132680,Dataset/Bottle/IMG_6614.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6503.jpg,231969a4ab0d93d970e324d275b5a732,Dataset/Motorbike /IMG_6503.HEIC,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6493.jpg,d92584690ba4a3513e2bf36bc34053be,Dataset/Motorbike /IMG_6493.HEIC,0,,
+real,Car,data\external\real\Car\IMG_0094.jpg,9d40b17899c752dba710a85c4ddc702b,Dataset/Car/IMG_0094.JPG,0,,
+real,Bicycle,data\external\real\Bicycle\IMG_6542.jpg,5593b9b74de604a505ddb16f2ad8927d,Dataset/Bicycle /IMG_6542.HEIC,0,,
+real,Dog,data\external\real\Dog\a9d32b12-7123-4c42-8853-a0f6e74ce09a.jpg,3e9364fc80ca3f1497172ec813b55a9a,Dataset/Dog/a9d32b12-7123-4c42-8853-a0f6e74ce09a.jpg,0,,
+real,Boat,data\external\real\Boat\5.jpg,1d3eecfaf77d05a2293c10791e53ef2d,Dataset/Boat/5.jpg,0,,
+real,Motorbike,data\external\real\Motorbike\IMG_6537.jpg,29cd15567bd645291af9db2534d16b80,Dataset/Motorbike /IMG_6537.HEIC,0,,
+edited,Table,data\external\edited\Table\download (11).jpg,1e24f60551bbddfdf5c5d3b32744a4f5,Pinterest Dataset/table/download (11).jpg,0,,real
+edited,Table,data\external\edited\Table\golden light.jpg,905a2e2eea93a1ef71f3b6455d74a97c,Pinterest Dataset/table/golden light.jpg,0,,
+edited,Car,data\external\edited\Car\6.jpg,38c0aa134cf467dfac5361b82be5945d,Pinterest Dataset/car/6.jpg,0,,
+edited,Car,data\external\edited\Car\2.jpg,d77f03758617bdbb9d8d934346b6aa53,Pinterest Dataset/car/2.jpg,0,,
+edited,Table,data\external\edited\Table\download (6).jpg,55f05e20ab7fd63e9aaec87fc172b9e9,Pinterest Dataset/table/download (6).jpg,0,,
+edited,Car,data\external\edited\Car\20.jpg,dbc780db8489160339dcb519e7b53f5e,Pinterest Dataset/car/20.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\Yamaha R7.jpg,4dc760dae235d91812a07e59d1b314d3,Pinterest Dataset/motorbike/Yamaha R7.jpg,0,,
+edited,Table,data\external\edited\Table\download (9).jpg,21f843853437ee45fdafab7c9f627d50,Pinterest Dataset/table/download (9).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (5).jpg,c4af729f0bcebb2b391e5c1fe57af331,Pinterest Dataset/motorbike/download (5).jpg,0,,
+edited,Car,data\external\edited\Car\10.jpg,1de869adfc02397979bb4cd898710846,Pinterest Dataset/car/10.jpg,0,,
+edited,Table,"data\external\edited\Table\A seemingly full house, but there is something off_.jpg",c1f1fe133909346d0078d35cc22d2cbd,"Pinterest Dataset/table/A seemingly full house, but there is something off_.jpg",0,,
+edited,Car,data\external\edited\Car\17.jpg,4d7e713bbecba5df32a6cfe62643f372,Pinterest Dataset/car/17.jpg,0,,
+edited,Table,data\external\edited\Table\download (10).jpg,1151fd90cddf8f67cfaf9f44c2b074fd,Pinterest Dataset/table/download (10).jpg,0,,real
+edited,Table,data\external\edited\Table\download (5).jpg,18919034ad057e21bbe5f95940df10c3,Pinterest Dataset/table/download (5).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (12).jpg,b8165052f7665fd6c5c5408c847b46dd,Pinterest Dataset/motorbike/download (12).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (4).jpg,bd0536d376053a8119c32ac054566d72,Pinterest Dataset/motorbike/download (4).jpg,0,,
+edited,Car,data\external\edited\Car\8.jpg,b4cf3e61186bb7f7d328041fac08296a,Pinterest Dataset/car/8.jpg,0,,
+edited,Car,data\external\edited\Car\19.jpg,d7072dba7bf519b54edd3cbf638df6e5,Pinterest Dataset/car/19.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (10).jpg,86966b9ebcaf7518bc966aa0ff73e34b,Pinterest Dataset/motorbike/download (10).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (6).jpg,4b4feae0a303f1d33d2880f58db2128c,Pinterest Dataset/motorbike/download (6).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (7).jpg,e73d1df3733df0e1fd0b6cb4c5595be1,Pinterest Dataset/motorbike/download (7).jpg,0,,
+edited,Car,data\external\edited\Car\15.jpg,59fe48039e3f47ac6d0141b4a0423efb,Pinterest Dataset/car/15.jpg,0,,
+edited,Car,data\external\edited\Car\9.jpg,7991364653f55542c271995203c10d64,Pinterest Dataset/car/9.jpg,0,,
+edited,Car,data\external\edited\Car\4.jpg,dfefa9a0565bf75218f12244a52d1293,Pinterest Dataset/car/4.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\bike.jpg,bfc1f51e8cba9d35f6efb1d1cb7af828,Pinterest Dataset/motorbike/bike.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (3).jpg,1cc1fdd11b895dfefd5a8b2f779d1c7e,Pinterest Dataset/motorbike/download (3).jpg,0,,
+edited,Car,data\external\edited\Car\7.jpg,b82f8c098a0c943c011e7b762c53c0a5,Pinterest Dataset/car/7.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (9).jpg,f8b2c1ccacb802a4d7a0d2f22608f152,Pinterest Dataset/cat/download (9).jpg,0,,
+edited,Table,data\external\edited\Table\download (7).jpg,6a57157989c038088df0f06c5d57cdd5,Pinterest Dataset/table/download (7).jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\12.jpg,cb9d7516faea014b61196bdcaaac0b33,Pinterest Dataset/bicycle/12.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (6).jpg,9cd3ad510f0d6c06a26f49fd9dab1dd3,Pinterest Dataset/cat/download (6).jpg,0,,
+edited,Cat,data\external\edited\Cat\#BlackCat #CatPhotography #CatLovers #FelineCompanion #CatAesthetic #CatsofPinterest #PetPhotography #CatConnection #CatLife #CuteCats #CatObsessed #HumanAndCat #CatPortrait.jpg,f908b7847f5d63ce1e04243f6ad396b8,Pinterest Dataset/cat/#BlackCat #CatPhotography #CatLovers #FelineCompanion #CatAesthetic #CatsofPinterest #PetPhotography #CatConnection #CatLife #CuteCats #CatObsessed #HumanAndCat #CatPortrait.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (1).jpg,65298649e240dd613cf9e00fe32c0521,Pinterest Dataset/motorbike/download (1).jpg,0,,
+edited,Car,data\external\edited\Car\5.jpg,b63fbce8db81e1e1aa58aea78a23d777,Pinterest Dataset/car/5.jpg,0,,
+edited,Car,data\external\edited\Car\18.jpg,6db2e121ccf0a33c9584b985d9807404,Pinterest Dataset/car/18.jpg,0,,
+edited,Car,data\external\edited\Car\1.jpg,4c9b2a054f15c3a9fe2fec085196a9cd,Pinterest Dataset/car/1.jpg,0,,
+edited,Car,data\external\edited\Car\12.jpg,881d1aabeb1fed241dfdd663f265c229,Pinterest Dataset/car/12.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\R3 Yamaha.jpg,b764c9376455ea3f71e5ed8c70289fbb,Pinterest Dataset/motorbike/R3 Yamaha.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\13.jpg,f78fa69fa26e5fba9a85750e73d9faac,Pinterest Dataset/bicycle/13.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (8).jpg,566e25920b80338982b3b17a05c6ca2d,Pinterest Dataset/cat/download (8).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (9).jpg,4d8c406f27ed5735621c49ed55f95751,Pinterest Dataset/motorbike/download (9).jpg,0,,
+edited,Cat,data\external\edited\Cat\download (11).jpg,34e97d183bccbf548cdc661fad09da03,Pinterest Dataset/cat/download (11).jpg,0,,
+edited,Table,data\external\edited\Table\download (8).jpg,d46e9be1d96f41a540aa2a6d3af22935,Pinterest Dataset/table/download (8).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\srk125r.jpg,d0171fa1878ae3a2542be525276398b8,Pinterest Dataset/motorbike/srk125r.jpg,0,,
+edited,Cat,data\external\edited\Cat\Golden Hour Cat Shadow.jpg,c5686cebe0a94772044bc4463ff3c216,Pinterest Dataset/cat/Golden Hour Cat Shadow.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\10.jpg,a838458e33f2887bb9e5813fbdfec353,Pinterest Dataset/bicycle/10.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\The less ik the better I_m___.jpg,d32a05ea15e2d75e832516c73cab95a8,Pinterest Dataset/motorbike/The less ik the better I_m___.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\6.jpg,e39d6ef747c8402c653964841337b588,Pinterest Dataset/bicycle/6.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (10).jpg,0dc5b65c60b68016113717f3fce166f6,Pinterest Dataset/cat/download (10).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (8).jpg,b51a0592ab956028871e72cea6ab5296,Pinterest Dataset/motorbike/download (8).jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\9.jpg,cfab43784e42b08c687c975bd0867494,Pinterest Dataset/bicycle/9.jpg,0,,
+edited,Table,data\external\edited\Table\חדר חשוך.jpg,b9e10f9d025d6542f76aa07b554528df,Pinterest Dataset/table/חדר חשוך.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\Bottle to light up.jpg,0dd8d5a55417645279fcbc60f09c40d1,Pinterest Dataset/bottle/Bottle to light up.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\8.jpg,25b91c367e81b74d035756b0ac64d9bb,Pinterest Dataset/bicycle/8.jpg,0,,
+edited,Cat,data\external\edited\Cat\Cat aesthetic.jpg,1770f24df967b18795649c72dbab4ab3,Pinterest Dataset/cat/Cat aesthetic.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (1).jpg,b0dd5781648fce9df9b26629f0b0d793,Pinterest Dataset/cat/download (1).jpg,0,,
+edited,Table,data\external\edited\Table\#beckett #what-were #oque-onde #theatre  #teatroplastico.jpg,3ed4bb0ab4b0c6b3406c6c84b403df0e,Pinterest Dataset/table/#beckett #what-were #oque-onde #theatre  #teatroplastico.jpg,0,,
+edited,Table,data\external\edited\Table\The guest left.jpg,ac154150013a005f13e0b0bd1df0fd6f,Pinterest Dataset/table/The guest left.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (14).jpg,9453350f306fd21a4b2b24a176f6b017,Pinterest Dataset/bottle/download (14).jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\7.jpg,c83802096aec27d874a9834d4e61d5f3,Pinterest Dataset/bicycle/7.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\4.jpg,ffc1b0a3e326a1f24dc569335274e0fc,Pinterest Dataset/bicycle/4.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (12).jpg,520182edeb02e2a54057f612dfe8e682,Pinterest Dataset/bottle/download (12).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\SRK125R (1).jpg,c3e66bebc20756a80e69901fb38ca75e,Pinterest Dataset/motorbike/SRK125R (1).jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\little red bike.jpg,33a3ae59e3db1f3618121c8a3b1cd9cb,Pinterest Dataset/bicycle/little red bike.jpg,0,,
+edited,Table,data\external\edited\Table\What is Home_ - Devraj Chaliha.jpg,52a3213c375da5424d7585c5db36434d,Pinterest Dataset/table/What is Home_ - Devraj Chaliha.jpg,0,,real
+edited,Cat,data\external\edited\Cat\download (4).jpg,3611fc7381b7b6a6613766546d241d7f,Pinterest Dataset/cat/download (4).jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (11).jpg,0e7e40d958deed774ac53fc0cf5b64f9,Pinterest Dataset/bottle/download (11).jpg,0,,
+edited,Cat,data\external\edited\Cat\Safe place in the dark.jpg,9cc6592cdc5f4c35f2a59414ca0eedcf,Pinterest Dataset/cat/Safe place in the dark.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (4).jpg,8fe85d22ef9ca100f520db14f2dd990d,Pinterest Dataset/bottle/download (4).jpg,0,,
+edited,Cat,data\external\edited\Cat\night cat _ warm glow🐈_⬛.jpg,90ed015b70d9bbedafd4bae6bf16b152,Pinterest Dataset/cat/night cat _ warm glow🐈_⬛.jpg,0,,
+edited,Cat,"data\external\edited\Cat\black cat, cat silhouette, cat by candlelight, dark aesthetic, moody photography, warm ambient lighting, vintage film photography, dark room, cozy gothic aesthetic, orange glow, black cat photography, mysterious atm.jpg",ad083bcd028d514b91ba217333c6dbc4,"Pinterest Dataset/cat/black cat, cat silhouette, cat by candlelight, dark aesthetic, moody photography, warm ambient lighting, vintage film photography, dark room, cozy gothic aesthetic, orange glow, black cat photography, mysterious atm.jpg",0,,
+edited,Bottle,data\external\edited\Bottle\download (2).jpg,3fe64eb5b2eaa6bd7ac08bc2dd85a12d,Pinterest Dataset/bottle/download (2).jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\sev bike.jpg,b468ede3cf1a6f52fc5e556a0e83efdf,Pinterest Dataset/bicycle/sev bike.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (4).jpg,4338a8357a5d13a1f2544ad288432a0d,Pinterest Dataset/bus/download (4).jpg,0,,
+edited,Bottle,data\external\edited\Bottle\Essentials.jpg,8e028df90798977c71be1300bb5ce6de,Pinterest Dataset/bottle/Essentials.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (5).jpg,54848ffb319a553283b7198f13857778,Pinterest Dataset/cat/download (5).jpg,0,,
+edited,Table,"data\external\edited\Table\I like this image because even though there_s some light coming in it still feels dark like I_d imagine James and Sarah_s apartment_ I think the clutter is also a good touch and gives me that lived-in but dark, not.jpg",2d3fcadcb88dbd59e5291236a0785537,"Pinterest Dataset/table/I like this image because even though there_s some light coming in it still feels dark like I_d imagine James and Sarah_s apartment_ I think the clutter is also a good touch and gives me that lived-in but dark, not .jpg",0,,real
+edited,Bus,data\external\edited\Bus\туман.jpg,600c96cb6b0ae54ad9f5689a4220ce9c,Pinterest Dataset/bus/туман.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\whose bike is this¿.jpg,54bca5cdb178ec771e3a4a749202a07e,Pinterest Dataset/bicycle/whose bike is this¿.jpg,0,,
+edited,Car,data\external\edited\Car\3.jpg,810f6f0d7d1dfaa55950024cb29db9ba,Pinterest Dataset/car/3.jpg,0,,
+edited,Car,data\external\edited\Car\13.jpg,787cb9d98f16ebd5c60c80fef52647ee,Pinterest Dataset/car/13.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\11.jpg,2f02e2302695e17780202cf20f8f9961,Pinterest Dataset/bicycle/11.jpg,0,,
+edited,Cat,data\external\edited\Cat\Photo by Anna Venezia on Pexels.jpg,e5d3a652c9371aa283fbdee9a1f1a990,Pinterest Dataset/cat/Photo by Anna Venezia on Pexels.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (5).jpg,d65e5efd265e94a2ffe0d80ac55ad063,Pinterest Dataset/bottle/download (5).jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (6).jpg,7ef91c98c6772665368a0273107d7707,Pinterest Dataset/bottle/download (6).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\Zurag shaaha bolimoor bainaaa hamuda.jpg,a97a84764c1dc22af408d79f14438f33,Pinterest Dataset/motorbike/Zurag shaaha bolimoor bainaaa hamuda.jpg,0,,
+edited,Table,data\external\edited\Table\galette glass｜ペンダント照明｜商品詳細ページ｜照明・インテリア 販売　flame.jpg,876cb188866dd44085a4fde41c86cb8a,Pinterest Dataset/table/galette glass｜ペンダント照明｜商品詳細ページ｜照明・インテリア 販売　flame.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (7).jpg,37ca4bb2e9b56012a299fde84d1ed7eb,Pinterest Dataset/cat/download (7).jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (1).jpg,96c707b548fc997bf441166f37616595,Pinterest Dataset/bottle/download (1).jpg,0,,
+edited,Table,data\external\edited\Table\download (4).jpg,3955e6d282917a5b825ef4b8d7a2fe58,Pinterest Dataset/table/download (4).jpg,0,,
+edited,Car,data\external\edited\Car\14.jpg,8973d704622d5aceb8c45b77c2facc68,Pinterest Dataset/car/14.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\14.jpg,e6b442b06a46a124c44edf81e9d24e90,Pinterest Dataset/bicycle/14.jpg,0,,
+edited,Bus,data\external\edited\Bus\ночной рейс.jpg,7f90f73a3d76292c762666de0bdec801,Pinterest Dataset/bus/ночной рейс.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\love at first sight 🍃.jpg,4417aca19448c6fe09a4b5490be35559,Pinterest Dataset/motorbike/love at first sight 🍃.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (7).jpg,5a4aa399f9da0bbcff799222e6ce8202,Pinterest Dataset/bus/download (7).jpg,0,,
+edited,Table,data\external\edited\Table\download (3).jpg,8209b069055b5aa04d3149f4a1a7ecbe,Pinterest Dataset/table/download (3).jpg,0,,real
+edited,Bicycle,data\external\edited\Bicycle\🎧.jpg,d1019f8d83bf25f2f4847d6dd0ffe26c,Pinterest Dataset/bicycle/🎧.jpg,0,,
+edited,Car,data\external\edited\Car\11.jpg,c0b36320a46e197aa0a265d985f1145d,Pinterest Dataset/car/11.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (8).jpg,16019478bb0eb6cdaaf32415c4256420,Pinterest Dataset/bus/download (8).jpg,0,,
+edited,Table,data\external\edited\Table\download (1).jpg,94b2d12e2e11fdc495bb6b94e2b1650e,Pinterest Dataset/table/download (1).jpg,0,,
+edited,Cat,data\external\edited\Cat\#Black #Sombras #Darkness #Cat #RealCat #Whitecat #GatoBlanco #Photograph #Photo #CatPhoto #Lights #Luz #Night #Love #Silence.jpg,28bef1c13855b2dcf0063b9fdda4d80e,Pinterest Dataset/cat/#Black #Sombras #Darkness #Cat #RealCat #Whitecat #GatoBlanco #Photograph #Photo #CatPhoto #Lights #Luz #Night #Love #Silence.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (5).jpg,f845656efe1fc2468d487fa2ea06cf21,Pinterest Dataset/bus/download (5).jpg,0,,
+edited,Bus,data\external\edited\Bus\download (2).jpg,bc03b07069199ea48de93b4b34a1ae15,Pinterest Dataset/bus/download (2).jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (11).jpg,2b2586e22083ccfdf96ce3495fbbdb0d,Pinterest Dataset/motorbike/download (11).jpg,0,,
+edited,Bus,data\external\edited\Bus\There is a bus that is parked on the side of the road.jpg,db9fe80363e4368599b6b2b6eec7d697,Pinterest Dataset/bus/There is a bus that is parked on the side of the road.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (9).jpg,dfca749503075068bcfc7ca46b9cfa64,Pinterest Dataset/bottle/download (9).jpg,0,,
+edited,Bus,data\external\edited\Bus\download (3).jpg,99d0e0e91c90bac936dca8981b2c5475,Pinterest Dataset/bus/download (3).jpg,0,,
+edited,Table,data\external\edited\Table\download (2).jpg,bb10c8401a98bf1f707399bfd0bbd1e5,Pinterest Dataset/table/download (2).jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\1.jpg,64d1a79ec7089f26ee969baba629eced,Pinterest Dataset/bicycle/1.jpg,0,,
+edited,Table,data\external\edited\Table\Minimalism Creates Space for Better Ideas.jpg,fff2017602b318d21995173fb14e1e3e,Pinterest Dataset/table/Minimalism Creates Space for Better Ideas.jpg,0,,
+edited,People,data\external\edited\People\17.jpg,dc2b8a76467b096b435c34a3a7165f1d,Pinterest Dataset/people/17.jpg,0,,
+edited,Bus,data\external\edited\Bus\тг_VIKTOROVNA_1908.jpg,1938365283ace7aebbbe83a1ed158c72,Pinterest Dataset/bus/тг_VIKTOROVNA_1908.jpg,0,,
+edited,People,data\external\edited\People\11.jpg,3ebea81dcdb0aee415e9113422ee206e,Pinterest Dataset/people/11.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\Stillness on two wheels_.jpg,7b04807cea423aa1e0e582fd7dfc2153,Pinterest Dataset/bicycle/Stillness on two wheels_.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (10).jpg,9590037f5527fcde7f25d7df5d776a6c,Pinterest Dataset/bottle/download (10).jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (8).jpg,dd58b03d2d23942bfd70456dc636eaa2,Pinterest Dataset/bottle/download (8).jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (15).jpg,83063568892d57c7935a1cbb5b8c4c03,Pinterest Dataset/bottle/download (15).jpg,0,,
+edited,People,data\external\edited\People\16.jpg,17bafc9185cca548ce25715d928fa35a,Pinterest Dataset/people/16.jpg,0,,
+edited,Motorbike,data\external\edited\Motorbike\download (2).jpg,1c8373c691782bfd29cab907a572d2d7,Pinterest Dataset/motorbike/download (2).jpg,0,,
+edited,People,data\external\edited\People\4.jpg,a80ab9810e60985f26864f1e45cdbc85,Pinterest Dataset/people/4.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\water bottle.jpg,7c92002bededbf73a693c1826d075a7a,Pinterest Dataset/bottle/water bottle.jpg,0,,
+edited,People,data\external\edited\People\15.jpg,83addb3a8b5b4221eaa5944635c5b7ce,Pinterest Dataset/people/15.jpg,0,,
+edited,People,data\external\edited\People\2.jpg,db670aff66b61965aaebdd50ed9e636c,Pinterest Dataset/people/2.jpg,0,,
+edited,Cat,data\external\edited\Cat\cat silhouette.jpg,42ec6eeccea3247ee985211fe60b74d6,Pinterest Dataset/cat/cat silhouette.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (11).jpg,b7ab7a1f67981689e0923a85cd171b4f,Pinterest Dataset/bus/download (11).jpg,0,,
+edited,Bus,data\external\edited\Bus\download (12).jpg,6b57767e5526d222752af613fde24e73,Pinterest Dataset/bus/download (12).jpg,0,,
+edited,Bus,data\external\edited\Bus\download (10).jpg,70bb6fa5d10f3390c936357e0ab3ba64,Pinterest Dataset/bus/download (10).jpg,0,,
+edited,People,data\external\edited\People\21.jpg,82c424cd325feec11d7abffd6f700ee1,Pinterest Dataset/people/21.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\ikea water bottle.jpg,7b82aa270dc30b1304cd403c6f2b342f,Pinterest Dataset/bottle/ikea water bottle.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (9).jpg,615d5e219ea74d6e5fc38023d2398c8a,Pinterest Dataset/bus/download (9).jpg,0,,
+edited,Bus,"data\external\edited\Bus\Осеннее дождливое утро, автобус.jpg",31bd1b54525fa62032493a46f15007f6,"Pinterest Dataset/bus/Осеннее дождливое утро, автобус.jpg",0,,
+edited,Cat,data\external\edited\Cat\download (3).jpg,7c6070bec9e2bf5f4f8377daa47858dd,Pinterest Dataset/cat/download (3).jpg,0,,
+edited,Bus,data\external\edited\Bus\late night vibes _ drive _ bus _ dark aesthetic _ own photography.jpg,816264d83f7b66db388dc7d2a4ae5dd7,Pinterest Dataset/bus/late night vibes _ drive _ bus _ dark aesthetic _ own photography.jpg,0,,
+edited,Cat,data\external\edited\Cat\download (2).jpg,5ccaa8bdef930e35747dbbbceee407ba,Pinterest Dataset/cat/download (2).jpg,0,,
+edited,Bus,data\external\edited\Bus\download (1).jpg,f4b2c2ca41fd82ee8fea62d6032ae871,Pinterest Dataset/bus/download (1).jpg,0,,
+edited,Bottle,data\external\edited\Bottle\a.jpg,4e925e96f2fe96574a1f3dc17ff55e48,Pinterest Dataset/bottle/a.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\h.jpg,98719bf019551fac08c7ca0afe369e3f,Pinterest Dataset/bicycle/h.jpg,0,,
+edited,People,data\external\edited\People\13.jpg,13589b9c9f234f2c3666ded54e7ad6bc,Pinterest Dataset/people/13.jpg,0,,
+edited,People,data\external\edited\People\3.jpg,a8c0c1a3ccab6325d6f87bce79269137,Pinterest Dataset/people/3.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\2.jpg,d7cf8f8f7ae903299686b45489426670,Pinterest Dataset/bicycle/2.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\3.jpg,77e2ff23cd0755aee34902a7a0c5ee75,Pinterest Dataset/bicycle/3.jpg,0,,
+edited,Cup,data\external\edited\Cup\20.jpg,be5663f09992f8e00fa6961f91d5a062,Pinterest Dataset/cup/20.jpg,0,,
+edited,People,data\external\edited\People\8.jpg,9d63bab1bae3159e13640dc3f8bfaba6,Pinterest Dataset/people/8.jpg,0,,
+edited,People,data\external\edited\People\9.jpg,3ebf445fbefbc150ae160c3fac685d0b,Pinterest Dataset/people/9.jpg,0,,
+edited,Bicycle,data\external\edited\Bicycle\5.jpg,669e112bf799fe58f0567be37431c6c7,Pinterest Dataset/bicycle/5.jpg,0,,
+edited,Cup,data\external\edited\Cup\16.jpg,aaf4cf9da8c8fdddff02ff57200a80ac,Pinterest Dataset/cup/16.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (7).jpg,749a49f39035397a04bc868b655b8d4e,Pinterest Dataset/bottle/download (7).jpg,0,,
+edited,People,data\external\edited\People\10.jpg,85678a221eb2d1076f0792212f947947,Pinterest Dataset/people/10.jpg,0,,
+edited,Cup,data\external\edited\Cup\15.jpg,2271c156fbf393c70ae093862166696b,Pinterest Dataset/cup/15.jpg,0,,
+edited,People,data\external\edited\People\1.jpg,ea84e7ee5d5dbace15791673384763cd,Pinterest Dataset/people/1.jpg,0,,
+edited,Cup,data\external\edited\Cup\17.jpg,32871e3bb591d167cd1f6552ee2433c3,Pinterest Dataset/cup/17.jpg,0,,
+edited,People,data\external\edited\People\5.jpg,9dd128e2c42ac1504ebcec3a658a2e35,Pinterest Dataset/people/5.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (6).jpg,0f72993f571304158893d6297dadaf3f,Pinterest Dataset/bus/download (6).jpg,0,,
+edited,Bus,data\external\edited\Bus\Notyourakhill.jpg,3531691227ecc244c8679dbd518b4742,Pinterest Dataset/bus/Notyourakhill.jpg,0,,
+edited,Cup,data\external\edited\Cup\8.jpg,a688bb52557024d40b9092525c75f2df,Pinterest Dataset/cup/8.jpg,0,,
+edited,People,data\external\edited\People\7.jpg,3e27e44f01e0d23fa10f1193068229d9,Pinterest Dataset/people/7.jpg,0,,
+edited,People,data\external\edited\People\20.jpg,c824a5148e209522f5dd8bf49be8f65b,Pinterest Dataset/people/20.jpg,0,,
+edited,Cup,data\external\edited\Cup\12.jpg,38a2f6f260606b3d0b10e122edce0dcd,Pinterest Dataset/cup/12.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (13).jpg,8f7df5a41837d8c028a009de8af3d0c9,Pinterest Dataset/bottle/download (13).jpg,0,,
+edited,People,data\external\edited\People\19.jpg,290b378b912be5ca656fcf87709be4d1,Pinterest Dataset/people/19.jpg,0,,
+edited,People,data\external\edited\People\14.jpg,0beecee06ca1c93116237fe416b1fe80,Pinterest Dataset/people/14.jpg,0,,
+edited,Cup,data\external\edited\Cup\1.jpg,709005d81e9c778f581e70a7d02b81ef,Pinterest Dataset/cup/1.jpg,0,,
+edited,Cup,data\external\edited\Cup\18.jpg,67dc28f8da65e8800f744976897bae9f,Pinterest Dataset/cup/18.jpg,0,,
+edited,Cup,data\external\edited\Cup\13.jpg,541082e262e250fa529f8ea5850534aa,Pinterest Dataset/cup/13.jpg,0,,
+edited,Cup,data\external\edited\Cup\5.jpg,39f5a1db0214ec1d35379b07646af140,Pinterest Dataset/cup/5.jpg,0,,
+edited,Chair,data\external\edited\Chair\ssssss.jpg,dbf85e14758b3dd40b7edaf13286a643,Pinterest Dataset/chair/ssssss.jpg,0,,
+edited,Bus,data\external\edited\Bus\download (13).jpg,a6b3fb8ecf178f674b1204ee932ef1f9,Pinterest Dataset/bus/download (13).jpg,0,,
+edited,People,data\external\edited\People\6.jpg,d221197bb93b5cd91944ae4fecd03cd4,Pinterest Dataset/people/6.jpg,0,,
+edited,Cup,data\external\edited\Cup\3.jpg,89cc4103bf7fb59c791ff75be1193589,Pinterest Dataset/cup/3.jpg,0,,
+edited,Cup,data\external\edited\Cup\9.jpg,f7423c119eb651af364a3f0c9ed70f27,Pinterest Dataset/cup/9.jpg,0,,
+edited,People,data\external\edited\People\12.jpg,1e3b15f906854e27948ae9b3ac740cf4,Pinterest Dataset/people/12.jpg,0,,
+edited,Bottle,data\external\edited\Bottle\download (3).jpg,fff323a23d590fb0b422609e181822ee,Pinterest Dataset/bottle/download (3).jpg,0,,
+edited,Cup,data\external\edited\Cup\4.jpg,964d2bb292e2670369c1be7651c9e6c7,Pinterest Dataset/cup/4.jpg,0,,
+edited,Chair,data\external\edited\Chair\Moody Spotlight Chair _ Minimalist Dark Interior.jpg,607b7bccf97f04a0ccfbde940d7d774c,Pinterest Dataset/chair/Moody Spotlight Chair _ Minimalist Dark Interior.jpg,0,,
+edited,Chair,data\external\edited\Chair\When Ease Feels Like Distance.jpg,74225ba5a97ee687f79a97384ce450d0,Pinterest Dataset/chair/When Ease Feels Like Distance.jpg,0,,
+edited,Chair,"data\external\edited\Chair\The Finnish Fiasco, Chapter Four.jpg",1a7bff48e731b7f4ecdaef4da6b559da,"Pinterest Dataset/chair/The Finnish Fiasco, Chapter Four.jpg",0,,
+edited,Chair,data\external\edited\Chair\download (1).jpg,bf5a7bc0f752fca8943e988d40dee21d,Pinterest Dataset/chair/download (1).jpg,0,,
+edited,Cup,data\external\edited\Cup\14.jpg,51bf0ea74dd14cbde793690e36116b9f,Pinterest Dataset/cup/14.jpg,0,,
+edited,Chair,data\external\edited\Chair\download (2).jpg,47761d8ecdf0c06271040a64b7cd7846,Pinterest Dataset/chair/download (2).jpg,0,,
+edited,Dog,data\external\edited\Dog\download (4).jpg,741752c07ccb1106ca987946921ffdc3,Pinterest Dataset/dog/download (4).jpg,0,,
+edited,Cup,data\external\edited\Cup\10.jpg,ffb5a49cfa8e1694ed9e02634d665ff7,Pinterest Dataset/cup/10.jpg,0,,
+edited,Chair,data\external\edited\Chair\[전시작품] 빈 의자 위에 남은 손수건_ The Handkerchief Left on the Empty Chair.jpg,c5bdd237623ca864cd387e65303534c8,Pinterest Dataset/chair/[전시작품] 빈 의자 위에 남은 손수건_ The Handkerchief Left on the Empty Chair.jpg,0,,
+edited,People,data\external\edited\People\18.jpg,2005386b5daf76c8c36cdb5f818690e0,Pinterest Dataset/people/18.jpg,0,,
+edited,Cup,data\external\edited\Cup\11.jpg,21c0c0f562d9d2098532209fbf16675c,Pinterest Dataset/cup/11.jpg,0,,
+edited,Dog,data\external\edited\Dog\Malinois.jpg,47c0a472f696cdf478b3266066146e6c,Pinterest Dataset/dog/Malinois.jpg,0,,
+edited,Chair,data\external\edited\Chair\Scorpio Rising — You Never Quite Know If It_s Real.jpg,3b9a240d05ac2753083ff16518305d29,Pinterest Dataset/chair/Scorpio Rising — You Never Quite Know If It_s Real.jpg,0,,
+edited,Chair,data\external\edited\Chair\A Chair by the Window.jpg,e7df6749600fab5114c88c0a060e04f7,Pinterest Dataset/chair/A Chair by the Window.jpg,0,,
+edited,Chair,data\external\edited\Chair\ศิลปะแนววินเทจ.jpg,c6ca32cdf804119cc61c770f23d428cc,Pinterest Dataset/chair/ศิลปะแนววินเทจ.jpg,0,,
+edited,Cup,data\external\edited\Cup\6.jpg,c9d323f71d5f37f4d849688b70dd3a75,Pinterest Dataset/cup/6.jpg,0,,
+edited,Dog,data\external\edited\Dog\342.jpg,888430ba76b7419d943b7d4ee4126e7b,Pinterest Dataset/dog/342.jpg,0,,
+edited,Chair,data\external\edited\Chair\Unraveling America_s Shadow Mysteries.jpg,10c5939997eacc4c4f2e51821e57bb65,Pinterest Dataset/chair/Unraveling America_s Shadow Mysteries.jpg,0,,
+edited,Chair,data\external\edited\Chair\Daniel Humphrey ★ Gossip Girl.jpg,31154d2be53e3c7ec9385b31610c5a1a,Pinterest Dataset/chair/Daniel Humphrey ★ Gossip Girl.jpg,0,,
+edited,Chair,data\external\edited\Chair\Shadow Without Source.jpg,ac8d499ddbf3ea04a4dd40ba9f1e941d,Pinterest Dataset/chair/Shadow Without Source.jpg,0,,
+edited,Cup,data\external\edited\Cup\19.jpg,c22c3ee89a292c363a841c2f53cd3724,Pinterest Dataset/cup/19.jpg,0,,
+edited,Cup,data\external\edited\Cup\2.jpg,730d2669aa84980f978eb0769cc64840,Pinterest Dataset/cup/2.jpg,0,,
+edited,Dog,data\external\edited\Dog\download (3).jpg,93fe0dde492b249b6f8b86309e3aeb14,Pinterest Dataset/dog/download (3).jpg,0,,
+edited,Dog,data\external\edited\Dog\2.jpg,986bc8d750a9db02cad5d0bddab52350,Pinterest Dataset/dog/2.jpg,0,,
+edited,Dog,data\external\edited\Dog\Ягдтерьер_.jpg,b674b7e81a101c92eadd663f64f3cac4,Pinterest Dataset/dog/Ягдтерьер_.jpg,0,,
+edited,Chair,data\external\edited\Chair\Interrogation Room.jpg,d5ad07c3a1b8a913a06def94820ffac8,Pinterest Dataset/chair/Interrogation Room.jpg,0,,
+edited,Dog,data\external\edited\Dog\#malinois #malinoisworld #darkmood #night #moonlight #dog_.jpg,872e3a3d8da58c2b22b1b97a26807e62,Pinterest Dataset/dog/#malinois #malinoisworld #darkmood #night #moonlight #dog_.jpg,0,,
+edited,Dog,data\external\edited\Dog\download (1).jpg,a78af7e4d69f25e1066024dc3ac6142e,Pinterest Dataset/dog/download (1).jpg,0,,
+edited,Chair,data\external\edited\Chair\download (4).jpg,e5849e31113451571bbec6e82ed8d873,Pinterest Dataset/chair/download (4).jpg,0,,
+edited,Cup,data\external\edited\Cup\7.jpg,0266ac0ecc8933c39896b456dd20adcc,Pinterest Dataset/cup/7.jpg,0,,
+edited,Dog,data\external\edited\Dog\1.jpg,3564884f7f5708f2dfded2cfd01260ee,Pinterest Dataset/dog/1.jpg,0,,
+edited,Dog,data\external\edited\Dog\h.jpg,87b035b49945e5069a136fdd8e1fafc6,Pinterest Dataset/dog/h.jpg,0,,
+edited,Dog,data\external\edited\Dog\download (5).jpg,ff02861a463bee742b5c8cf3254ceec9,Pinterest Dataset/dog/download (5).jpg,0,,
+edited,Chair,data\external\edited\Chair\What Actually Made Your Hair Stand on End Out of Pure Fear 🥶.jpg,f365a80980f478048cee32f6a67a080a,Pinterest Dataset/chair/What Actually Made Your Hair Stand on End Out of Pure Fear 🥶.jpg,0,,
+edited,Chair,data\external\edited\Chair\hhh.jpg,4369fecc066c1ad74cc9882472cb1053,Pinterest Dataset/chair/hhh.jpg,0,,
+edited,Dog,data\external\edited\Dog\@goodboyoak on Instagram.jpg,abc75d6366b5c30f7e0598a11615bc99,Pinterest Dataset/dog/@goodboyoak on Instagram.jpg,0,,
+edited,Boat,data\external\edited\Boat\12.jpg,298f4b5f5250237d97b9a5f748855bb9,Pinterest Dataset/boat/12.jpg,0,,real
+edited,Chair,data\external\edited\Chair\sss.jpg,52650e2f12c40ed175085c594cb2b735,Pinterest Dataset/chair/sss.jpg,0,,
+edited,Dog,data\external\edited\Dog\@indyginheart on Instagram.jpg,cc26490963e03e05c152553156886cef,Pinterest Dataset/dog/@indyginheart on Instagram.jpg,0,,
+edited,Boat,data\external\edited\Boat\14.jpg,a43cd5bab8a954ab69695643ac8de85b,Pinterest Dataset/boat/14.jpg,0,,real
+edited,Dog,data\external\edited\Dog\Malinois was.jpg,bc9a01a942b2579a7155f1550d8e7ad7,Pinterest Dataset/dog/Malinois was.jpg,0,,
+edited,Boat,data\external\edited\Boat\15.jpg,4923caebb159424b30652d5c597a6eea,Pinterest Dataset/boat/15.jpg,0,,real
+edited,Dog,data\external\edited\Dog\download (6).jpg,2658c2180bf6521d3383b8c908cd455f,Pinterest Dataset/dog/download (6).jpg,0,,
+edited,Dog,data\external\edited\Dog\sfds.jpg,8bd076961f3108130282b8f328144db7,Pinterest Dataset/dog/sfds.jpg,0,,
+edited,Dog,data\external\edited\Dog\🐾.jpg,51cbf5f510b43d41073c69da68bcf4c3,Pinterest Dataset/dog/🐾.jpg,0,,
+edited,Chair,data\external\edited\Chair\download (3).jpg,0f6f3750a610e05fbb593b0667d7b99b,Pinterest Dataset/chair/download (3).jpg,0,,
+edited,Boat,data\external\edited\Boat\1.jpg,bb3e4c74c8580685b41804803cc4734a,Pinterest Dataset/boat/1.jpg,0,,real
+edited,Chair,"data\external\edited\Chair\An empty chair, resting between light and thought_.jpg",253883781ae42762313c711fe65b5a82,"Pinterest Dataset/chair/An empty chair, resting between light and thought_.jpg",0,,
+edited,Dog,data\external\edited\Dog\Animals___.jpg,f09e7bd7356b9792c9bfe888c7b26729,Pinterest Dataset/dog/Animals___.jpg,0,,
+edited,Boat,data\external\edited\Boat\6.jpg,f2dd72165ae64bcda6bfdd185b37e2ee,Pinterest Dataset/boat/6.jpg,0,,real
+edited,Boat,data\external\edited\Boat\17.jpg,c92cbc22636002efc0483cfac0dfb163,Pinterest Dataset/boat/17.jpg,0,,real
+edited,Boat,data\external\edited\Boat\16.jpg,f4f725cf0fc63db96ac8db025bf37e5e,Pinterest Dataset/boat/16.jpg,0,,real
+edited,Boat,data\external\edited\Boat\8.jpg,8639e593a4e08f7ff83ca77ec32d28cc,Pinterest Dataset/boat/8.jpg,0,,
+edited,Boat,data\external\edited\Boat\13.jpg,a600d2c63720102cec5ec6fcb74ebf18,Pinterest Dataset/boat/13.jpg,0,,real
+edited,Boat,data\external\edited\Boat\2.jpg,ce0082f490615348207887cb7f7129a5,Pinterest Dataset/boat/2.jpg,0,,real
+edited,Boat,data\external\edited\Boat\7.jpg,12d92159bd93eff2c15e5b07c440c68b,Pinterest Dataset/boat/7.jpg,0,,
+edited,Dog,data\external\edited\Dog\🩶.jpg,46c063b79c3410118f5ab48c74a895d3,Pinterest Dataset/dog/🩶.jpg,0,,
+edited,Boat,data\external\edited\Boat\20.jpg,bbe8684209fa7ba5ee481f252cf4cd5c,Pinterest Dataset/boat/20.jpg,0,,
+edited,Boat,data\external\edited\Boat\3.jpg,d2004c8cc00d4ba35c3964984412c91d,Pinterest Dataset/boat/3.jpg,0,,real
+edited,Boat,data\external\edited\Boat\11.jpg,900ef2d093349d5014fe812d2563c9fe,Pinterest Dataset/boat/11.jpg,0,,real
+edited,Boat,data\external\edited\Boat\10.jpg,5fc156d471e05a52e75ea91236b944b6,Pinterest Dataset/boat/10.jpg,0,,real
+edited,Dog,data\external\edited\Dog\download (2).jpg,6653238d84b8c42fe52d4a31aee7cabe,Pinterest Dataset/dog/download (2).jpg,0,,
+edited,Boat,data\external\edited\Boat\5.jpg,1d3eecfaf77d05a2293c10791e53ef2d,Pinterest Dataset/boat/5.jpg,0,,real
+edited,Boat,data\external\edited\Boat\18.jpg,40858e9abe74e1494a5d7eca4059fc5b,Pinterest Dataset/boat/18.jpg,0,,real
+edited,Boat,data\external\edited\Boat\4.jpg,6e7e036a10e7c4073006dfafa85524bf,Pinterest Dataset/boat/4.jpg,0,,real
+edited,Boat,data\external\edited\Boat\19.jpg,57aa1be72b1b5c0d552d9b0f0d2d756d,Pinterest Dataset/boat/19.jpg,0,,real
+edited,Boat,data\external\edited\Boat\9.jpg,c0460ef35a0f502ace366d09507a12b2,Pinterest Dataset/boat/9.jpg,0,,
+real+edited,Bicycle,data\external\real+edited\Bicycle\1.jpg,64d1a79ec7089f26ee969baba629eced,real + edited dataset/Bicycle/1.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\10.jpg,a838458e33f2887bb9e5813fbdfec353,real + edited dataset/Bicycle/10.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\11.jpg,2f02e2302695e17780202cf20f8f9961,real + edited dataset/Bicycle/11.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\12.jpg,cb9d7516faea014b61196bdcaaac0b33,real + edited dataset/Bicycle/12.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\13.jpg,f78fa69fa26e5fba9a85750e73d9faac,real + edited dataset/Bicycle/13.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\14.jpg,e6b442b06a46a124c44edf81e9d24e90,real + edited dataset/Bicycle/14.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\2.jpg,d7cf8f8f7ae903299686b45489426670,real + edited dataset/Bicycle/2.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\20261123_223955.jpg,65d547cc0b037c710316c7c10e514801,real + edited dataset/Bicycle/20261123_223955.jpg,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\20261123_224009.jpg,784e61c5af975cbf8a9f50750d502358,real + edited dataset/Bicycle/20261123_224009.jpg,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\3.jpg,77e2ff23cd0755aee34902a7a0c5ee75,real + edited dataset/Bicycle/3.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\4.jpg,ffc1b0a3e326a1f24dc569335274e0fc,real + edited dataset/Bicycle/4.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\5.jpg,669e112bf799fe58f0567be37431c6c7,real + edited dataset/Bicycle/5.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\6.jpg,e39d6ef747c8402c653964841337b588,real + edited dataset/Bicycle/6.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\7.jpg,c83802096aec27d874a9834d4e61d5f3,real + edited dataset/Bicycle/7.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\8.jpg,25b91c367e81b74d035756b0ac64d9bb,real + edited dataset/Bicycle/8.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\9.jpg,cfab43784e42b08c687c975bd0867494,real + edited dataset/Bicycle/9.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\h.jpg,98719bf019551fac08c7ca0afe369e3f,real + edited dataset/Bicycle/h.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_01645d96-6799-48b0-99ce-f025e27f4c0c.jpg,93f5138c279beb67f3eee218e805f086,real + edited dataset/Bicycle/IMG_01645d96-6799-48b0-99ce-f025e27f4c0c.jpg,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_51f4c3b6-c944-4dd0-bd86-56e820c5d31d.jpg,610b69e1c58e326ba4b55a56def9cc35,real + edited dataset/Bicycle/IMG_51f4c3b6-c944-4dd0-bd86-56e820c5d31d.jpg,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6490.jpg,8c33310715b63bf4a9aa71d53c7f3024,real + edited dataset/Bicycle/IMG_6490.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6491.jpg,a2ce62f0608468a1408ce5185f3599eb,real + edited dataset/Bicycle/IMG_6491.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6501.jpg,8d7fd18ac62153ffe0a36a6f2dedbf3d,real + edited dataset/Bicycle/IMG_6501.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6508.jpg,72a4b57ac120e23e3cb97a866be824f1,real + edited dataset/Bicycle/IMG_6508.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6524.jpg,e8de425b6aa28f256bfdde47288719bc,real + edited dataset/Bicycle/IMG_6524.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6526.jpg,6b4e9472b1b6dfcd7326d05304809ded,real + edited dataset/Bicycle/IMG_6526.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6533.jpg,aafd50fb5bd3c57ae625069414285c0b,real + edited dataset/Bicycle/IMG_6533.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6541.jpg,a06528218f97d4cde5135e978173d11b,real + edited dataset/Bicycle/IMG_6541.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6542.jpg,5593b9b74de604a505ddb16f2ad8927d,real + edited dataset/Bicycle/IMG_6542.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6544.jpg,07802d6889773cea59fdba419e3e417a,real + edited dataset/Bicycle/IMG_6544.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6546.jpg,16c0af258a2022aa497baf0e682cfda3,real + edited dataset/Bicycle/IMG_6546.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6547.jpg,83d9b827d260227427edf9075d4ff222,real + edited dataset/Bicycle/IMG_6547.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_6548.jpg,a93a53808e2a49942ed4b16734a03249,real + edited dataset/Bicycle/IMG_6548.HEIC,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_b7ec2424-38cc-4d63-8986-ed40b458411d.jpg,ab51b0299cf02bd7a345ba8d3085d3d0,real + edited dataset/Bicycle/IMG_b7ec2424-38cc-4d63-8986-ed40b458411d.jpg,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_ceaf6937-cded-4546-aacf-1044b7def267.jpg,a994276ac4266aa719cd6536e6f770d4,real + edited dataset/Bicycle/IMG_ceaf6937-cded-4546-aacf-1044b7def267.jpg,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\IMG_d49d5a12-6012-4e32-9763-a8e56cb28b42.jpg,8c7e3305bcd2d54b9eb3978bb0abcfd0,real + edited dataset/Bicycle/IMG_d49d5a12-6012-4e32-9763-a8e56cb28b42.jpg,0,,real
+real+edited,Bicycle,data\external\real+edited\Bicycle\little red bike.jpg,33a3ae59e3db1f3618121c8a3b1cd9cb,real + edited dataset/Bicycle/little red bike.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\sev bike.jpg,b468ede3cf1a6f52fc5e556a0e83efdf,real + edited dataset/Bicycle/sev bike.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\Stillness on two wheels_.jpg,7b04807cea423aa1e0e582fd7dfc2153,real + edited dataset/Bicycle/Stillness on two wheels_.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\whose bike is this¿.jpg,54bca5cdb178ec771e3a4a749202a07e,real + edited dataset/Bicycle/whose bike is this¿.jpg,0,,edited
+real+edited,Bicycle,data\external\real+edited\Bicycle\🎧.jpg,d1019f8d83bf25f2f4847d6dd0ffe26c,real + edited dataset/Bicycle/🎧.jpg,0,,edited
+real+edited,Boat,data\external\real+edited\Boat\1.jpg,bb3e4c74c8580685b41804803cc4734a,real + edited dataset/Boat/1.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\10.jpg,5fc156d471e05a52e75ea91236b944b6,real + edited dataset/Boat/10.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\11.jpg,900ef2d093349d5014fe812d2563c9fe,real + edited dataset/Boat/11.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\12.jpg,298f4b5f5250237d97b9a5f748855bb9,real + edited dataset/Boat/12.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\13.jpg,a600d2c63720102cec5ec6fcb74ebf18,real + edited dataset/Boat/13.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\14.jpg,a43cd5bab8a954ab69695643ac8de85b,real + edited dataset/Boat/14.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\15.jpg,4923caebb159424b30652d5c597a6eea,real + edited dataset/Boat/15.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\16.jpg,f4f725cf0fc63db96ac8db025bf37e5e,real + edited dataset/Boat/16.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\17.jpg,c92cbc22636002efc0483cfac0dfb163,real + edited dataset/Boat/17.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\18.jpg,40858e9abe74e1494a5d7eca4059fc5b,real + edited dataset/Boat/18.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\19.jpg,57aa1be72b1b5c0d552d9b0f0d2d756d,real + edited dataset/Boat/19.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\2.jpg,ce0082f490615348207887cb7f7129a5,real + edited dataset/Boat/2.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\20.jpg,bbe8684209fa7ba5ee481f252cf4cd5c,real + edited dataset/Boat/20.jpg,0,,edited
+real+edited,Boat,data\external\real+edited\Boat\3.jpg,d2004c8cc00d4ba35c3964984412c91d,real + edited dataset/Boat/3.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\4.jpg,6e7e036a10e7c4073006dfafa85524bf,real + edited dataset/Boat/4.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\5.jpg,1d3eecfaf77d05a2293c10791e53ef2d,real + edited dataset/Boat/5.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\6.jpg,f2dd72165ae64bcda6bfdd185b37e2ee,real + edited dataset/Boat/6.jpg,0,,edited|real
+real+edited,Boat,data\external\real+edited\Boat\7.jpg,12d92159bd93eff2c15e5b07c440c68b,real + edited dataset/Boat/7.jpg,0,,edited
+real+edited,Boat,data\external\real+edited\Boat\8.jpg,8639e593a4e08f7ff83ca77ec32d28cc,real + edited dataset/Boat/8.jpg,0,,edited
+real+edited,Boat,data\external\real+edited\Boat\9.jpg,c0460ef35a0f502ace366d09507a12b2,real + edited dataset/Boat/9.jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\20261123_220142.jpg,d9d01316edb669744e37fc53e0961641,real + edited dataset/Bottle/20261123_220142.jpg,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\20261123_220147.jpg,7fcdbe00ff953086ef7de879a5c591df,real + edited dataset/Bottle/20261123_220147.jpg,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\20261123_230543.jpg,5b0728c9138e624a1c1cab965929d11e,real + edited dataset/Bottle/20261123_230543.jpg,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\20261123_230558.jpg,7759fc0de14d822507fe312bc8712fd0,real + edited dataset/Bottle/20261123_230558.jpg,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\20261123_230622.jpg,d20a0ed0d3860c40f0fe19d7f5f926b4,real + edited dataset/Bottle/20261123_230622.jpg,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\20261123_230653.jpg,8921086996dafcc9230dad4079eb3e60,real + edited dataset/Bottle/20261123_230653.jpg,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\a.jpg,4e925e96f2fe96574a1f3dc17ff55e48,real + edited dataset/Bottle/a.jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\Bottle to light up.jpg,0dd8d5a55417645279fcbc60f09c40d1,real + edited dataset/Bottle/Bottle to light up.jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (1).jpg,96c707b548fc997bf441166f37616595,real + edited dataset/Bottle/download (1).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (10).jpg,9590037f5527fcde7f25d7df5d776a6c,real + edited dataset/Bottle/download (10).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (11).jpg,0e7e40d958deed774ac53fc0cf5b64f9,real + edited dataset/Bottle/download (11).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (12).jpg,520182edeb02e2a54057f612dfe8e682,real + edited dataset/Bottle/download (12).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (13).jpg,8f7df5a41837d8c028a009de8af3d0c9,real + edited dataset/Bottle/download (13).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (14).jpg,9453350f306fd21a4b2b24a176f6b017,real + edited dataset/Bottle/download (14).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (15).jpg,83063568892d57c7935a1cbb5b8c4c03,real + edited dataset/Bottle/download (15).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (2).jpg,3fe64eb5b2eaa6bd7ac08bc2dd85a12d,real + edited dataset/Bottle/download (2).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (3).jpg,fff323a23d590fb0b422609e181822ee,real + edited dataset/Bottle/download (3).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (4).jpg,8fe85d22ef9ca100f520db14f2dd990d,real + edited dataset/Bottle/download (4).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (5).jpg,d65e5efd265e94a2ffe0d80ac55ad063,real + edited dataset/Bottle/download (5).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (6).jpg,7ef91c98c6772665368a0273107d7707,real + edited dataset/Bottle/download (6).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (7).jpg,749a49f39035397a04bc868b655b8d4e,real + edited dataset/Bottle/download (7).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (8).jpg,dd58b03d2d23942bfd70456dc636eaa2,real + edited dataset/Bottle/download (8).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\download (9).jpg,dfca749503075068bcfc7ca46b9cfa64,real + edited dataset/Bottle/download (9).jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\Essentials.jpg,8e028df90798977c71be1300bb5ce6de,real + edited dataset/Bottle/Essentials.jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\ikea water bottle.jpg,7b82aa270dc30b1304cd403c6f2b342f,real + edited dataset/Bottle/ikea water bottle.jpg,0,,edited
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_0072.jpg,faf16720a794d4dff1a3e3f91c86ec8b,real + edited dataset/Bottle/IMG_0072.JPG,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_0075.jpg,ac7888fb1c96202dd847811c09065535,real + edited dataset/Bottle/IMG_0075.JPG,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_0076.jpg,3b07539654f1228a25274a54bcea7526,real + edited dataset/Bottle/IMG_0076.JPG,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_0103.jpg,59049ff74b6be6c892bc2a9a64572920,real + edited dataset/Bottle/IMG_0103.JPG,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_0104.jpg,9f92ebf9352da50f1f41954a1993a558,real + edited dataset/Bottle/IMG_0104.JPG,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_0105.jpg,8fad802345a24db7d63eb24886a7d077,real + edited dataset/Bottle/IMG_0105.JPG,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6613.jpg,9bc46e0f6817114b628fd0adc9a32f57,real + edited dataset/Bottle/IMG_6613.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6614.jpg,21ae9cf22e7b898ce9bf971670132680,real + edited dataset/Bottle/IMG_6614.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6615.jpg,9c2de796a93a8bd24c93c226e063b061,real + edited dataset/Bottle/IMG_6615.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6616.jpg,d6e63f07ce622f43735b36f6b4907a71,real + edited dataset/Bottle/IMG_6616.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6624.jpg,7d3c474d568c528b90c6bb7a1006edba,real + edited dataset/Bottle/IMG_6624.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6625.jpg,9def21a7c2079f0dd0e20ed7dda63613,real + edited dataset/Bottle/IMG_6625.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6626.jpg,94e4e5dce61ec3a7386154e4f1b1086d,real + edited dataset/Bottle/IMG_6626.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\IMG_6627.jpg,703f9f5b17935933156f44c908c97890,real + edited dataset/Bottle/IMG_6627.HEIC,0,,real
+real+edited,Bottle,data\external\real+edited\Bottle\water bottle.jpg,7c92002bededbf73a693c1826d075a7a,real + edited dataset/Bottle/water bottle.jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (1).jpg,f4b2c2ca41fd82ee8fea62d6032ae871,real + edited dataset/Bus/download (1).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (10).jpg,70bb6fa5d10f3390c936357e0ab3ba64,real + edited dataset/Bus/download (10).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (11).jpg,b7ab7a1f67981689e0923a85cd171b4f,real + edited dataset/Bus/download (11).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (12).jpg,6b57767e5526d222752af613fde24e73,real + edited dataset/Bus/download (12).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (13).jpg,a6b3fb8ecf178f674b1204ee932ef1f9,real + edited dataset/Bus/download (13).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (2).jpg,bc03b07069199ea48de93b4b34a1ae15,real + edited dataset/Bus/download (2).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (3).jpg,99d0e0e91c90bac936dca8981b2c5475,real + edited dataset/Bus/download (3).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (4).jpg,4338a8357a5d13a1f2544ad288432a0d,real + edited dataset/Bus/download (4).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (5).jpg,f845656efe1fc2468d487fa2ea06cf21,real + edited dataset/Bus/download (5).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (6).jpg,0f72993f571304158893d6297dadaf3f,real + edited dataset/Bus/download (6).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (7).jpg,5a4aa399f9da0bbcff799222e6ce8202,real + edited dataset/Bus/download (7).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (8).jpg,16019478bb0eb6cdaaf32415c4256420,real + edited dataset/Bus/download (8).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\download (9).jpg,615d5e219ea74d6e5fc38023d2398c8a,real + edited dataset/Bus/download (9).jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\IMG_6486.jpg,8c75130e0b130753c18bd45b4fbc6737,real + edited dataset/Bus/IMG_6486.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6488.jpg,6bfdab14a857409deee212fa337ed445,real + edited dataset/Bus/IMG_6488.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6489.jpg,6c13ca3002619a620e2cdf81b4379945,real + edited dataset/Bus/IMG_6489.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6492.jpg,a62f53080523a59e4ba0c141d6b24047,real + edited dataset/Bus/IMG_6492.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6514.jpg,7cb721d9c498ea0439d09eabbd23d85f,real + edited dataset/Bus/IMG_6514.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6521.jpg,21f9e0764e1271bde2897795290cebf8,real + edited dataset/Bus/IMG_6521.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6522.jpg,a276a4a62cfecd0fa9db28be5e33bb0a,real + edited dataset/Bus/IMG_6522.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6523.jpg,4326a6215526a2c375d5c98fef7d8f6b,real + edited dataset/Bus/IMG_6523.HEIC,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6659.jpg,7c8a2ccb7640d52acf647c9b45a3d2ce,real + edited dataset/Bus/IMG_6659.PNG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6660.jpg,d56ef7d4cd965084bd788f303988e9ad,real + edited dataset/Bus/IMG_6660.PNG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6662.jpg,d683f01d84f8d900743b885a360832b3,real + edited dataset/Bus/IMG_6662.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6663.jpg,e0509a11f1293d34b756fd69b87caa7e,real + edited dataset/Bus/IMG_6663.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6664.jpg,2c8643dbe906ac6fbdced9856011bc18,real + edited dataset/Bus/IMG_6664.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6665.jpg,0170c8ec6bd1cb958a5abd3ccaa11456,real + edited dataset/Bus/IMG_6665.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6666.jpg,004ae81fa40ae0192e19b0c7ddb141d8,real + edited dataset/Bus/IMG_6666.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6670.jpg,e7b470eca7f5c7e778c911a962d25d3e,real + edited dataset/Bus/IMG_6670.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6671.jpg,2de9affb69054ef8e4be86b647b51bac,real + edited dataset/Bus/IMG_6671.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6672.jpg,f7822ef72e2787b13820d323a0cfd98e,real + edited dataset/Bus/IMG_6672.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6673.jpg,757e410551fa0bbd4200ea7969acde3e,real + edited dataset/Bus/IMG_6673.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6674.jpg,d50dc09061e01f1a82f33779eef8de2e,real + edited dataset/Bus/IMG_6674.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6675.jpg,879857ee2f8b55e91dffeb34cc7612a9,real + edited dataset/Bus/IMG_6675.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6676.jpg,7a3cf21bf7e9301bab5123c95e6d3f5a,real + edited dataset/Bus/IMG_6676.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6677.jpg,17852d40e20053588c12efc2d1f9acb8,real + edited dataset/Bus/IMG_6677.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6678.jpg,9f5feb1ba0db5937e98c983f458e71e6,real + edited dataset/Bus/IMG_6678.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6679.jpg,1318f1db4627b793c1960dd123234d40,real + edited dataset/Bus/IMG_6679.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\IMG_6680.jpg,9e788a0b0385a58809405d509a83c500,real + edited dataset/Bus/IMG_6680.JPG,0,,real
+real+edited,Bus,data\external\real+edited\Bus\late night vibes _ drive _ bus _ dark aesthetic _ own photography.jpg,816264d83f7b66db388dc7d2a4ae5dd7,real + edited dataset/Bus/late night vibes _ drive _ bus _ dark aesthetic _ own photography.jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\Notyourakhill.jpg,3531691227ecc244c8679dbd518b4742,real + edited dataset/Bus/Notyourakhill.jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\There is a bus that is parked on the side of the road.jpg,db9fe80363e4368599b6b2b6eec7d697,real + edited dataset/Bus/There is a bus that is parked on the side of the road.jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\ночной рейс.jpg,7f90f73a3d76292c762666de0bdec801,real + edited dataset/Bus/ночной рейс.jpg,0,,edited
+real+edited,Bus,"data\external\real+edited\Bus\Осеннее дождливое утро, автобус.jpg",31bd1b54525fa62032493a46f15007f6,"real + edited dataset/Bus/Осеннее дождливое утро, автобус.jpg",0,,edited
+real+edited,Bus,data\external\real+edited\Bus\тг_VIKTOROVNA_1908.jpg,1938365283ace7aebbbe83a1ed158c72,real + edited dataset/Bus/тг_VIKTOROVNA_1908.jpg,0,,edited
+real+edited,Bus,data\external\real+edited\Bus\туман.jpg,600c96cb6b0ae54ad9f5689a4220ce9c,real + edited dataset/Bus/туман.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\1.jpg,4c9b2a054f15c3a9fe2fec085196a9cd,real + edited dataset/Car/1.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\10.jpg,1de869adfc02397979bb4cd898710846,real + edited dataset/Car/10.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\11.jpg,c0b36320a46e197aa0a265d985f1145d,real + edited dataset/Car/11.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\12.jpg,881d1aabeb1fed241dfdd663f265c229,real + edited dataset/Car/12.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\13.jpg,787cb9d98f16ebd5c60c80fef52647ee,real + edited dataset/Car/13.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\14.jpg,8973d704622d5aceb8c45b77c2facc68,real + edited dataset/Car/14.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\15.jpg,59fe48039e3f47ac6d0141b4a0423efb,real + edited dataset/Car/15.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\17.jpg,4d7e713bbecba5df32a6cfe62643f372,real + edited dataset/Car/17.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\18.jpg,6db2e121ccf0a33c9584b985d9807404,real + edited dataset/Car/18.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\19.jpg,d7072dba7bf519b54edd3cbf638df6e5,real + edited dataset/Car/19.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\2.jpg,d77f03758617bdbb9d8d934346b6aa53,real + edited dataset/Car/2.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\20.jpg,dbc780db8489160339dcb519e7b53f5e,real + edited dataset/Car/20.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\3.jpg,810f6f0d7d1dfaa55950024cb29db9ba,real + edited dataset/Car/3.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\4.jpg,dfefa9a0565bf75218f12244a52d1293,real + edited dataset/Car/4.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\5.jpg,b63fbce8db81e1e1aa58aea78a23d777,real + edited dataset/Car/5.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\6.jpg,38c0aa134cf467dfac5361b82be5945d,real + edited dataset/Car/6.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\7.jpg,b82f8c098a0c943c011e7b762c53c0a5,real + edited dataset/Car/7.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\8.jpg,b4cf3e61186bb7f7d328041fac08296a,real + edited dataset/Car/8.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\9.jpg,7991364653f55542c271995203c10d64,real + edited dataset/Car/9.jpg,0,,edited
+real+edited,Car,data\external\real+edited\Car\IMG_0091.jpg,2ffb380eb9177f967f827dfe64de4e3c,real + edited dataset/Car/IMG_0091.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0092.jpg,b12e470166d887fa169c694b455937b8,real + edited dataset/Car/IMG_0092.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0093.jpg,dd3928e92a676c3140d1acc91804b472,real + edited dataset/Car/IMG_0093.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0094.jpg,9d40b17899c752dba710a85c4ddc702b,real + edited dataset/Car/IMG_0094.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0095.jpg,3fa14a558c9742b7aa52c47040f77180,real + edited dataset/Car/IMG_0095.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0096.jpg,a78efa93b2a7049928811fea11419944,real + edited dataset/Car/IMG_0096.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0097.jpg,8a3d5738df81c632e38a24be9c437693,real + edited dataset/Car/IMG_0097.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0098.jpg,70467eb05d7ccd1d510098933f5e8b3e,real + edited dataset/Car/IMG_0098.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0099.jpg,c07d02cd1911b9ade25be018b642eaf4,real + edited dataset/Car/IMG_0099.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0100.jpg,b8117c9ead60cf495636a83552170370,real + edited dataset/Car/IMG_0100.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_0101.jpg,75a2831e33897c665b9f0bdd4cccf2d0,real + edited dataset/Car/IMG_0101.JPG,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6497.jpg,ada7e2c46222e566df25544a746dea88,real + edited dataset/Car/IMG_6497.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6506.jpg,58331a165bdde561b36a0b818ddd8f74,real + edited dataset/Car/IMG_6506.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6507.jpg,66bdc897a3927fc22cd6da3416a1c85b,real + edited dataset/Car/IMG_6507.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6515.jpg,a978f1debc802b1bac605955f3903624,real + edited dataset/Car/IMG_6515.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6516.jpg,a63455f297d9c8973ec833bf75aa3fdb,real + edited dataset/Car/IMG_6516.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6517.jpg,6bb1f1b7582e75326c8d7dcb9185eb18,real + edited dataset/Car/IMG_6517.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6518.jpg,0cd80c121986fbe5cf719a9814153478,real + edited dataset/Car/IMG_6518.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6519.jpg,87818b94f6968b191658069e8c7483f6,real + edited dataset/Car/IMG_6519.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6525.jpg,7eada64206072255e961ee0658c704bb,real + edited dataset/Car/IMG_6525.HEIC,0,,real
+real+edited,Car,data\external\real+edited\Car\IMG_6527.jpg,7951214a6e4eb93c73222c9a4bc58d3c,real + edited dataset/Car/IMG_6527.HEIC,0,,real
+real+edited,Cat,data\external\real+edited\Cat\#Black #Sombras #Darkness #Cat #RealCat #Whitecat #GatoBlanco #Photograph #Photo #CatPhoto #Lights #Luz #Night #Love #Silence.jpg,28bef1c13855b2dcf0063b9fdda4d80e,real + edited dataset/Cat/#Black #Sombras #Darkness #Cat #RealCat #Whitecat #GatoBlanco #Photograph #Photo #CatPhoto #Lights #Luz #Night #Love #Silence.jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\#BlackCat #CatPhotography #CatLovers #FelineCompanion #CatAesthetic #CatsofPinterest #PetPhotography #CatConnection #CatLife #CuteCats #CatObsessed #HumanAndCat #CatPortrait.jpg,f908b7847f5d63ce1e04243f6ad396b8,real + edited dataset/Cat/#BlackCat #CatPhotography #CatLovers #FelineCompanion #CatAesthetic #CatsofPinterest #PetPhotography #CatConnection #CatLife #CuteCats #CatObsessed #HumanAndCat #CatPortrait.jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\att.12w5d-coqT_EIJnQWu3BrfDXUViGjCk4KZ7zO-wH63E.jpg,582c3dd3650f1b75817b5cf38097c7a8,real + edited dataset/Cat/att.12w5d-coqT_EIJnQWu3BrfDXUViGjCk4KZ7zO-wH63E.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.AQ6ifEkmv2HAe0CVtlpwJgaNXpvpBf4yLoQRsUxhdAA.jpg,f87d3518b6dd88f03c175966772f030f,real + edited dataset/Cat/att.AQ6ifEkmv2HAe0CVtlpwJgaNXpvpBf4yLoQRsUxhdAA.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.aqIHU41GbBFT0yhHkx_dSTzpi_aHoBYwKYW0ob8kK-w.jpg,56313411e91651780a21d6d064ec4959,real + edited dataset/Cat/att.aqIHU41GbBFT0yhHkx_dSTzpi_aHoBYwKYW0ob8kK-w.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.bQbAGq5om8QBMFPxDOYzupBbSWC0ze_qP-15iTfLS9Q.jpg,9f779729b67f93cb8fe0bc4b66e0026e,real + edited dataset/Cat/att.bQbAGq5om8QBMFPxDOYzupBbSWC0ze_qP-15iTfLS9Q.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.DbQ0pQXWoC0IAPmH3axjI_yawt_59S9Mdc4eKDtYvjU.jpg,0b9818a4eebddddd431a14ae31389dd0,real + edited dataset/Cat/att.DbQ0pQXWoC0IAPmH3axjI_yawt_59S9Mdc4eKDtYvjU.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.e3b8Y4Ak8cUCmJlKlyalPJHGMUTjGqFF0auU-M3bpUY.jpg,8df47a64928d9b1420efbe9c915bed11,real + edited dataset/Cat/att.e3b8Y4Ak8cUCmJlKlyalPJHGMUTjGqFF0auU-M3bpUY.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.etPqmr0eOi-ImbDyYyV6-b_Ih7-lPatU2sFZPmboMrE.jpg,f0567cea8c4f6beec5f7317bb8d25fdf,real + edited dataset/Cat/att.etPqmr0eOi-ImbDyYyV6-b_Ih7-lPatU2sFZPmboMrE.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.KIvDK-LuIzb6lgmV51Sb63DI2Q3myGffSVj6DthQreo.jpg,8e29bdd7168b12193c0b549bd074be95,real + edited dataset/Cat/att.KIvDK-LuIzb6lgmV51Sb63DI2Q3myGffSVj6DthQreo.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.NMNVppb54OJmekSRknTK0ApjX1YLkCiIFvWd5EyXZro.jpg,839f9a112370f5d828179b0240e07fb5,real + edited dataset/Cat/att.NMNVppb54OJmekSRknTK0ApjX1YLkCiIFvWd5EyXZro.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.PYwlXm7yMRFqummVVv0IPjtESHdb0JfpznSWq3XQcU0.jpg,ac10cf36f6bf3fca3ea3f64122a1b4d3,real + edited dataset/Cat/att.PYwlXm7yMRFqummVVv0IPjtESHdb0JfpznSWq3XQcU0.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.UzmQ-Sr3xi3nAAlMr7-pv_A67sl9VBDQeUHJvqulqWU.jpg,9a31e7df70e34eed7cbb4d3d10fd5c73,real + edited dataset/Cat/att.UzmQ-Sr3xi3nAAlMr7-pv_A67sl9VBDQeUHJvqulqWU.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.WAh4_XXE5rudSxqSm5EmltreOdPCBIFtufYoKxbptCU.jpg,95f886117326685d056ea49e486e7430,real + edited dataset/Cat/att.WAh4_XXE5rudSxqSm5EmltreOdPCBIFtufYoKxbptCU.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\att.yAsN8mD20_HMpAY4DuYcbzJw45MoNBeWzvkjgp20EuI.jpg,4c7abf78e801caa591e9230670b9577c,real + edited dataset/Cat/att.yAsN8mD20_HMpAY4DuYcbzJw45MoNBeWzvkjgp20EuI.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\download (1).jpg,b0dd5781648fce9df9b26629f0b0d793,real + edited dataset/Cat/download (1).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (10).jpg,0dc5b65c60b68016113717f3fce166f6,real + edited dataset/Cat/download (10).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (11).jpg,34e97d183bccbf548cdc661fad09da03,real + edited dataset/Cat/download (11).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (2).jpg,5ccaa8bdef930e35747dbbbceee407ba,real + edited dataset/Cat/download (2).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (3).jpg,7c6070bec9e2bf5f4f8377daa47858dd,real + edited dataset/Cat/download (3).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (4).jpg,3611fc7381b7b6a6613766546d241d7f,real + edited dataset/Cat/download (4).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (5).jpg,54848ffb319a553283b7198f13857778,real + edited dataset/Cat/download (5).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (6).jpg,9cd3ad510f0d6c06a26f49fd9dab1dd3,real + edited dataset/Cat/download (6).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (7).jpg,37ca4bb2e9b56012a299fde84d1ed7eb,real + edited dataset/Cat/download (7).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (8).jpg,566e25920b80338982b3b17a05c6ca2d,real + edited dataset/Cat/download (8).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\download (9).jpg,f8b2c1ccacb802a4d7a0d2f22608f152,real + edited dataset/Cat/download (9).jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\Golden Hour Cat Shadow.jpg,c5686cebe0a94772044bc4463ff3c216,real + edited dataset/Cat/Golden Hour Cat Shadow.jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\IMG_20261122_011059_715.jpg,d17951b59e65cd8e5be7591e0a7ee147,real + edited dataset/Cat/IMG_20261122_011059_715.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\IMG_6309997d-a456-490d-b0f0-a939fbfa4737.jpg,ea7a552f6049cd99a910e729491cb4aa,real + edited dataset/Cat/IMG_6309997d-a456-490d-b0f0-a939fbfa4737.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\IMG_6476.jpg,88594790f9072cfbfd5ea32fa7070d60,real + edited dataset/Cat/IMG_6476.JPG,0,,real
+real+edited,Cat,data\external\real+edited\Cat\IMG_6477.jpg,a6d398ca6882941b2b4b3cd419776010,real + edited dataset/Cat/IMG_6477.JPG,0,,real
+real+edited,Cat,data\external\real+edited\Cat\IMG_930cbba1-fb21-41ef-a760-976b9c8f73e8.jpg,866ccfa0d39424a206174d544d7a2fcc,real + edited dataset/Cat/IMG_930cbba1-fb21-41ef-a760-976b9c8f73e8.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\IMG_efbf5972-ca49-4543-bd65-38d32c248aa3.jpg,fb82ce07acb098621c779a4e8024f603,real + edited dataset/Cat/IMG_efbf5972-ca49-4543-bd65-38d32c248aa3.jpg,0,,real
+real+edited,Cat,data\external\real+edited\Cat\night cat _ warm glow🐈_⬛.jpg,90ed015b70d9bbedafd4bae6bf16b152,real + edited dataset/Cat/night cat _ warm glow🐈_⬛.jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\Photo by Anna Venezia on Pexels.jpg,e5d3a652c9371aa283fbdee9a1f1a990,real + edited dataset/Cat/Photo by Anna Venezia on Pexels.jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\Safe place in the dark.jpg,9cc6592cdc5f4c35f2a59414ca0eedcf,real + edited dataset/Cat/Safe place in the dark.jpg,0,,edited
+real+edited,Cat,data\external\real+edited\Cat\Screenshot_20261123_233623_Google.jpg,79918384b46eb305fa46d24993a819bd,real + edited dataset/Cat/Screenshot_20261123_233623_Google.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\20261123_223203.jpg,f4207628dfe9e1a60a9c95ae91f690f9,real + edited dataset/Chair/20261123_223203.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\20261123_223616.jpg,dc9ba58d1339b013864e15459cc4edf4,real + edited dataset/Chair/20261123_223616.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\20261123_223623.jpg,ae888bf328da7d3f1754f45a66daa4fb,real + edited dataset/Chair/20261123_223623.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\20261123_230807.jpg,626655918a6cb2156cc9cf6b281a42e6,real + edited dataset/Chair/20261123_230807.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\20261123_230824.jpg,903e152982de5244fbee66d2817c8458,real + edited dataset/Chair/20261123_230824.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\20261123_230913.jpg,b8518efaf0506b197ce185f828670d26,real + edited dataset/Chair/20261123_230913.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\20261123_230959.jpg,48465f27dc81e756702023d507fd90c4,real + edited dataset/Chair/20261123_230959.jpg,0,,real
+real+edited,Chair,data\external\real+edited\Chair\[전시작품] 빈 의자 위에 남은 손수건_ The Handkerchief Left on the Empty Chair.jpg,c5bdd237623ca864cd387e65303534c8,real + edited dataset/Chair/[전시작품] 빈 의자 위에 남은 손수건_ The Handkerchief Left on the Empty Chair.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\A Chair by the Window.jpg,e7df6749600fab5114c88c0a060e04f7,real + edited dataset/Chair/A Chair by the Window.jpg,0,,edited
+real+edited,Chair,"data\external\real+edited\Chair\An empty chair, resting between light and thought_.jpg",253883781ae42762313c711fe65b5a82,"real + edited dataset/Chair/An empty chair, resting between light and thought_.jpg",0,,edited
+real+edited,Chair,data\external\real+edited\Chair\Daniel Humphrey ★ Gossip Girl.jpg,31154d2be53e3c7ec9385b31610c5a1a,real + edited dataset/Chair/Daniel Humphrey ★ Gossip Girl.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\download (1).jpg,bf5a7bc0f752fca8943e988d40dee21d,real + edited dataset/Chair/download (1).jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\download (2).jpg,47761d8ecdf0c06271040a64b7cd7846,real + edited dataset/Chair/download (2).jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\download (3).jpg,0f6f3750a610e05fbb593b0667d7b99b,real + edited dataset/Chair/download (3).jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\download (4).jpg,e5849e31113451571bbec6e82ed8d873,real + edited dataset/Chair/download (4).jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\hhh.jpg,4369fecc066c1ad74cc9882472cb1053,real + edited dataset/Chair/hhh.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\IMG_0077.jpg,bb1a0baea0a42da2749f1dcd33ed5637,real + edited dataset/Chair/IMG_0077.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0078.jpg,3558cdac1a717d6249f4b38a66f5dd71,real + edited dataset/Chair/IMG_0078.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0079.jpg,3a1ccb4b4b86399cfae243b9c85c64f2,real + edited dataset/Chair/IMG_0079.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0080.jpg,09f0ddb5ee7a50900706600a7c01cd7b,real + edited dataset/Chair/IMG_0080.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0081.jpg,4d595f166bf3871454cd83a33db560fc,real + edited dataset/Chair/IMG_0081.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0084.jpg,cbc2606096fc0cb00044c0a7ab52d343,real + edited dataset/Chair/IMG_0084.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0085.jpg,cc44eeeeaa8cf244c4fb9f8b2a09013c,real + edited dataset/Chair/IMG_0085.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0086.jpg,cdf5c4506885ff6cf67f19b0863e7423,real + edited dataset/Chair/IMG_0086.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0117.jpg,c596d4e4cd25e9d6a322df4ff29be864,real + edited dataset/Chair/IMG_0117.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_0120.jpg,25013bea913910cb45bedb4c5ec002a8,real + edited dataset/Chair/IMG_0120.JPG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_6484.jpg,97cbf0d415dc4e1dc33b2d9e0d3297a8,real + edited dataset/Chair/IMG_6484.HEIC,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_6649.jpg,fc8fe5e7f25b2575d3f0299dd5d688ff,real + edited dataset/Chair/IMG_6649.HEIC,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_6651.jpg,79ff834b45d384cf53c112bdfe56ff13,real + edited dataset/Chair/IMG_6651.HEIC,0,,real
+real+edited,Chair,data\external\real+edited\Chair\IMG_6661.jpg,6828675a844e16b5c340dd1746c0df61,real + edited dataset/Chair/IMG_6661.PNG,0,,real
+real+edited,Chair,data\external\real+edited\Chair\Interrogation Room.jpg,d5ad07c3a1b8a913a06def94820ffac8,real + edited dataset/Chair/Interrogation Room.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\Moody Spotlight Chair _ Minimalist Dark Interior.jpg,607b7bccf97f04a0ccfbde940d7d774c,real + edited dataset/Chair/Moody Spotlight Chair _ Minimalist Dark Interior.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\Scorpio Rising — You Never Quite Know If It_s Real.jpg,3b9a240d05ac2753083ff16518305d29,real + edited dataset/Chair/Scorpio Rising — You Never Quite Know If It_s Real.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\Shadow Without Source.jpg,ac8d499ddbf3ea04a4dd40ba9f1e941d,real + edited dataset/Chair/Shadow Without Source.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\sss.jpg,52650e2f12c40ed175085c594cb2b735,real + edited dataset/Chair/sss.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\ssssss.jpg,dbf85e14758b3dd40b7edaf13286a643,real + edited dataset/Chair/ssssss.jpg,0,,edited
+real+edited,Chair,"data\external\real+edited\Chair\The Finnish Fiasco, Chapter Four.jpg",1a7bff48e731b7f4ecdaef4da6b559da,"real + edited dataset/Chair/The Finnish Fiasco, Chapter Four.jpg",0,,edited
+real+edited,Chair,data\external\real+edited\Chair\Unraveling America_s Shadow Mysteries.jpg,10c5939997eacc4c4f2e51821e57bb65,real + edited dataset/Chair/Unraveling America_s Shadow Mysteries.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\What Actually Made Your Hair Stand on End Out of Pure Fear 🥶.jpg,f365a80980f478048cee32f6a67a080a,real + edited dataset/Chair/What Actually Made Your Hair Stand on End Out of Pure Fear 🥶.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\When Ease Feels Like Distance.jpg,74225ba5a97ee687f79a97384ce450d0,real + edited dataset/Chair/When Ease Feels Like Distance.jpg,0,,edited
+real+edited,Chair,data\external\real+edited\Chair\ศิลปะแนววินเทจ.jpg,c6ca32cdf804119cc61c770f23d428cc,real + edited dataset/Chair/ศิลปะแนววินเทจ.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\1.jpg,709005d81e9c778f581e70a7d02b81ef,real + edited dataset/Cup/1.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\10.jpg,ffb5a49cfa8e1694ed9e02634d665ff7,real + edited dataset/Cup/10.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\11.jpg,21c0c0f562d9d2098532209fbf16675c,real + edited dataset/Cup/11.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\12.jpg,38a2f6f260606b3d0b10e122edce0dcd,real + edited dataset/Cup/12.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\13.jpg,541082e262e250fa529f8ea5850534aa,real + edited dataset/Cup/13.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\14.jpg,51bf0ea74dd14cbde793690e36116b9f,real + edited dataset/Cup/14.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\15.jpg,2271c156fbf393c70ae093862166696b,real + edited dataset/Cup/15.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\16.jpg,aaf4cf9da8c8fdddff02ff57200a80ac,real + edited dataset/Cup/16.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\17.jpg,32871e3bb591d167cd1f6552ee2433c3,real + edited dataset/Cup/17.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\18.jpg,67dc28f8da65e8800f744976897bae9f,real + edited dataset/Cup/18.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\19.jpg,c22c3ee89a292c363a841c2f53cd3724,real + edited dataset/Cup/19.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\2.jpg,730d2669aa84980f978eb0769cc64840,real + edited dataset/Cup/2.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\20.jpg,be5663f09992f8e00fa6961f91d5a062,real + edited dataset/Cup/20.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\3.jpg,89cc4103bf7fb59c791ff75be1193589,real + edited dataset/Cup/3.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\4.jpg,964d2bb292e2670369c1be7651c9e6c7,real + edited dataset/Cup/4.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\5.jpg,39f5a1db0214ec1d35379b07646af140,real + edited dataset/Cup/5.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\6.jpg,c9d323f71d5f37f4d849688b70dd3a75,real + edited dataset/Cup/6.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\7.jpg,0266ac0ecc8933c39896b456dd20adcc,real + edited dataset/Cup/7.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\8.jpg,a688bb52557024d40b9092525c75f2df,real + edited dataset/Cup/8.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\9.jpg,f7423c119eb651af364a3f0c9ed70f27,real + edited dataset/Cup/9.jpg,0,,edited
+real+edited,Cup,data\external\real+edited\Cup\IMG_0107.jpg,84427f8def5abce79d0884347c0137ce,real + edited dataset/Cup/IMG_0107.JPG,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_0108.jpg,8e0d5548e2016569181414dc36794e13,real + edited dataset/Cup/IMG_0108.JPG,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_0109.jpg,7f2131ce6b43cad4df2bad2e740e882f,real + edited dataset/Cup/IMG_0109.JPG,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6593.jpg,e64744b9d20cf8e19ade1267eadc2c1b,real + edited dataset/Cup/IMG_6593.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6594.jpg,ba0b149fb183833119ee7ecd1fc5c527,real + edited dataset/Cup/IMG_6594.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6595.jpg,dcb841f2d26ec590aba1c2d5636e35e7,real + edited dataset/Cup/IMG_6595.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6596.jpg,f2eb9c79e725cebfe041c4e66295e2c7,real + edited dataset/Cup/IMG_6596.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6597.jpg,bb98dac5fcb1a6fa1a343a778449ca98,real + edited dataset/Cup/IMG_6597.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6598.jpg,31a3b32188d4cee2e2b962afcc553b61,real + edited dataset/Cup/IMG_6598.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6599.jpg,62af17eeca08c8b2763bcf61a65500d3,real + edited dataset/Cup/IMG_6599.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6600.jpg,291d7217c27a09252db17c7b4e8f09af,real + edited dataset/Cup/IMG_6600.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6601.jpg,1703b7bdd157e11c28cc4eaf8582b47d,real + edited dataset/Cup/IMG_6601.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6602.jpg,72bdf5cc710e4bf84e846eb34cb53852,real + edited dataset/Cup/IMG_6602.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6603.jpg,9c1681cef9147248667312da80df42c0,real + edited dataset/Cup/IMG_6603.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6606.jpg,cdcc34e754ff9f03adf7c41d5524dcec,real + edited dataset/Cup/IMG_6606.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6607.jpg,5baf7dbb0ae6da5198f29feb14fce347,real + edited dataset/Cup/IMG_6607.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6608.jpg,d6472c4a44c8fdad23d53d9169ad5341,real + edited dataset/Cup/IMG_6608.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6609.jpg,ecaa65d9c214de4153d40b8cbaac39f6,real + edited dataset/Cup/IMG_6609.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6610.jpg,ff7b5b59e0fe1365c9bb53eb0d888e7a,real + edited dataset/Cup/IMG_6610.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6611.jpg,74e8cb10fd15b7f8d586ef16ad1cbf3c,real + edited dataset/Cup/IMG_6611.HEIC,0,,real
+real+edited,Cup,data\external\real+edited\Cup\IMG_6612.jpg,ab0d30467f27b26a183715fecee7f307,real + edited dataset/Cup/IMG_6612.HEIC,0,,real
+real+edited,Dog,data\external\real+edited\Dog\#malinois #malinoisworld #darkmood #night #moonlight #dog_.jpg,872e3a3d8da58c2b22b1b97a26807e62,real + edited dataset/Dog/#malinois #malinoisworld #darkmood #night #moonlight #dog_.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\06d4385b-5254-4e1e-8b8c-181c22152f59.jpg,b1b42514a54135fa69cff41cb44a83f3,real + edited dataset/Dog/06d4385b-5254-4e1e-8b8c-181c22152f59.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\1.jpg,3564884f7f5708f2dfded2cfd01260ee,real + edited dataset/Dog/1.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\2.jpg,986bc8d750a9db02cad5d0bddab52350,real + edited dataset/Dog/2.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\20261123_222413.jpg,6eeb419f8a51d7c23e97c2013ba534a2,real + edited dataset/Dog/20261123_222413.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\20261123_222415.jpg,3dc986f1fa19c7b60eca949d63aa396a,real + edited dataset/Dog/20261123_222415.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\20261123_223629.jpg,39f2f71232cef14ba04fee57715fe03c,real + edited dataset/Dog/20261123_223629.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\29899b00-3900-4db1-b0c6-f4455773fcba.jpg,4aa0fd61d4faf6badb24217cf8f760ad,real + edited dataset/Dog/29899b00-3900-4db1-b0c6-f4455773fcba.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\342.jpg,888430ba76b7419d943b7d4ee4126e7b,real + edited dataset/Dog/342.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\5f3aa6fe-4453-475e-89e2-a7c51cb66949.jpg,075797f797c5259467f97267dfe32517,real + edited dataset/Dog/5f3aa6fe-4453-475e-89e2-a7c51cb66949.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\@goodboyoak on Instagram.jpg,abc75d6366b5c30f7e0598a11615bc99,real + edited dataset/Dog/@goodboyoak on Instagram.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\@indyginheart on Instagram.jpg,cc26490963e03e05c152553156886cef,real + edited dataset/Dog/@indyginheart on Instagram.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\a012b0c1-4848-41fa-a81e-ec3a36937047.jpg,b2ece420c4ec10a552fc9f0cd10a5dae,real + edited dataset/Dog/a012b0c1-4848-41fa-a81e-ec3a36937047.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\a9d32b12-7123-4c42-8853-a0f6e74ce09a.jpg,3e9364fc80ca3f1497172ec813b55a9a,real + edited dataset/Dog/a9d32b12-7123-4c42-8853-a0f6e74ce09a.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\Animals___.jpg,f09e7bd7356b9792c9bfe888c7b26729,real + edited dataset/Dog/Animals___.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\bd5b110d-9ec7-4091-910e-2ccd3ad28edd.jpg,42942ee2c4fdb6482cc60ad9be10260b,real + edited dataset/Dog/bd5b110d-9ec7-4091-910e-2ccd3ad28edd.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\c5a1b332-f265-4943-875f-8b81262397a6.jpg,d1ffe128d39963166fbf760fd96b9186,real + edited dataset/Dog/c5a1b332-f265-4943-875f-8b81262397a6.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\download (1).jpg,a78af7e4d69f25e1066024dc3ac6142e,real + edited dataset/Dog/download (1).jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\download (2).jpg,6653238d84b8c42fe52d4a31aee7cabe,real + edited dataset/Dog/download (2).jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\download (3).jpg,93fe0dde492b249b6f8b86309e3aeb14,real + edited dataset/Dog/download (3).jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\download (4).jpg,741752c07ccb1106ca987946921ffdc3,real + edited dataset/Dog/download (4).jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\download (5).jpg,ff02861a463bee742b5c8cf3254ceec9,real + edited dataset/Dog/download (5).jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\download (6).jpg,2658c2180bf6521d3383b8c908cd455f,real + edited dataset/Dog/download (6).jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\e371df79-d6be-454a-bb71-472396862f30.jpg,7845c3fd78181782c5aec000713ba656,real + edited dataset/Dog/e371df79-d6be-454a-bb71-472396862f30.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\ef6e6bab-f95a-487d-ab5f-ea8270c7d39e.jpg,d142529dfc9f76225e305f756b364404,real + edited dataset/Dog/ef6e6bab-f95a-487d-ab5f-ea8270c7d39e.jpg,0,,real
+real+edited,Dog,data\external\real+edited\Dog\h.jpg,87b035b49945e5069a136fdd8e1fafc6,real + edited dataset/Dog/h.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\IMG_6474.jpg,54e7fd94d9b3f9447c1dc9af02ed379b,real + edited dataset/Dog/IMG_6474.JPG,0,,real
+real+edited,Dog,data\external\real+edited\Dog\IMG_6475.jpg,1eb75d552d422d3fe19134d97eaf5db5,real + edited dataset/Dog/IMG_6475.JPG,0,,real
+real+edited,Dog,data\external\real+edited\Dog\IMG_6530.jpg,17b159703c9387560938ddee8fdca84a,real + edited dataset/Dog/IMG_6530.HEIC,0,,real
+real+edited,Dog,data\external\real+edited\Dog\IMG_6531.jpg,09670794dc17ef50ebf92d992d310de3,real + edited dataset/Dog/IMG_6531.HEIC,0,,real
+real+edited,Dog,data\external\real+edited\Dog\IMG_6532.jpg,38451097de7bf48a3678ee817d564aed,real + edited dataset/Dog/IMG_6532.HEIC,0,,real
+real+edited,Dog,data\external\real+edited\Dog\IMG_6538.jpg,4b17090c8e773872865414b2f5608d73,real + edited dataset/Dog/IMG_6538.HEIC,0,,real
+real+edited,Dog,data\external\real+edited\Dog\IMG_6539.jpg,d3f64ff42bdfbb5351921e218ad85d08,real + edited dataset/Dog/IMG_6539.HEIC,0,,real
+real+edited,Dog,data\external\real+edited\Dog\IMG_6540.jpg,d280b5a2fb65d0313dcf7107b3da598b,real + edited dataset/Dog/IMG_6540.HEIC,0,,real
+real+edited,Dog,data\external\real+edited\Dog\Malinois was.jpg,bc9a01a942b2579a7155f1550d8e7ad7,real + edited dataset/Dog/Malinois was.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\Malinois.jpg,47c0a472f696cdf478b3266066146e6c,real + edited dataset/Dog/Malinois.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\sfds.jpg,8bd076961f3108130282b8f328144db7,real + edited dataset/Dog/sfds.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\Ягдтерьер_.jpg,b674b7e81a101c92eadd663f64f3cac4,real + edited dataset/Dog/Ягдтерьер_.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\🐾.jpg,51cbf5f510b43d41073c69da68bcf4c3,real + edited dataset/Dog/🐾.jpg,0,,edited
+real+edited,Dog,data\external\real+edited\Dog\🩶.jpg,46c063b79c3410118f5ab48c74a895d3,real + edited dataset/Dog/🩶.jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\bike.jpg,bfc1f51e8cba9d35f6efb1d1cb7af828,real + edited dataset/Motorbike/bike.jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (1).jpg,65298649e240dd613cf9e00fe32c0521,real + edited dataset/Motorbike/download (1).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (10).jpg,86966b9ebcaf7518bc966aa0ff73e34b,real + edited dataset/Motorbike/download (10).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (11).jpg,2b2586e22083ccfdf96ce3495fbbdb0d,real + edited dataset/Motorbike/download (11).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (12).jpg,b8165052f7665fd6c5c5408c847b46dd,real + edited dataset/Motorbike/download (12).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (2).jpg,1c8373c691782bfd29cab907a572d2d7,real + edited dataset/Motorbike/download (2).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (3).jpg,1cc1fdd11b895dfefd5a8b2f779d1c7e,real + edited dataset/Motorbike/download (3).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (4).jpg,bd0536d376053a8119c32ac054566d72,real + edited dataset/Motorbike/download (4).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (5).jpg,c4af729f0bcebb2b391e5c1fe57af331,real + edited dataset/Motorbike/download (5).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (6).jpg,4b4feae0a303f1d33d2880f58db2128c,real + edited dataset/Motorbike/download (6).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (7).jpg,e73d1df3733df0e1fd0b6cb4c5595be1,real + edited dataset/Motorbike/download (7).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (8).jpg,b51a0592ab956028871e72cea6ab5296,real + edited dataset/Motorbike/download (8).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\download (9).jpg,4d8c406f27ed5735621c49ed55f95751,real + edited dataset/Motorbike/download (9).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_0082.jpg,8fe3a7311d2953bdaa1932b42581f76f,real + edited dataset/Motorbike/IMG_0082.JPG,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_0087.jpg,2fa6ee06c5536290027553be0fcc7da5,real + edited dataset/Motorbike/IMG_0087.JPG,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_0088.jpg,7a89d7ff7743f7a643040454f1f0b767,real + edited dataset/Motorbike/IMG_0088.JPG,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_0089.jpg,424fd4fc5003310e17fefcf755ad0c23,real + edited dataset/Motorbike/IMG_0089.JPG,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_0090.jpg,4efb890bf2a15cd9e348a6ac6c2865c6,real + edited dataset/Motorbike/IMG_0090.JPG,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_0102.jpg,3afe2964ee0bd7f60d82e761d0b7463a,real + edited dataset/Motorbike/IMG_0102.JPG,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6493.jpg,d92584690ba4a3513e2bf36bc34053be,real + edited dataset/Motorbike/IMG_6493.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6494.jpg,1af9481b297041e54651181f6d88a54c,real + edited dataset/Motorbike/IMG_6494.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6503.jpg,231969a4ab0d93d970e324d275b5a732,real + edited dataset/Motorbike/IMG_6503.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6504.jpg,d7dca0c61b72e6eaff086d3f44e7eaf6,real + edited dataset/Motorbike/IMG_6504.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6509.jpg,fcb8c0197a9823d98c1b17135ece7085,real + edited dataset/Motorbike/IMG_6509.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6510.jpg,e28c1b6b0ed88cbc6f564b704bb8c740,real + edited dataset/Motorbike/IMG_6510.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6511.jpg,bbad4a2069745e9b20f0bc4982b7ff1e,real + edited dataset/Motorbike/IMG_6511.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6512.jpg,7962f3ea264c4d812e5936919596e0c4,real + edited dataset/Motorbike/IMG_6512.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6513.jpg,20a15db55d3934f0cab70d42d7ee2ebd,real + edited dataset/Motorbike/IMG_6513.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6534.jpg,3681db2d9bd7d3c65a8f421faa06b2ac,real + edited dataset/Motorbike/IMG_6534.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6535.jpg,db2686111b56029e7cc94a2210231851,real + edited dataset/Motorbike/IMG_6535.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6536.jpg,47d785b837b915cee2d56b0ee339e731,real + edited dataset/Motorbike/IMG_6536.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6537.jpg,29cd15567bd645291af9db2534d16b80,real + edited dataset/Motorbike/IMG_6537.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6543.jpg,54327ef4299dd8b206f2efbe271917a9,real + edited dataset/Motorbike/IMG_6543.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6545.jpg,ff876155b8453b48f1604219f641a72b,real + edited dataset/Motorbike/IMG_6545.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6549.jpg,095a43b96a2c0c83d1b0db683172bf20,real + edited dataset/Motorbike/IMG_6549.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6550.jpg,72aada7b6dec3181a8ff1cc23ad6a501,real + edited dataset/Motorbike/IMG_6550.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6551.jpg,4e7b90eceb344f3161e6ac167b730d9d,real + edited dataset/Motorbike/IMG_6551.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6552.jpg,b54feeb0b17499d691106ebadbde6c2e,real + edited dataset/Motorbike/IMG_6552.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6553.jpg,c3695c8b5492e9b8de613829a3935a60,real + edited dataset/Motorbike/IMG_6553.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6554.jpg,d8287f2686319f1328e93a709c0ed8b5,real + edited dataset/Motorbike/IMG_6554.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6555.jpg,58aa24898100f77a3f254faf436d3057,real + edited dataset/Motorbike/IMG_6555.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\IMG_6556.jpg,ec7fd7093d13274b3c5564851b5f9759,real + edited dataset/Motorbike/IMG_6556.HEIC,0,,real
+real+edited,Motorbike,data\external\real+edited\Motorbike\love at first sight 🍃.jpg,4417aca19448c6fe09a4b5490be35559,real + edited dataset/Motorbike/love at first sight 🍃.jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\R3 Yamaha.jpg,b764c9376455ea3f71e5ed8c70289fbb,real + edited dataset/Motorbike/R3 Yamaha.jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\SRK125R (1).jpg,c3e66bebc20756a80e69901fb38ca75e,real + edited dataset/Motorbike/SRK125R (1).jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\srk125r.jpg,d0171fa1878ae3a2542be525276398b8,real + edited dataset/Motorbike/srk125r.jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\The less ik the better I_m___.jpg,d32a05ea15e2d75e832516c73cab95a8,real + edited dataset/Motorbike/The less ik the better I_m___.jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\Yamaha R7.jpg,4dc760dae235d91812a07e59d1b314d3,real + edited dataset/Motorbike/Yamaha R7.jpg,0,,edited
+real+edited,Motorbike,data\external\real+edited\Motorbike\Zurag shaaha bolimoor bainaaa hamuda.jpg,a97a84764c1dc22af408d79f14438f33,real + edited dataset/Motorbike/Zurag shaaha bolimoor bainaaa hamuda.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\1.jpg,ea84e7ee5d5dbace15791673384763cd,real + edited dataset/People/1.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\10.jpg,85678a221eb2d1076f0792212f947947,real + edited dataset/People/10.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\11.jpg,3ebea81dcdb0aee415e9113422ee206e,real + edited dataset/People/11.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\12.jpg,1e3b15f906854e27948ae9b3ac740cf4,real + edited dataset/People/12.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\13.jpg,13589b9c9f234f2c3666ded54e7ad6bc,real + edited dataset/People/13.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\14.jpg,0beecee06ca1c93116237fe416b1fe80,real + edited dataset/People/14.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\15.jpg,83addb3a8b5b4221eaa5944635c5b7ce,real + edited dataset/People/15.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\16.jpg,17bafc9185cca548ce25715d928fa35a,real + edited dataset/People/16.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\17.jpg,dc2b8a76467b096b435c34a3a7165f1d,real + edited dataset/People/17.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\18.jpg,2005386b5daf76c8c36cdb5f818690e0,real + edited dataset/People/18.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\19.jpg,290b378b912be5ca656fcf87709be4d1,real + edited dataset/People/19.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\2.jpg,db670aff66b61965aaebdd50ed9e636c,real + edited dataset/People/2.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\20.jpg,c824a5148e209522f5dd8bf49be8f65b,real + edited dataset/People/20.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\20261123_204242.jpg,27e9fea7716f60f0e27f29d54fbcddd4,real + edited dataset/People/20261123_204242.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_204258.jpg,f9b4a118b1a37c1cf4023028b052e0ec,real + edited dataset/People/20261123_204258.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_204321.jpg,00635c3bef33d85d29c972d20ad3999a,real + edited dataset/People/20261123_204321.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_204455.jpg,1797147feef8703951fad4e23bd36640,real + edited dataset/People/20261123_204455.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_222449.jpg,8b1413b2ae1f60e216b69ba3b7a8f93c,real + edited dataset/People/20261123_222449.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_222505.jpg,4dcf999de6d458052562589dce8b4e77,real + edited dataset/People/20261123_222505.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_222525.jpg,e4095e6b8bd0e7b3e5af3e6880d882d4,real + edited dataset/People/20261123_222525.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_222620.jpg,41426e567fb59c3d520be0a80c8564f6,real + edited dataset/People/20261123_222620.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_222834.jpg,d75b32fdb17e3ff277aa46a2d95aa268,real + edited dataset/People/20261123_222834.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_223222.jpg,e3e940b45f74a2f42506ff2964301669,real + edited dataset/People/20261123_223222.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_223247.jpg,bb6259ac0b79bdcd71a6044b385a54ab,real + edited dataset/People/20261123_223247.jpg,0,,real
+real+edited,People,data\external\real+edited\People\20261123_223745.jpg,5a12307f5e9893c5bcef8d8bf24cc8a9,real + edited dataset/People/20261123_223745.jpg,0,,real
+real+edited,People,data\external\real+edited\People\21.jpg,82c424cd325feec11d7abffd6f700ee1,real + edited dataset/People/21.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\3.jpg,a8c0c1a3ccab6325d6f87bce79269137,real + edited dataset/People/3.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\4.jpg,a80ab9810e60985f26864f1e45cdbc85,real + edited dataset/People/4.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\5.jpg,9dd128e2c42ac1504ebcec3a658a2e35,real + edited dataset/People/5.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\6.jpg,d221197bb93b5cd91944ae4fecd03cd4,real + edited dataset/People/6.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\7.jpg,3e27e44f01e0d23fa10f1193068229d9,real + edited dataset/People/7.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\8.jpg,9d63bab1bae3159e13640dc3f8bfaba6,real + edited dataset/People/8.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\9.jpg,3ebf445fbefbc150ae160c3fac685d0b,real + edited dataset/People/9.jpg,0,,edited
+real+edited,People,data\external\real+edited\People\IMG_20261122_011100_120.jpg,c8ce1223bdab9f5f0327d4323b7aae74,real + edited dataset/People/IMG_20261122_011100_120.jpg,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6467.jpg,a5fde4b4409d97d78197c4af717cce74,real + edited dataset/People/IMG_6467.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6468.jpg,d88081a8b11d4053ec4309fba92ee27c,real + edited dataset/People/IMG_6468.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6469.jpg,28453889d3351271a0998556cc8bb23f,real + edited dataset/People/IMG_6469.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6499.jpg,52e370032aba853d682c8fbacb884705,real + edited dataset/People/IMG_6499.HEIC,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6501.jpg,8d7fd18ac62153ffe0a36a6f2dedbf3d,real + edited dataset/People/IMG_6501.HEIC,0,real+edited:real+edited\Bicycle\IMG_6501.jpg,real
+real+edited,People,data\external\real+edited\People\IMG_6511.jpg,bbad4a2069745e9b20f0bc4982b7ff1e,real + edited dataset/People/IMG_6511.HEIC,0,real+edited:real+edited\Motorbike\IMG_6511.jpg,real
+real+edited,People,data\external\real+edited\People\IMG_6524.jpg,e8de425b6aa28f256bfdde47288719bc,real + edited dataset/People/IMG_6524.HEIC,0,real+edited:real+edited\Bicycle\IMG_6524.jpg,real
+real+edited,People,data\external\real+edited\People\IMG_6639.jpg,cb9fbd657b9bbc6e02a11ccd34d39c7d,real + edited dataset/People/IMG_6639.JPG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6640.jpg,941ff50395db1c4029cc14262e1b529f,real + edited dataset/People/IMG_6640.JPG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6641.jpg,8190bfeaa09670b9842d681acecae5d1,real + edited dataset/People/IMG_6641.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6642.jpg,5ba60e9f98d27fc243121e06b141031b,real + edited dataset/People/IMG_6642.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6643.jpg,b43692e3507a58ca44d8f9745b91310e,real + edited dataset/People/IMG_6643.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6644.jpg,bc8fa10f815fb5fb6b84486b9da6451d,real + edited dataset/People/IMG_6644.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6645.jpg,27577a48089a8c24e9c6c62b5b1440dd,real + edited dataset/People/IMG_6645.PNG,0,,real
+real+edited,People,data\external\real+edited\People\IMG_6647.jpg,2ce089e139d9e04e064210f765ae29d4,real + edited dataset/People/IMG_6647.PNG,0,,real
+real+edited,Table,data\external\real+edited\Table\#beckett #what-were #oque-onde #theatre  #teatroplastico.jpg,3ed4bb0ab4b0c6b3406c6c84b403df0e,real + edited dataset/Table/#beckett #what-were #oque-onde #theatre  #teatroplastico.jpg,0,,edited
+real+edited,Table,"data\external\real+edited\Table\A seemingly full house, but there is something off_.jpg",c1f1fe133909346d0078d35cc22d2cbd,"real + edited dataset/Table/A seemingly full house, but there is something off_.jpg",0,,edited
+real+edited,Table,data\external\real+edited\Table\download (1).jpg,94b2d12e2e11fdc495bb6b94e2b1650e,real + edited dataset/Table/download (1).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\download (10).jpg,1151fd90cddf8f67cfaf9f44c2b074fd,real + edited dataset/Table/download (10).jpg,0,,edited|real
+real+edited,Table,data\external\real+edited\Table\download (11).jpg,1e24f60551bbddfdf5c5d3b32744a4f5,real + edited dataset/Table/download (11).jpg,0,,edited|real
+real+edited,Table,data\external\real+edited\Table\download (2).jpg,bb10c8401a98bf1f707399bfd0bbd1e5,real + edited dataset/Table/download (2).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\download (3).jpg,8209b069055b5aa04d3149f4a1a7ecbe,real + edited dataset/Table/download (3).jpg,0,,edited|real
+real+edited,Table,data\external\real+edited\Table\download (4).jpg,3955e6d282917a5b825ef4b8d7a2fe58,real + edited dataset/Table/download (4).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\download (5).jpg,18919034ad057e21bbe5f95940df10c3,real + edited dataset/Table/download (5).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\download (6).jpg,55f05e20ab7fd63e9aaec87fc172b9e9,real + edited dataset/Table/download (6).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\download (7).jpg,6a57157989c038088df0f06c5d57cdd5,real + edited dataset/Table/download (7).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\download (8).jpg,d46e9be1d96f41a540aa2a6d3af22935,real + edited dataset/Table/download (8).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\download (9).jpg,21f843853437ee45fdafab7c9f627d50,real + edited dataset/Table/download (9).jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\galette glass｜ペンダント照明｜商品詳細ページ｜照明・インテリア 販売　flame.jpg,876cb188866dd44085a4fde41c86cb8a,real + edited dataset/Table/galette glass｜ペンダント照明｜商品詳細ページ｜照明・インテリア 販売　flame.jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\golden light.jpg,905a2e2eea93a1ef71f3b6455d74a97c,real + edited dataset/Table/golden light.jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\IMG_0111.jpg,87182f8a270b04407e54e6d369235b5a,real + edited dataset/Table/IMG_0111.JPG,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_0118.jpg,5bab4cafcad0c23b46785de26314f719,real + edited dataset/Table/IMG_0118.JPG,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_0119.jpg,df4d47e81d75d6cfff226501375cdcfd,real + edited dataset/Table/IMG_0119.JPG,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6479.jpg,f2956da517a8ba75be927167d3a65cfa,real + edited dataset/Table/IMG_6479.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6480.jpg,dd7748fca406d07c1246dc6dc532c8f3,real + edited dataset/Table/IMG_6480.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6481.jpg,61411ac6e2b7f16c3eea88b34633611b,real + edited dataset/Table/IMG_6481.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6482.jpg,e557e7d8209dff99377a74d90990fc59,real + edited dataset/Table/IMG_6482.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6483.jpg,92d582700d23228cd1e769ca694b1321,real + edited dataset/Table/IMG_6483.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6485.jpg,edec29e4166c8511d9f45694e775068f,real + edited dataset/Table/IMG_6485.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6529.jpg,6a1e9897dc08e304b9aa0f99bf685570,real + edited dataset/Table/IMG_6529.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6650.jpg,cab58e5e4c1e2bea2d9f00a72cba87db,real + edited dataset/Table/IMG_6650.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6651.jpg,79ff834b45d384cf53c112bdfe56ff13,real + edited dataset/Table/IMG_6651.HEIC,0,real+edited:real+edited\Chair\IMG_6651.jpg,real
+real+edited,Table,data\external\real+edited\Table\IMG_6653.jpg,c7e271929fedc18508c48bbb8bb765a1,real + edited dataset/Table/IMG_6653.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6654.jpg,ff482b9ea6e3d0963a47f6ab851438cb,real + edited dataset/Table/IMG_6654.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6661.jpg,6828675a844e16b5c340dd1746c0df61,real + edited dataset/Table/IMG_6661.PNG,0,real+edited:real+edited\Chair\IMG_6661.jpg,real
+real+edited,Table,data\external\real+edited\Table\IMG_6667.jpg,d9633a80a55f0ba05e10fa8764781389,real + edited dataset/Table/IMG_6667.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6668.jpg,fc766701daaecf0c38b1cab82049ac54,real + edited dataset/Table/IMG_6668.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\IMG_6669.jpg,f717075d03f90eba9358642f5f485cc3,real + edited dataset/Table/IMG_6669.HEIC,0,,real
+real+edited,Table,data\external\real+edited\Table\Minimalism Creates Space for Better Ideas.jpg,fff2017602b318d21995173fb14e1e3e,real + edited dataset/Table/Minimalism Creates Space for Better Ideas.jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\The guest left.jpg,ac154150013a005f13e0b0bd1df0fd6f,real + edited dataset/Table/The guest left.jpg,0,,edited
+real+edited,Table,data\external\real+edited\Table\What is Home_ - Devraj Chaliha.jpg,52a3213c375da5424d7585c5db36434d,real + edited dataset/Table/What is Home_ - Devraj Chaliha.jpg,0,,edited|real
+real+edited,Table,data\external\real+edited\Table\חדר חשוך.jpg,b9e10f9d025d6542f76aa07b554528df,real + edited dataset/Table/חדר חשוך.jpg,0,,edited

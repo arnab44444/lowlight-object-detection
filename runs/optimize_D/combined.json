@@ -1,0 +1,32 @@
+{
+ "description": "Final optimised configuration of D: FP16 inference, imgsz 640, confidence threshold chosen on val",
+ "threshold": 0.6,
+ "fp16_test_at_chosen": {
+  "threshold": 0.6,
+  "tp": 4553,
+  "fp": 1059,
+  "fn": 1691,
+  "precision": 0.8112972202423379,
+  "recall": 0.7291800128122998,
+  "f1": 0.7680499325236168,
+  "recall_by_size": {
+   "small": 0.47137254901960784,
+   "medium": 0.7252851711026616,
+   "large": 0.8467713787085515
+  }
+ },
+ "fp16_test_at_0_25": {
+  "threshold": 0.25,
+  "tp": 5327,
+  "fp": 5181,
+  "fn": 917,
+  "precision": 0.5069470879330035,
+  "recall": 0.8531390134529148,
+  "f1": 0.6359837631327603,
+  "recall_by_size": {
+   "small": 0.7058823529411765,
+   "medium": 0.8498098859315589,
+   "large": 0.9211169284467714
+  }
+ }
+}

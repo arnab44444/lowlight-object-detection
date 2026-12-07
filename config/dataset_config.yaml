@@ -1,0 +1,29 @@
+# Dataset Configuration for Low-Light Object Detection
+dataset:
+  name: "ExDark_Benchmark"
+  raw_dir: "data/raw/ExDark"
+  processed_dir: "data/processed/yolo_format"
+  custom_dir: "data/raw/custom"
+  splits:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  random_seed: 42
+  image_size: 640
+
+classes:
+  names:
+    0: "Bicycle"
+    1: "Boat"
+    2: "Bottle"
+    3: "Bus"
+    4: "Car"
+    5: "Cat"
+    6: "Chair"
+    7: "Cup"
+    8: "Dog"
+    9: "Motorbike"
+    10: "People"
+    11: "Table"
+  num_classes: 12
+

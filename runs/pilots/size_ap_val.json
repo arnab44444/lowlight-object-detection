@@ -1,0 +1,4 @@
+{"description": "COCO-style AP by object size on the VALIDATION split (torchmetrics; small < 32^2 px, medium < 96^2 px, large otherwise), measured 2026-11-11 from cached predictions (conf 0.001)",
+ "gt_share_percent": {"small": 6.3, "medium": 34.2, "large": 59.5},
+ "D_rtdetr": {"map50_95": 52.5, "map50": 80.6, "map_small": 24.3, "map_medium": 37.6, "map_large": 60.7},
+ "E_yolo11x": {"map50_95": 42.3, "map50": 67.3, "map_small": 14.6, "map_medium": 29.6, "map_large": 49.9}}

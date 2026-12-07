@@ -1,0 +1,48 @@
+{
+  "id": "A",
+  "experiment": "Raw baseline",
+  "detector": "YOLOv8n",
+  "enhancement": "None",
+  "split": "test",
+  "accuracy": {
+    "precision": 0.7386215064527587,
+    "recall": 0.6189882127697456,
+    "map50": 0.7014156802930147,
+    "map50_95": 0.4467690387548396,
+    "per_class_map50": {
+      "Bicycle": 0.7874,
+      "Boat": 0.684,
+      "Bottle": 0.6745,
+      "Bus": 0.8701,
+      "Car": 0.7857,
+      "Cat": 0.6913,
+      "Chair": 0.6193,
+      "Cup": 0.6269,
+      "Dog": 0.7009,
+      "Motorbike": 0.7177,
+      "People": 0.7577,
+      "Table": 0.5015
+    },
+    "metric": "ultralytics val",
+    "n_images": 1991
+  },
+  "latency": {
+    "latency_ms_mean": 12.312338000019736,
+    "latency_ms_std": 3.200970352171137,
+    "enhancement_ms_mean": 0.007324000025619171,
+    "fps": 81.21934274370936,
+    "peak_vram_mb": 32.4140625,
+    "n_frames": 200,
+    "warmup": 20,
+    "enhancement_resolution": "-",
+    "conf": 0.25,
+    "batch": 1,
+    "note": "frames pre-loaded in memory; includes enhancement, pre/post-processing and NMS/WBF"
+  },
+  "env": {
+    "date": "2026-11-11T10:40:13",
+    "torch": "2.14.0+cu126",
+    "ultralytics": "8.4.150",
+    "device": "NVIDIA GeForce RTX 3060"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "F",
+  "experiment": "WBF ensemble (D + E)",
+  "detector": "RT-DETR-L + YOLO11x",
+  "enhancement": "None",
+  "split": "test",
+  "accuracy": {
+    "precision": null,
+    "recall": null,
+    "map50": 0.8088462352752686,
+    "map50_95": 0.5439891219139099,
+    "metric": "COCO-style (torchmetrics) - compare only with same_metric_single_models",
+    "same_metric_single_models": {
+      "D_rtdetr": {
+        "map50": 0.7988833785057068,
+        "map50_95": 0.5307310819625854
+      },
+      "E_yolo": {
+        "map50": 0.6887629628181458,
+        "map50_95": 0.4445263743400574
+      }
+    },
+    "gain_over_rtdetr": {
+      "map50": 0.009962856769561768,
+      "map50_95": 0.013258039951324463
+    },
+    "wbf": {
+      "weights": [
+        2.0,
+        1.0
+      ],
+      "iou_thr": 0.7,
+      "conf_type": "max",
+      "skip_box_thr": 0.001,
+      "chosen_on": "val (best mAP50-95)",
+      "val_single_models": {
+        "rtdetr": {
+          "map50": 0.806155264377594,
+          "map50_95": 0.5246188640594482
+        },
+        "yolo": {
+          "map50": 0.6733576059341431,
+          "map50_95": 0.42318063974380493
+        }
+      },
+      "val_map50": 0.8136072158813477,
+      "val_map50_95": 0.5348024368286133
+    },
+    "n_images": 1991
+  },
+  "latency": {
+    "latency_ms_mean": 68.84033299977091,
+    "latency_ms_std": 5.917026798680693,
+    "enhancement_ms_mean": 0.00894049981070566,
+    "fps": 14.526367848966213,
+    "peak_vram_mb": 825.27490234375,
+    "n_frames": 200,
+    "warmup": 20,
+    "enhancement_resolution": "-",
+    "conf": 0.25,
+    "batch": 1,
+    "note": "frames pre-loaded in memory; includes enhancement, pre/post-processing and NMS/WBF"
+  },
+  "env": {
+    "date": "2026-11-11T11:37:06",
+    "torch": "2.14.0+cu126",
+    "ultralytics": "8.4.150",
+    "device": "NVIDIA GeForce RTX 3060"
+  }
+}

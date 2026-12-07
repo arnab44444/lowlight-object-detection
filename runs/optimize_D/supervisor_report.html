@@ -1,0 +1,114 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><style>
+@page { size: A4; margin: 16mm 14mm; }
+body { font-family: 'Nirmala UI', 'Vrinda', sans-serif; font-size: 10.5pt; line-height: 1.55; color: #1f2933; }
+h1 { font-size: 17pt; color: #1b365d; margin: 0 0 4px; }
+.sub { color: #52606d; font-size: 9.5pt; margin-top: 0; border-bottom: 2px solid #1b365d; padding-bottom: 6px; }
+h2 { font-size: 13pt; color: #1b365d; margin: 16px 0 6px; border-left: 4px solid #1b365d; padding-left: 6px; page-break-after: avoid; }
+h3 { font-size: 11pt; color: #2c3e50; margin: 10px 0 4px; page-break-after: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 8px; font-size: 9pt; page-break-inside: avoid; }
+th { background: #1b365d; color: #fff; padding: 4px 6px; text-align: left; }
+td { border-bottom: 1px solid #d9e2ec; padding: 3px 6px; vertical-align: top; }
+tr.hl td { background: #e8f4fd; font-weight: 600; }
+pre { background: #f4f6f8; border: 1px solid #d9e2ec; border-radius: 4px; padding: 7px 9px; font-size: 8.4pt; line-height: 1.4;
+      white-space: pre-wrap; page-break-inside: avoid; margin: 4px 0 8px; }
+code { font-family: Consolas, 'Nirmala UI', monospace; }
+.note { font-size: 8.8pt; color: #52606d; }
+</style></head><body>
+<h1>প্রস্তাবিত মডেল RT-DETR-L: কী কী ব্যবহার করা হয়েছে এবং কী কী অপ্টিমাইজ করা হয়েছে</h1>
+<p class="sub">কম আলোর ছবিতে অবজেক্ট ডিটেকশন (ExDark) · প্রস্তাবিত মডেল = Exp D (RT-DETR-L) · সব সংখ্যা টেস্ট সেটে (১,৯৯১টি ছবি) মাপা, যদি না অন্যভাবে বলা থাকে</p>
+
+<h2>১. সারসংক্ষেপ</h2>
+<p>RT-DETR-L-এর উপর চারটি অপ্টিমাইজেশন পরীক্ষা করা হয়েছে। এর মধ্যে দুটি গ্রহণ করা হয়েছে—<b>FP16 inference</b> এবং
+<b>validation সেটে বাছাই করা confidence threshold (0.60)</b>। ফলে mAP অপরিবর্তিত রেখে মডেলটি রিয়েল-টাইম
+(৩০ FPS-এর উপরে) হয়েছে এবং ভুল ডিটেকশন প্রায় 5 ভাগের ১ ভাগে নেমেছে। বাকি দুটি (বড় ইনপুট সাইজ, ৩০ epoch + cosine LR)
+উন্নতি দেয়নি, তাই বাতিল।</p>
+<table><thead><tr><th></th><th>mAP@50</th><th>mAP@50-95</th><th>Precision</th><th>Recall</th><th>ভুল ডিটেকশন (FP)</th><th>F1</th><th>সময়/ছবি</th><th>FPS</th></tr></thead><tbody><tr><td><b>আগে</b> (FP32, conf 0.25)</td><td>80.17</td><td>53.06</td><td>50.6%</td><td>85.3%</td><td>5,195</td><td>0.635</td><td>34.9 ms</td><td>28.7</td></tr><tr class="hl"><td><b>পরে</b> (FP16, conf 0.60)</td><td>80.20</td><td>53.08</td><td>81.1%</td><td>72.9%</td><td>1,059</td><td>0.768</td><td>31.6 ms</td><td>31.7</td></tr></tbody></table>
+<p class="note">Precision/Recall/FP/F1 এখানে নির্দিষ্ট confidence সীমায় গোনা (TP = সঠিক class এবং IoU ≥ 0.5)। গতি একই সেশনে, একই ২০০টি টেস্ট ছবিতে,
+batch 1-এ মাপা। mAP threshold-এর উপর নির্ভর করে না।</p>
+
+<h2>২. কী কী ব্যবহার করা হয়েছে</h2>
+<table><thead><tr><th>বিষয়</th><th>বিবরণ</th></tr></thead><tbody><tr><td>Model</td><td>RT-DETR-L (Ultralytics 8.4.150), ~32.8M প্যারামিটার, COCO-তে pre-trained <code>rtdetr-l.pt</code> থেকে শুরু</td></tr><tr><td>Dataset</td><td>ExDark, ১২টি class; split: train 3,670 / val 1,701 / test 1,991 ছবি (random, seed নির্দিষ্ট)</td></tr><tr><td>ইনপুট</td><td>কাঁচা অন্ধকার ছবি, কোনো enhancement (CLAHE/Zero-DCE) ছাড়া; 640 px letterbox</td></tr><tr><td>Epoch / Batch</td><td>15 / 8</td></tr><tr><td>Optimizer</td><td>optimizer=auto → AdamW, lr 0.000625, momentum 0.9; warmup 3 epoch; AMP (mixed precision)</td></tr><tr><td>Augmentation</td><td>mosaic (শেষ 10 epoch বন্ধ), HSV (h 0.015, s 0.7, v 0.4), horizontal flip 0.5, translate 0.1, scale 0.5</td></tr><tr><td>Loss</td><td>Hungarian (bipartite) matching; classification + L1 box + GIoU loss</td></tr><tr><td>Seed</td><td>0 (deterministic=True)</td></tr><tr><td>Hardware / Software</td><td>NVIDIA RTX 3060 12 GB · PyTorch 2.14.0+cu126 · Python 3.14</td></tr></tbody></table>
+<h3>ট্রেনিং কোড</h3>
+<pre><code>from ultralytics import RTDETR
+
+model = RTDETR(&quot;rtdetr-l.pt&quot;)                       # COCO pre-trained
+model.train(data=&quot;data/processed/yolo_format/data.yaml&quot;,
+            epochs=15, batch=8, imgsz=640,
+            optimizer=&quot;auto&quot;, lr0=0.01,              # auto -&gt; AdamW (lr 0.000625)
+            close_mosaic=10, hsv_v=0.4,
+            seed=0, deterministic=True)</code></pre>
+<h3>মূল্যায়নের কোড (টেস্ট সেট)</h3>
+<pre><code>model = RTDETR(&quot;runs/train/rtdetr_raw_experiment/weights/best.pt&quot;)
+m = model.val(data=&quot;data/processed/yolo_format/data.yaml&quot;, split=&quot;test&quot;,
+              imgsz=640, batch=16, conf=0.001, iou=0.7)
+print(m.box.map50, m.box.map)     # 0.8017, 0.5306</code></pre>
+
+<h2>৩. অপ্টিমাইজেশন ১: Confidence threshold (গৃহীত)</h2>
+<p><b>সমস্যা:</b> ডিফল্ট সীমা 0.25-এ RT-DETR-L অনেক অনিশ্চিত বক্সও দেখায়—টেস্টে 5,195টি ভুল ডিটেকশন, Precision মাত্র 50.6%।
+RT-DETR-এর স্কোর YOLO-র মতো করে ক্যালিব্রেট করা নয়, তাই YOLO-র সীমা এর জন্য উপযুক্ত নয়।</p>
+<p><b>পদ্ধতি:</b> শুধু <b>validation</b> সেটে 0.05 থেকে 0.95 পর্যন্ত প্রতিটি সীমায় F1 হিসাব করে সর্বোচ্চ F1-এর সীমা বাছাই; তারপর টেস্টে একবার মাপা।</p>
+<pre><code>THRESHOLDS = np.arange(0.05, 0.96, 0.05)
+preds_val, gt_val = predict_split(model, &quot;val&quot;)           # conf=0.001 তে সব বক্স
+val = [counts(preds_val, gt_val, t) for t in THRESHOLDS]   # TP/FP/FN, IoU &gt;= 0.5
+best = max(val, key=lambda r: r[&quot;f1&quot;])                    # validation-এ সর্বোচ্চ F1
+preds_test, gt_test = predict_split(model, &quot;test&quot;)
+before = counts(preds_test, gt_test, 0.25)
+after  = counts(preds_test, gt_test, best[&quot;threshold&quot;])   # শুধু টেস্টে রিপোর্ট</code></pre>
+<p>Validation সেটে বিভিন্ন সীমায় ফল (বাছাই হয়েছে 0.60):</p>
+<table><thead><tr><th>Threshold</th><th>Precision</th><th>Recall</th><th>F1</th></tr></thead><tbody><tr><td>0.25</td><td>49.3%</td><td>84.9%</td><td>0.624</td></tr><tr><td>0.40</td><td>66.8%</td><td>80.1%</td><td>0.729</td></tr><tr><td>0.50</td><td>74.8%</td><td>76.9%</td><td>0.758</td></tr><tr><td>0.55</td><td>78.2%</td><td>74.6%</td><td>0.763</td></tr><tr class="hl"><td>0.60</td><td>81.4%</td><td>72.6%</td><td>0.768</td></tr><tr><td>0.65</td><td>84.2%</td><td>69.9%</td><td>0.764</td></tr><tr><td>0.70</td><td>86.7%</td><td>66.6%</td><td>0.753</td></tr><tr><td>0.80</td><td>92.7%</td><td>54.9%</td><td>0.690</td></tr></tbody></table>
+<p><b>ফল (টেস্ট):</b> ভুল ডিটেকশন 5,195 → 1,054; Precision 50.6% → 81.2%;
+F1 0.635 → 0.768। বিনিময়ে Recall 85.3% → 72.9%।</p>
+
+<h2>৪. অপ্টিমাইজেশন ২: FP16 (half precision) inference (গৃহীত)</h2>
+<p>জিপিইউ-তে ৩২-বিটের বদলে ১৬-বিট সংখ্যায় হিসাব। মডেল বা ওজন বদলায় না, শুধু inference-এর সময় একটি প্যারামিটার।</p>
+<pre><code># আগে (FP32)
+model.predict(frame, imgsz=640, conf=0.25, device=0)
+# পরে (FP16)
+model.predict(frame, imgsz=640, conf=0.25, device=0, half=True)
+
+# গতি মাপা: ২০০টি টেস্ট ছবি, ২০টি warm-up, batch 1, CUDA synchronize সহ
+for f in frames:
+    t0 = time.perf_counter()
+    model.predict(f, imgsz=640, conf=0.25, half=True, device=0)
+    torch.cuda.synchronize()
+    times.append((time.perf_counter() - t0) * 1000)</code></pre>
+<table><thead><tr><th></th><th>mAP@50</th><th>mAP@50-95</th><th>সময়/ছবি</th><th>FPS</th></tr></thead><tbody><tr><td>FP32</td><td>80.17</td><td>53.06</td><td>34.9 ms</td><td>28.7</td></tr><tr class="hl"><td>FP16</td><td>80.20</td><td>53.08</td><td>31.6 ms</td><td>31.7</td></tr></tbody></table>
+<p><b>ফল:</b> অ্যাকুরেসি অপরিবর্তিত, গতি প্রায় 10% বেশি—৩০ FPS সীমা পার।</p>
+
+<h2>৫. যা পরীক্ষা করা হয়েছে কিন্তু গ্রহণ করা হয়নি</h2>
+<h3>৫.১ বড় ইনপুট সাইজ (inference-এ, নতুন ট্রেনিং ছাড়া)</h3>
+<pre><code>model.val(data=..., split=&quot;val&quot;, imgsz=s)   # s = 640, 800, 960; সেরা সাইজ validation-এ বাছাই</code></pre>
+<table><thead><tr><th>ইনপুট সাইজ</th><th>val mAP@50-95</th><th>টেস্ট mAP@50</th><th>টেস্ট mAP@50-95</th><th>ছোট বস্তু খুঁজে পাওয়া</th><th>FPS</th></tr></thead><tbody><tr class="hl"><td>640 (val-এ সেরা)</td><td>52.49</td><td>80.17</td><td>53.06</td><td>70.5%</td><td>27.6</td></tr><tr><td>800</td><td>51.91</td><td>80.23</td><td>53.11</td><td>75.2%</td><td>22.7</td></tr><tr><td>960</td><td>48.08</td><td>77.20</td><td>48.92</td><td>74.8%</td><td>17.3</td></tr></tbody></table>
+<p>800-এ ছোট বস্তু একটু বেশি ধরা পড়ে, কিন্তু validation-এ সামগ্রিক ফল 640-এর চেয়ে ভালো নয় এবং গতি কমে; 960 সবদিকে খারাপ। তাই 640 রাখা হয়েছে।</p>
+<h3>৫.২ বেশি ট্রেনিং: ৩০ epoch + cosine learning rate</h3>
+<pre><code>model = RTDETR(&quot;rtdetr-l.pt&quot;)
+model.train(data=..., epochs=30, cos_lr=True, batch=8, imgsz=640,
+            optimizer=&quot;auto&quot;, close_mosaic=10, hsv_v=0.4, seed=0, deterministic=True)</code></pre>
+<table><thead><tr><th></th><th>টেস্ট mAP@50</th><th>টেস্ট mAP@50-95</th></tr></thead><tbody><tr><td>১৫ epoch (আগের)</td><td>80.17</td><td>53.06</td></tr><tr><td>৩০ epoch + cosine</td><td>78.91</td><td>52.22</td></tr></tbody></table>
+<p>ফল কমেছে (validation-এও), তাই বাতিল। একটিমাত্র ট্রেনিং রান (single seed)-এর ফল।</p>
+
+<h2>৬. চূড়ান্ত অপ্টিমাইজড কনফিগারেশন (ব্যবহারের কোড)</h2>
+<pre><code>from ultralytics import RTDETR
+
+model = RTDETR(&quot;runs/train/rtdetr_raw_experiment/weights/best.pt&quot;)
+results = model.predict(frame,          # কাঁচা অন্ধকার ছবি, enhancement ছাড়া
+                        imgsz=640,
+                        conf=0.60,          # validation-এ বাছাই করা
+                        half=True,              # FP16
+                        device=0)</code></pre>
+
+<h2>৭. নতুন ডেটাসেটে যাচাই (cross-dataset, 5-fold cross-validation)</h2>
+<p>অপ্টিমাইজড মডেলটি ExDark-এর বাইরে আগে না দেখা তিনটি ডেটাসেটে পরীক্ষা করা হয়েছে (ছবি-ভিত্তিক লেবেল, বক্স নেই; তাই ছবি-স্তরের মাপকাঠি):</p>
+<table><thead><tr><th>ডেটাসেট</th><th>ছবি</th><th>Top-1 accuracy</th><th>Hit@0.25</th><th>Image mAP</th></tr></thead><tbody><tr><td>real</td><td>266</td><td>75.3 ± 6.2</td><td>89.5 ± 2.7</td><td>82.1 ± 4.5</td></tr><tr><td>edited</td><td>240</td><td>94.1 ± 2.3</td><td>98.3 ± 1.8</td><td>95.6 ± 2.7</td></tr><tr><td>real+edited</td><td>475</td><td>84.0 ± 2.3</td><td>93.3 ± 1.1</td><td>88.0 ± 1.4</td></tr></tbody></table>
+<p>তুলনার জন্য বেসলাইন YOLOv8n-এর top-1 accuracy: real 63.8 ± 4.1, edited 87.9 ± 7.5,
+real+edited 74.7 ± 3.6। প্রস্তাবিত মডেল তিনটিতেই এগিয়ে। (এই রানটি CPU-তে, যেখানে FP16 প্রযোজ্য নয়; আগের GPU রানে FP16 ও FP32-এর ফল হুবহু এক ছিল।)</p>
+
+<h2>৮. যাচাইয়ের নিয়ম</h2>
+<ul>
+<li>প্রতিটি সেটিং শুধু validation সেট দেখে বাছাই করা; টেস্ট সেট কেবল চূড়ান্ত রিপোর্টের জন্য, একবার।</li>
+<li>‘আগে’-র ফল নতুন করে মেপে বেঞ্চমার্কের সাথে মিলিয়ে দেখা হয়েছে (mAP@50 80.17, mAP@50-95 53.06)।</li>
+<li>গতির তুলনা সবসময় একই সেশনে, একই ২০০টি ছবিতে।</li>
+<li>কোড: <code>src/evaluation/optimize_rtdetr.py</code>; ফলাফল: <code>runs/optimize_D/</code>; cross-dataset: <code>src/evaluation/external_cv.py</code>।</li>
+</ul>
+<p class="note">সীমাবদ্ধতা: ৩০-epoch পরীক্ষা একটি seed-এ; TensorRT ইনস্টল না থাকায় শুধু FP16 পরীক্ষা করা হয়েছে।</p>
+</body></html>

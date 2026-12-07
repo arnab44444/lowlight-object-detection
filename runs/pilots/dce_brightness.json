@@ -1,0 +1,2 @@
+{"description": "Mean pixel value (0-255) of 100 random test images (random.Random(1).sample), resized to 640 px long side, measured 2026-11-12",
+ "raw": 34.4, "zerodce_frozen": 82.4, "zerodce_joint_exp_h": 53.1}
