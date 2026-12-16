@@ -28,6 +28,7 @@ runs/benchmark/_F_old_avg_wbf/
 *.pptx
 paper_elcvia/
 paper_informatica/
+paper_sncs/
 paper_notes/
 slides_od/
 slides_seakd/
@@ -37,3 +38,6 @@ TEACHER_EXPLANATION_SUMMARY*.md
 # Logs
 *.log
 runs/benchmark/redo_log.txt
+
+# superseded notebook (split into rev3a/rev3b)
+kaggle/rev3_rtdetr_enh_seeds.ipynb

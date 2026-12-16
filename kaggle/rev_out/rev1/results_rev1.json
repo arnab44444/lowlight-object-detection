@@ -1,0 +1,90 @@
+{
+ "off_yolov8n_raw_s0": {
+  "dataset": "official_raw",
+  "map50": 0.651504612055713,
+  "map50_95": 0.40611473866571013,
+  "precision": 0.715719707935271,
+  "recall": 0.5898642436335243,
+  "train_hours": 0.17909391694598728,
+  "epochs": 15,
+  "batch": 16,
+  "seed": 0
+ },
+ "off_yolov8n_zerodce_s0": {
+  "dataset": "official_zerodce",
+  "map50": 0.646988000239782,
+  "map50_95": 0.404681152719936,
+  "precision": 0.7266284681813809,
+  "recall": 0.5753670960782763,
+  "train_hours": 0.1648775354358885,
+  "epochs": 15,
+  "batch": 16,
+  "seed": 0
+ },
+ "off_yolov8n_raw_s1": {
+  "dataset": "official_raw",
+  "map50": 0.6493673097283654,
+  "map50_95": 0.4080991397507227,
+  "precision": 0.7103527743043329,
+  "recall": 0.5897456808513849,
+  "train_hours": 0.17405452880594466,
+  "epochs": 15,
+  "batch": 16,
+  "seed": 1
+ },
+ "off_yolov8n_zerodce_s1": {
+  "dataset": "official_zerodce",
+  "map50": 0.6492225080540264,
+  "map50_95": 0.4043499733908503,
+  "precision": 0.7144183051584237,
+  "recall": 0.5823378949052201,
+  "train_hours": 0.1674081607659658,
+  "epochs": 15,
+  "batch": 16,
+  "seed": 1
+ },
+ "off_yolov8n_raw_s2": {
+  "dataset": "official_raw",
+  "map50": 0.6390977182297871,
+  "map50_95": 0.4011833580963598,
+  "precision": 0.7269541002781628,
+  "recall": 0.5694766591501909,
+  "train_hours": 0.17789920859866673,
+  "epochs": 15,
+  "batch": 16,
+  "seed": 2
+ },
+ "off_yolov8n_zerodce_s2": {
+  "dataset": "official_zerodce",
+  "map50": 0.6410830084443939,
+  "map50_95": 0.39957613501171196,
+  "precision": 0.694452236366304,
+  "recall": 0.584819328721275,
+  "train_hours": 0.16826876706547209,
+  "epochs": 15,
+  "batch": 16,
+  "seed": 2
+ },
+ "off_rtdetr_raw_s0": {
+  "dataset": "official_raw",
+  "map50": 0.7569713553965741,
+  "map50_95": 0.4936800134051675,
+  "precision": 0.792485869281693,
+  "recall": 0.6868963793696296,
+  "train_hours": 1.0655539664957259,
+  "epochs": 15,
+  "batch": 8,
+  "seed": 0
+ },
+ "yolo11x_common_50ep": {
+  "dataset": "raw",
+  "map50": 0.7442794453635057,
+  "map50_95": 0.4816679813266244,
+  "precision": 0.7525994129514345,
+  "recall": 0.6880242805192638,
+  "train_hours": 4.402260431117481,
+  "epochs": 50,
+  "batch": 8,
+  "seed": 0
+ }
+}

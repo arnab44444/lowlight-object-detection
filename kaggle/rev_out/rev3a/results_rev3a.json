@@ -1,0 +1,24 @@
+{
+ "rtdetr_clahe_s1": {
+  "dataset": "clahe",
+  "map50": 0.7979884072953589,
+  "map50_95": 0.5293535273601359,
+  "precision": 0.7901717699240535,
+  "recall": 0.7417419304512819,
+  "train_hours": 1.3125204290946324,
+  "epochs": 15,
+  "batch": 8,
+  "seed": 1
+ },
+ "rtdetr_zerodce_s1": {
+  "dataset": "zerodce",
+  "map50": 0.8016021248185167,
+  "map50_95": 0.5302995694272126,
+  "precision": 0.7955133979439686,
+  "recall": 0.737297406362471,
+  "train_hours": 1.309077689581447,
+  "epochs": 15,
+  "batch": 8,
+  "seed": 1
+ }
+}
